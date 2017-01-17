@@ -1,6 +1,8 @@
 # Google Summer of Code 2017
 
-Thanks everyone for a great summer. See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went.
+We are applying to GSoC 2017. Stay tuned for updates. This page is work in progress, based on a copy-paste from [last year](Google-Summer-of-Code-2016-Projects).
+
+See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went.
 
 # Main focus
 This year's GSoC is about improving Shogun, rather than extending it (exceptions allowed). We also want to recruit new *long-term* developers.
