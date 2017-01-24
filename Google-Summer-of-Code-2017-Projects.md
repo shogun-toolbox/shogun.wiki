@@ -5,20 +5,22 @@ We are applying to GSoC 2017. Stay tuned for updates. This page is work in progr
 See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went.
 
 # Main focus
-This year's GSoC is about improving Shogun, rather than extending it (exceptions allowed). We also want to recruit new *long-term* developers.
+This year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
 
  * **Focus on existing algorithms**:
     We want to improve our algorithms - easier use, efficiency, better documentation and more applications - rather than just adding more algorithms.
  * **Focus on students**:
-    We want to have *fewer* students - more intense mentoring, interaction between students, blogging and documenting for individual students.
+    As in 2016, we aim to have *fewer* students - more intense mentoring, interaction between students, blogging and documenting for individual students.
+ * **Focus on application**:
+    This year, we would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
 
 
 # Projects
 In addition to the technical project, **all** students will:
 
- * work on a joint GSoC project: a [Shogun cookbook](GSoC_2016_project_cookbook)
+ * add to our example/testing system: http://shogun.ml/examples
  * peer-review a fellow student's work
- * jointly help with the 6.0 release
+ * jointly help our ever growing [issue list](https://github.com/shogun-toolbox/shogun/milestones) and work on a release
  * contribute to our [GSoC blog](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
 
 ## Continue the Plugin Architecture effort
