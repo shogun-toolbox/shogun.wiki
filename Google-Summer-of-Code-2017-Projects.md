@@ -1,7 +1,9 @@
 # Google Summer of Code 2017
 
 We are applying to GSoC 2017. Stay tuned for updates. 
-See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went 2016.
+See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went in the past.
+
+First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved)
 
 # Main focus
 This year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
