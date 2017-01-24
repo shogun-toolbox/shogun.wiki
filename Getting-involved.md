@@ -30,7 +30,7 @@ then GSoC with Shogun is for you! You'll spend the summer working with our enthu
 GSoC is a great program and every year we have lots of fun.
 
 ## Female contributors
-Without few exceptions, most Shogun developers are male. We would like to change this - to create a nicer atmosphere and to [work more effectively](http://www.nytimes.com/2015/01/18/opinion/sunday/why-some-teams-are-smarter-than-others.html?_r=0). In order to achieve a more balanced gender distribution (in GSoC and general), **we are in particular looking for female contributors to join us**.
+Without few exceptions, most Shogun developers are male (GSoC 2016 being the first exception with a 50-50 gender ratio). We would like to work on this - to create a nicer atmosphere and to [work more effectively](http://www.nytimes.com/2015/01/18/opinion/sunday/why-some-teams-are-smarter-than-others.html?_r=0). In order to achieve a more balanced gender distribution (in GSoC and general), **we are in particular looking for female contributors to join us**.
 
 ## Applicability - “Am I good enough to do this?”
 You are the right person!! The main skill that we are looking for is motivation - we greatly appreciate people who take initiative, come up with creative ideas and are self-organised in making them happen (with our guidance of course). Since Shogun is about ML, most projects are technically involved in some sense: probability distributions, linear algebra, optimization, as well as object-oriented programming, compilers, and git should be things that do not scare you (not too much at least ;) ). However, we do not require you to be a master in the topics that the projects are about, our community is also about enjoying to learn and all of us started from zero.
