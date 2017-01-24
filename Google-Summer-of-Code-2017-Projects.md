@@ -10,7 +10,7 @@ This year's GSoC is about improving and showcasing Shogun, rather than extending
  * **Focus on existing algorithms**:
     We want to improve our algorithms - easier use, efficiency, better documentation and more applications - rather than just adding more algorithms.
  * **Focus on students**:
-    As in 2016, we aim to have *fewer* students - more intense mentoring, interaction between students, blogging and documenting for individual students.
+    As in 2016, we aim to have *fewer* students (aiming at 3-4!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on application**:
     This year, we would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
 
