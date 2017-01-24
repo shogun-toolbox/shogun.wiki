@@ -3,7 +3,7 @@
 We are applying to GSoC 2017. Stay tuned for updates. 
 See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went in the past.
 
-First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved)
+First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved). You will find there why **we explicitly encourage female students to apply**.
 
 # Main focus
 This year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
@@ -14,7 +14,6 @@ This year's GSoC is about improving and showcasing Shogun, rather than extending
     As in 2016, we aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on application**:
     This year, we would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
-
 
 # Joint efforts!
 In addition to the technical project, **all** students will:
