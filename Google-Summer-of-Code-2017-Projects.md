@@ -36,7 +36,7 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
 
 
 ### New Algorithms
-Note that projects extending Shogun have a lower priority than projects improving Shogun. The list is still ordered by priority.
+Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
  * [Large-Scale Gaussian Processes](GSoC_2016_project_large_gps)
  * [Approximate kernel methods](GSoC_2016_project_approx_kernels)
@@ -52,7 +52,7 @@ Note that projects extending Shogun have a lower priority than projects improvin
 
 
 ### Framework extensions
-If someone is really motivated to work one of these (challenging) projects, we would be willing to do (max) one.
+Again, If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
  * [MCMC & Stan](GSoC_2015_project_MCMC_Stan)
  * [Flexible modelselection 2](GSoC_2015_project_modelselection)
