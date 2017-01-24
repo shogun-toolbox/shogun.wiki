@@ -26,12 +26,12 @@ In addition to the technical project, **all** students will:
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 
- * [**Unified ML interface, plugin-based architecture**](GSoC_2015_plugin)
- * [**Shogun Detox II**](GSoC_2015_clean_up_infrastructure)
- * [**Efficient ML: The usual suspects II**](GSoC_2016_project_fundamental_usual_suspects)
+ * [**Unified ML interface, plugin-based architecture**](GSoC_2017_plugin)
+ * [**Shogun Detox II**](GSoC_2017_detox)
+ * [**Efficient ML: The usual suspects II**](GSoC_2017_project_fundamental_usual_suspects)
  * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
- * [**Applying Shogun to the real world**](GSoC_2016_application)
- * [SWIG, Matlab, Julia & modular interfaces](GSoC_2015_project_swig)
+ * [**Applying Shogun to the real world**](GSoC_2017_applications)
+ * [SWIG, Matlab, Julia & modular interfaces](GSoC_2017_project_swig)
 
 
 ### New Algorithms
