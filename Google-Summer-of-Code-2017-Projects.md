@@ -26,23 +26,21 @@ In addition to the technical project, **all** students will:
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 
-## Improving Shogun's infrastructure
-These projects do mostly involve software engineering.
-
  * [**Unified ML interface, plugin-based architecture**](GSoC_2015_plugin)
- * [**Shogun Detox 2**](GSoC_2015_clean_up_infrastructure)
- * [SWIG, Matlab & modular interfaces](GSoC_2015_project_swig)
- * [Native MS Windows port](GSoC_2015_windows)
- 
-## Extending Shogun
-Note that projects extending Shogun have a lower priority than projects improving Shogun. If algorithms related projects will happen, they are likely to be based around improvements rather than adding new ones.
-
-### Algorithms
+ * [**Shogun Detox II**](GSoC_2015_clean_up_infrastructure)
  * [**Efficient ML: The usual suspects II**](GSoC_2016_project_fundamental_usual_suspects)
+ * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
+ * [**Applying Shogun to the real world**](GSoC_2016_application)
+ * [SWIG, Matlab, Julia & modular interfaces](GSoC_2015_project_swig)
+
+
+### New Algorithms
+Note that projects extending Shogun have a lower priority than projects improving Shogun. The list is still ordered by priority.
+
  * [Large-Scale Gaussian Processes](GSoC_2016_project_large_gps)
  * [Approximate kernel methods](GSoC_2016_project_approx_kernels)
- * [Hip Deep learning](GSoC_2015_project_deep_learning)
  * [Fundamental ML: LGSSMs](GSoC_2015_project_fundamental)
+ * [Hip Deep learning](GSoC_2015_project_deep_learning)
  * [Density Estimation in Infinite Dimensional Exponential Families](GSoC_2015_project_kernel_infinite_exponential)
  * [Large scale statistical testing](GSoC_2015_project_large_testing)
  * [HMM cleanup and application](GSoC_2015_project_hmms)
@@ -52,22 +50,13 @@ Note that projects extending Shogun have a lower priority than projects improvin
  * [Debiasing & Cluster computing](GSoC_2015_project_debiasing)
 
 
-### Framework
- * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
+### Framework extensions
+If someone is really motivated to work one of these (challenging) projects, we would be willing to do (max) one.
+
  * [MCMC & Stan](GSoC_2015_project_MCMC_Stan)
  * [Flexible modelselection 2](GSoC_2015_project_modelselection)
  * [Independent jobs Framework](GSoC_2015_cluster_shogun)
  * [Shogun cloud extensions](GSoC_2015_cloud_shogun)
-
-
-## Other ideas:
-We are also open for your ideas: If you have a cool idea for an application or collaboration with another project, let us know! We are explicitly looking for self-contained projects that use Shogun to tackle (or reproduce) a real-life data problem. [**Here**](GSoC_2016_application) are requirements for such a project.
-
-
-Low priority projects:
-
-
-## Infrastructure:
  * [REST interface](GSoC_2015_project_rest)
 
 Our list of projects is a growing list. 
