@@ -3,7 +3,7 @@ Email: vigsterkr@gmail.com
 irc: wiking
 
 ### Personal
-Occupation: Data Scientist at [DataSpark](http://datasparkanalytics.com/) in Singapore.
+Occupation: Data Scientist.
 Interests: machine learning, especially optimisation problems. Open-source, music, maths, solving [KoMaL](http://www.komal.hu/) problems.
 
 ### Shogun
