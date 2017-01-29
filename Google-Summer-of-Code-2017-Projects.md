@@ -1,6 +1,6 @@
 # Google Summer of Code 2017
 
-We are applying to GSoC 2017. Stay tuned for updates. 
+We applied to GSoC 2017. This page is our ideas page, yet work in progress, expect many changes in the next few days.
 See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went in the past.
 
 *First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aopen+is%3Aissue+label%3Aentrance). Note that **we explicitly encourage female students to apply**.
