@@ -28,4 +28,4 @@ With a real world data project we can - finally - use the power of Shogun on dat
 * Predicted wins for Clinton from [CNN](http://money.cnn.com/2016/11/01/news/economy/hillary-clinton-win-forecast-moodys-analytics/) and [FiveThirtyEight](https://projects.fivethirtyeight.com/2016-election-forecast/)
 * Digital Times [Analysis of UK 2015 elections](https://medium.com/digital-times/the-election-explained-by-the-times-data-team-482d3ab95f5c#.b23thjo7e) with [their code](https://github.com/times/data)
 * UK 2015 [Results Analysis](http://extras.thetimes.co.uk/web/public/2015/electionresults2015/index.html#/)
-* Voting behaviour [predictors](www.nytimes.com/imagepages/2008/04/16/us/20080416_OBAMA_GRAPHIC.html)
+* Voting behaviour [predictors](http://www.nytimes.com/imagepages/2008/04/16/us/20080416_OBAMA_GRAPHIC.html)
