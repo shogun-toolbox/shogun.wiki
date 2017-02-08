@@ -3,7 +3,7 @@
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
- * [Pan](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
+ * [Pan](https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox) (github: [OXPHOS](https://github.com/OXPHOS), IRC: OXPHOS)
 
 ### Difficulty & Requirements
 **Medium.** But requires a lot of initiative and willingness to dive into existing code (that is not pretty).
@@ -50,6 +50,31 @@ with magic internals that are hidden in SHOGUN. :)
 ### Details
 Here are some sub-projects. We are open for more:
 
+* Serialization framework finishing touches
+  tl;dr: Dirty work with binary data.  Beat the NIH out of here!
+   * Working title: Dirty deeds done with with binary data.
+   * Alternative working title: Beat the NIH out of here!
+
+  [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), we implemented a new cerealisation framework, which needs some love. 
+ And the old one needs to die!  Deep-copy of objects? Checking equality?  Dump objects to disk and get 'em back?  All done  used to be done in here.  Thousands lines of code, uncountable many switch-case
+  statements, and more special per-class and per-data-type code than we
+  want to maintain.  Only one good reason why we didn't tackle it yet:
+  It used to work working.
+
+* Smart pointers
+ tl;dr: We want to stop making use of ```SG_REF```, but use c++11 magic instead.
+
+* Ancient multi-threading code
+ tl;dr: We want to get rid of the old threading code that is: unusable, unmaintainable, and uncool. Replace with openmp or similar.
+
+* Progress bars and premature stopping
+ tl;dr: We want to have unified progress bars in Shogun (using `SG_PROGRESS`). It should be possible to prematurely stop algorithms in Shogun (and still getting some results if that makes sense).
+
+* Bug fixes.
+Shogun has many many bugs, we could actually fix some of them. Pick your favourite!
+https://github.com/shogun-toolbox/shogun/labels/BUG
+https://github.com/shogun-toolbox/shogun/labels/bugfixing
+
 * File readers.
   tl;dr: File IO and parsing done right using modern C++.
 
@@ -74,29 +99,6 @@ Here are some sub-projects. We are open for more:
   the existing classes; redesign of features APIs; going back to the
   board and analyze what's really needed; gain flexibility.
 
-* Serialization framework.
-  tl;dr: Dirty work with binary data.  Beat the NIH out of here!
-   * Working title: Dirty deeds done with with binary data.
-   * Alternative working title: Beat the NIH out of here!
-
-  [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), we implemented a new cerealisation framework, which needs some love. 
- And the old one needs to die!  Deep-copy of objects? Checking equality?  Dump objects to disk and get 'em back?  All done  used to be done in here.  Thousands lines of code, uncountable many switch-case
-  statements, and more special per-class and per-data-type code than we
-  want to maintain.  Only one good reason why we didn't tackle it yet:
-  It used to work working.
-
-* Smart pointers
- tl;dr: We want to stop making use of ```SG_REF```, but use c++11 magic instead.
-
-* Ancient multi-threading code
- tl;dr: We want to get rid of the old threading code that is: unusable, unmaintainable, and uncool. Replace with openmp or similar.
-
-* Progress bars and premature stopping
- tl;dr: We want to have unified progress bars in Shogun (using `SG_PROGRESS`). It should be possible to prematurely stop algorithms in Shogun (and still getting some results if that makes sense).
-
-* Bug fixes.
-Shogun has many many bugs, we could actually fix some of them.
-
 ### Waypoints and initial work
   What's to be done here depends on you. The minimal goal is
   a small prototype to prove the idea of the topic you are working on.  The full-fletched solution
@@ -110,6 +112,9 @@ It attempts to improve one of the biggest open problems we have in Shogun: Being
 
 ### Useful ressources
  * All core developers
+
+Github issues, in particular 
+ * https://github.com/shogun-toolbox/shogun/issues/1991
  * https://github.com/shogun-toolbox/shogun/issues/2824
  * https://github.com/shogun-toolbox/shogun/issues/3605
  * https://github.com/shogun-toolbox/shogun/issues/3509
@@ -117,8 +122,12 @@ It attempts to improve one of the biggest open problems we have in Shogun: Being
 
 Data structures:
  * CSGObject
+ * [openmp](http://www.openmp.org/) and [pthreads](https://computing.llnl.gov/tutorials/pthreads/)
+ * [tags project from last year](https://gist.github.com/sanuj/62f576cdaa80ecaa781f78b4b9298de4)
  * Parameter.cpp
  * TParameter
  * all FileReader instances
+ * CFeatures
+
 
 Get back to the [main projects page](Google%20Summer%20of%20Code%202016%20Projects).
