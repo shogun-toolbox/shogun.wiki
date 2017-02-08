@@ -6,9 +6,9 @@
  * [Soumyajit](Soumyajit%20De%20[Rahul]) (github: [lambday](https://github.com/lambday), IRC: lambday)
 
 ### Difficulty & Requirements
-**Medium.** This highly depends on how ambitious you are in this project.
+**Medium.** The difficulty highly depends on how ambitious you are in this project.
 
-You need know
+You need to know
  * Shogun's (C++) API and how to apply it
  * Shogun's internals (features, machine, model-selection, evaluation)
  * Machine Learning basics (supervised learning, ensemble methods!)
@@ -17,23 +17,25 @@ You need know
 ### Description
 Wouldn't it be cool if applying Shogun to [Kaggle](https://www.kaggle.com/)  problems (or other prediction competitions) was really straight-forward? If combining various feature representations & models was just one click away, and selecting the best ones was all done automatically while you grab a cup of coffee?
 
-In fact, Shogun can do (almost) everything that is required to win a data-science competition (it did so many times in the past, though before Kaggle was founded ;) ). This project's goal is to take all the individual parts, and glue them together. That is, to improve automation for building and evaluating combinations of features and models. Note we want to **integrate and improve**, rather than extending Shogun. If it turns out that we badly need a particular algorithm, we might think about adding it.
+In fact, Shogun can do (almost) everything that is required to win a data-science competition (it did so many times in the past, though before Kaggle was founded ;) ). This project's goal is to take all the individual parts and glue them together. That is, to improve automation for building and evaluating combinations of features and models. Note we want to **integrate and improve** rather than extend Shogun. Only if it turns out that we badly need a particular algorithm, we might think about adding it.
 
-Finally, we want to reproduce some of the best performing models out there, and show how easy that is with Shogun. Docker image & jupyter notebook & meta examples required!
+Finally, we want to reproduce some of the best performing models out there and show how easy this is with Shogun. 
+
+Like for all other projects, a docker image, jupyter notebook and meta examples are required!
 
 ### Is this project for you?
-You have participated in data-science competitions and know how painful it can be to build frameworks for supervised learning? You have written crappy Python pipelines and have had the thought: "it would be cool if someone did this properly". Then you are our student!
+You have participated in data-science competitions and know how painful it can be to build frameworks for supervised learning? You have written crappy Python pipelines and thought: "It would be cool if someone did this properly"? Then you are our student!
 
-We are looking for hackers who are fluent (proven!) in data-science workflows ... and especially for those who are not afraid of digging into the Shogun framework, and fix problems on the fly (there **will** be problems).
+We are looking for hackers who are fluent (proven!) in data-science workflows ... and especially for those who are not afraid of digging into the Shogun framework and fix problems on the fly (there **will** be problems :) ).
 
-While we have a basic requirements list of things we want to do with this project, if you bring your own ideas, this is **extremely** welcome and a big plus for your application. This could for example be concrete prediction problems.
+While we have a basic list of requirements and aims for this project, we **highly** encourage you to bring your own ideas. These could, for example, be concrete prediction problems. Own ideas are big plus for your application! 
 
-Note: we expect a larger number of applicants for this project.
+Note: we expect a large number of applicants for this project.
 
 ### Details
-The project will definitely touch upon all of the below topics. In some cases Shogun can already the things listed here, in others it might require some work to enable them. In any case, we need a pretty API to build workflows.
+The project will touch all of the below topics. In some cases Shogun can already do the things listed here, in others some work is required to enable them. In any case, we need a pretty API to build workflows.
 
- * Data IO.
+ * Data IO
 Reading (multiple big) files efficiently, understand various data formats. Streaming data.
 
  * Features
