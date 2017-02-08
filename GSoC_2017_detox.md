@@ -50,7 +50,8 @@ with magic internals that are hidden in SHOGUN. :)
 ### Details
 Here are some sub-projects. We are open for more:
 
-* Serialization framework finishing touches
+#### Serialization framework finishing touches
+
   tl;dr: Dirty work with binary data.  Beat the NIH out of here!
    * Working title: Dirty deeds done with with binary data.
    * Alternative working title: Beat the NIH out of here!
@@ -61,21 +62,26 @@ Here are some sub-projects. We are open for more:
   want to maintain.  Only one good reason why we didn't tackle it yet:
   It used to work working.
 
-* Smart pointers
+#### Smart pointers
+
  tl;dr: We want to stop making use of ```SG_REF```, but use c++11 magic instead.
 
-* Ancient multi-threading code
+#### Ancient multi-threading code
+
  tl;dr: We want to get rid of the old threading code that is: unusable, unmaintainable, and uncool. Replace with openmp or similar.
 
-* Progress bars and premature stopping
+#### Progress bars and premature stopping
+
  tl;dr: We want to have unified progress bars in Shogun (using `SG_PROGRESS`). It should be possible to prematurely stop algorithms in Shogun (and still getting some results if that makes sense).
 
-* Bug fixes.
+#### Bug fixes.
+
 Shogun has many many bugs, we could actually fix some of them. Pick your favourite!
 https://github.com/shogun-toolbox/shogun/labels/BUG
 https://github.com/shogun-toolbox/shogun/labels/bugfixing
 
-* File readers.
+#### File readers.
+
   tl;dr: File IO and parsing done right using modern C++.
 
   SHOGUN contains tons (how many lines?) of code to just parse input
@@ -86,7 +92,8 @@ https://github.com/shogun-toolbox/shogun/labels/bugfixing
   Lot things possible here: refactorings, deduplication, new API, make
   it less code, make it less NIH.
 
-* Redesign data classes.
+#### Redesign data classes.
+
   tl;dr: Being a software architect.
 
   The foundation of every learning problem is data structures to be
@@ -100,6 +107,7 @@ https://github.com/shogun-toolbox/shogun/labels/bugfixing
   board and analyze what's really needed; gain flexibility.
 
 ### Waypoints and initial work
+
   What's to be done here depends on you. The minimal goal is
   a small prototype to prove the idea of the topic you are working on.  The full-fletched solution
   is, well, you guessed it: Hard work and lot of fame.
