@@ -1,6 +1,6 @@
 # Applying Shogun to the real world
 
-This year, we would like to try something new: **using** Shogun on “real world” data to demonstrate its capabilities beyond recognising handwritten digits or iris species. In practice, this will involve a mix of using and modifying Shogun. The idea is that the projects are stand-alone and the result is something really cool.
+This year, we would like to try something new: **using** Shogun on “real world” data to demonstrate its capabilities beyond recognising [handwritten digits](http://demos.shogun-toolbox.org/application/ocr/) or [Iris species](http://www.shogun-toolbox.org/notebook/latest/KMeans.html). In practice, this will involve a mix of using and modifying Shogun. The idea is that the projects are stand-alone and the result is something really cool.
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
