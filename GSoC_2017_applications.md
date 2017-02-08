@@ -31,9 +31,7 @@ Below is an idea for a project that will give you a flavour - but a flavour only
 ### Is this project for you?
 Are you a creative person, whose interests are beyond "implementing new algorithms", and who thrives in applying Machine Learning to real problems? Then this project is for you!
 
-### Details
-We have a number of ideas, but feel free to also suggest your own.
-
+### Example Project
 [Elections](GSoC_2017_applications_elections)
 
 ### Waypoints and initial work
