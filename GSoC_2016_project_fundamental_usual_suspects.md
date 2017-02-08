@@ -9,8 +9,7 @@ The aim of the project is to improve our implementation of fundamental ML algori
 This requires some preparation: we need a well-documented list of all the algorithms that need work. So if you're interested in this project, it would be a good idea to start benchmarking some of our algorithms. Eventually, rather than doing this with Python scripts, we would like to use an [existing benchmarking system](https://github.com/zoq/benchmarks). This could be your first pull-request :)
 
 But make sure you also look at the other projects -- the point is to get
-involved in Shogun itself. You can guess from the [mailing list archives](getting in touch)
-how many people will apply for each project.
+involved in Shogun itself.
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
