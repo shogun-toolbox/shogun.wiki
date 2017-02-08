@@ -16,7 +16,7 @@ Europe has a year of crucial elections ahead of itself, for example France presi
 * Identify datasets on voter demographics, such as census data, GIP, education levels, as well as surveys on voting intentions for both previous elections most current data
 * Clean data and map voter features
 * Find predictors for voting behaviour in each constituency
-* Use **ALGORITHM GOES HERE**
+* Use e.g. [Shogun's Decision Trees](http://www.shogun-toolbox.org/static/notebook/current/DecisionTrees.html) to learn predictors
 * Predict an upcoming election/ explain a previous election
 * Visualize the process and results
 
