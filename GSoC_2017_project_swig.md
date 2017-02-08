@@ -52,7 +52,3 @@ You will learn a lot about SWIG (which is *amazing*), software testing, and inte
  * Project that uses SWIG and Matlab http://stir.sourceforge.net/
  * [Shogun Cookbook](http://shogun.ml/examples)
  * [Shogun meta examples](https://github.com/shogun-toolbox/shogun/tree/develop/examples/meta)
-
-github issues (partly outdated)
- * https://github.com/shogun-toolbox/shogun/issues/2592
- * https://github.com/shogun-toolbox/shogun/issues/2584
