@@ -28,9 +28,6 @@ In addition to the technical project, **all** students will:
 
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
-
- * [**Easy installation**](GSoC_2017_project_installation)
- * [**Unified ML interface, plugin-based architecture**](GSoC_2017_plugin)
  * [**Shogun Detox II**](GSoC_2017_detox)
  * [**Efficient ML: The usual suspects II**](GSoC_2017_project_fundamental_usual_suspects)
  * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
