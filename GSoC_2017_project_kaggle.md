@@ -43,7 +43,7 @@ Extract features from raw data, reduce dimensionality, stack multiple features o
 Do all the algorithms that Shogun implements work in this pipeline? Do we want to add particular new ones? How do our algorithms scale? We probably need to manage computational load (sub-sampling, divide and conquer approaches)?
 
  * Ensembles
-Most Kaggle competitions are won by ensemble methods. There seem to be [secret weapons](http://xgboost.readthedocs.io/en/latest/).
+Most Kaggle competitions are won by ensemble methods. There seem to be [secret weapons](http://xgboost.readthedocs.io/).
 
  * Modelselection
 Shogun can already use cross-validation to learn hyperparameters using grid, and gradient-based approaches. This will need some amounts of integration to be useful in automated frameworks. Plus there is the question whether all algorithms work with our model-selection framework?!?
@@ -69,3 +69,9 @@ For you students, this project is cool since you get a chance to embed you data-
 A successful project will produce a showcase of a data-science workflow application, with which you can show-off with in interviews :)
 
 We wanted to do this project for a long time, so we are excited that we finally decided to do so.
+
+### Useful ressources
+ * [Kaggle blog](http://blog.kaggle.com/)
+ * [Intro to ML using Shogun](http://shogun.ml/notebook/latest/Introduction.html)
+ * [XGBoost](http://xgboost.readthedocs.io/)
+ * [Quora: How to win Kaggle](https://www.quora.com/Where-can-I-find-articles-about-the-methods-used-in-winning-Kaggle-competitions)
