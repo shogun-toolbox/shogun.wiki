@@ -11,8 +11,8 @@ See [here](GSoC_2017_mentors_students) for the list of participating mentors and
 As in 2016, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
 
 This year, we would like to
- * **Focus on existing algorithms**:
-    We want to improve our algorithms - easier use, efficiency, better documentation and more applications - rather than just adding more algorithms.
+ * **Focus on improving the existing**:
+    We want to improve our algorithms - easier use, efficiency, better documentation and more applications - rather than just adding more algorithms. We want to improve Shogun's core framework and the installation process.
  * **Focus on students**:
     We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on applications**:
