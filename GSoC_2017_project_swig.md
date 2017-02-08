@@ -38,6 +38,10 @@ For each langauge:
  * Integrate meta examples, cookbook, test suite
  * Make sure integration tests (=all interfaces produce the same results) pass (i.e. your typemaps work correctly)
 
+In addition, we would live to fix some of the issues with SWIG and the meta examples. Consider those entrance tasks
+ * https://github.com/shogun-toolbox/shogun/labels/meta%20examples
+ * https://github.com/shogun-toolbox/shogun/labels/SWIG
+
 ### Why this is cool
 Everyone wants Matlab and javascript interfaces, you will be a star!
 You will learn a lot about SWIG (which is *amazing*), software testing, and internals of Shogun's biggest strength of automagic interfacing to all languages.
