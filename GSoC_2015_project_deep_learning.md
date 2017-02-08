@@ -53,6 +53,7 @@ Most importantly, in recent attempts deep learning is getting the benefit of a b
 - "Deep learning" by Yoshua Bengio, Ian Goodfellow and Aaron Courville (http://www.iro.umontreal.ca/~bengioy/dlbook/) 
 
 ### Entrance level tasks
+- Speed up any NN implementation in Shogun using `linalg`, multicore, and GPU!
 - Implement a recurrent neural network ([paper](http://www.icml-2011.org/papers/532_icmlpaper.pdf))
 - Implement LSTM (long short term memory) ([paper](http://web.eecs.utk.edu/~itamar/courses/ECE-692/Bobby_paper1.pdf))
 - Implement stochastic optimizer with Hessian Free Optimization ([paper](http://www.icml-2011.org/papers/532_icmlpaper.pdf))
