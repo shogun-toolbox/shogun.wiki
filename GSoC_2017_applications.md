@@ -5,7 +5,7 @@ This year, we would like to try something new: **using** Shogun on “real world
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
- * [Lea](Lea%20Goetz)(github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
+ * [Lea] (Lea%20Goetz)(github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
 
 ### Difficulty & Requirements
 Totally depends on what you are after. 
@@ -29,7 +29,7 @@ As the project is of a much less technical nature than the others, communication
 Below is an idea for a project that will give you a flavour - but a flavour only. We expect you to get in touch with your own ideas (even if it’s preliminary - as long as you can demonstrate that you have thought them through). This is your opportunity to design your very own GSoC Data Project!
 
 ### Is this project for you?
-Are you a creative person, whose interests are beyond "implementing new algorithms", and who thrives in applying Machine Learning to real problems. Then this project is for you!
+Are you a creative person, whose interests are beyond "implementing new algorithms", and who thrives in applying Machine Learning to real problems? Then this project is for you!
 
 ### Details
 We have a number of ideas that we might consider, but feel free to also suggest your own.
@@ -46,5 +46,6 @@ We have a number of ideas that we might consider, but feel free to also suggest 
 
 
 ### Why this is cool
+With a real world data project we can - finally - use the power of Shogun on data that really matter. E.g. in our example, understanding voter behaviour and predicting election outcomes is not just (one) holy grail of ML; the actual events have a huge impact on a lot of people's lifes. 
 
 ### Useful ressources
