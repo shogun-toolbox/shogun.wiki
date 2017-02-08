@@ -32,15 +32,15 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
  * [**Efficient ML: The usual suspects II**](GSoC_2017_project_fundamental_usual_suspects)
  * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
  * [**Applying Shogun to the real world**](GSoC_2017_applications)
- * [SWIG interfaces: Matlab, Javascript, clean-ups](GSoC_2017_project_swig)
+ * [**SWIG interfaces: Matlab, Javascript, clean-ups**](GSoC_2017_project_swig)
 
 
 ### New Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
- * [Large-Scale Gaussian Processes](GSoC_2016_project_large_gps)
- * [Approximate kernel methods](GSoC_2016_project_approx_kernels)
  * [Fundamental ML: LGSSMs](GSoC_2015_project_fundamental)
+ * [Approximate kernel methods](GSoC_2016_project_approx_kernels)
+ * [Large-Scale Gaussian Processes](GSoC_2016_project_large_gps)
  * [Hip Deep learning](GSoC_2015_project_deep_learning)
  * [Density Estimation in Infinite Dimensional Exponential Families](GSoC_2015_project_kernel_infinite_exponential)
  * [Large scale statistical testing](GSoC_2015_project_large_testing)
