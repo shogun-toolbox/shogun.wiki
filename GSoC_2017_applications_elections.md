@@ -1,4 +1,4 @@
-# Example Data Project - Elections, elections, elections
+# Example Data Project - Elections
 
 The idea of the data project is to use ML in general - and of course Shogun in particular - on “real world” data and demonstrate that it its useful beyond the recognising handwritten digits or iris species. 
 
