@@ -32,7 +32,7 @@ Below is an idea for a project that will give you a flavour - but a flavour only
 Are you a creative person, whose interests are beyond "implementing new algorithms", and who thrives in applying Machine Learning to real problems? Then this project is for you!
 
 ### Details
-We have a number of ideas that we might consider, but feel free to also suggest your own.
+We have a number of ideas, but feel free to also suggest your own.
 
 [Elections](GSoC_2017_applications_elections)
 
@@ -41,9 +41,6 @@ We have a number of ideas that we might consider, but feel free to also suggest 
  * Most important: a very detailed outline of the project goals and parts, and a detailed timeline
  * Topics for 3 major blog posts about the project.
  * Final step: Docker image to reproduce all results
-  
-### Optional
-
 
 ### Why this is cool
 With a real world data project we can - finally - use the power of Shogun on data that really matter. E.g. in our example, understanding voter behaviour and predicting election outcomes is not just (one) holy grail of ML; the actual events have a huge impact on a lot of people's lifes. 
