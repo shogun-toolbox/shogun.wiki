@@ -17,7 +17,7 @@ how many people will apply for each project.
  * [Ryan Curtin](https://github.com/rcurtin)
 
 ### Difficulty & Requirements
-**Easy to Medium** -- depends on you. You need
+**Medium to hard** -- depends on you. You need
  * ML Algorithms in C++
  * Re-factoring existing code / design patterns
  * Knowledge of very basic ML algorithms
