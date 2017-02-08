@@ -32,7 +32,7 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
  * [**Efficient ML: The usual suspects II**](GSoC_2017_project_fundamental_usual_suspects)
  * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
  * [**Applying Shogun to the real world**](GSoC_2017_applications)
- * [SWIG, Matlab, Julia & modular interfaces](GSoC_2017_project_swig)
+ * [SWIG interfaces: Matlab, Javascript, clean-ups](GSoC_2017_project_swig)
 
 
 ### New Algorithms
