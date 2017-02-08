@@ -8,14 +8,15 @@ See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went in the
 See [here](GSoC_2017_mentors_students) for the list of participating mentors and students.
 
 # Main focus
-This year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
+As in 2016, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
 
+This year, we would like to
  * **Focus on existing algorithms**:
     We want to improve our algorithms - easier use, efficiency, better documentation and more applications - rather than just adding more algorithms.
  * **Focus on students**:
-    As in 2016, we aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
- * **Focus on application**:
-    This year, we would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
+    We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
+ * **Focus on applications**:
+    We would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
 
 # Joint efforts!
 In addition to the technical project, **all** students will:
