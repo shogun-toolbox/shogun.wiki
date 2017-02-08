@@ -28,6 +28,7 @@ Goals include
   * Re-factor the interface of CKernelMachine to support both primal and dual formulations.
   * Re-work the framework for approximate features to work well with the primal formulation above.
   * Put the (existing) random Fourier features code into that framework and polish it.
+  * Implement efficient leave-one-out error estimates using low-rank updates of the kernel matrix.
   * Work on the numerical code: Benchmark / speed up / parallelise / Use ```linalg```
   * Improve the documentation, write an IPython notebook that covers all implemented methods.
   * Algorithms to consider: KRR, K-PCA, SVM.
@@ -60,3 +61,4 @@ Code:
  * [incomplete Cholesky](https://github.com/karlnapf/kernel_exp_family/blob/master/kernel_exp_family/kernels/incomplete_cholesky.py) and [unit tests](https://github.com/karlnapf/kernel_exp_family/blob/master/tests/kernels/test_incomplete_cholesky.py) in Python
  * [scikit on approximate kernel methods](http://scikit-learn.org/stable/auto_examples/plot_kernel_approximation.html)
  * [Shogun class for random features](http://shogun-toolbox.org/doc/en/3.0.0/classshogun_1_1CRandomFourierDotFeatures.html)
+ * [recently merged Nystrom version of KRR](https://github.com/shogun-toolbox/shogun/pull/3172)
