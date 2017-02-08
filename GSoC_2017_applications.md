@@ -5,7 +5,7 @@ This year, we would like to try something new: **using** Shogun on “real world
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
- * [Lea] (Lea%20Goetz)(github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
+ * [Lea] (Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
 
 ### Difficulty & Requirements
 Totally depends on what you are after. 
