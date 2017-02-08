@@ -1,10 +1,9 @@
-# Shogun detox
-
-(currently copy paste from 2016)
+# Shogun detox 2, continuing from [last year](https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)
 
 ### Mentors
- * [Soumyajit](Soumyajit%20De%20[Rahul]) (github: [lambday](https://github.com/lambday), IRC: lambday)
- * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
+ * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
+ * [Pan](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
 
 ### Difficulty & Requirements
 **Medium.** But requires a lot of initiative and willingness to dive into existing code (that is not pretty).
@@ -13,8 +12,6 @@ You need know
  * Shogun's internals (to an extend)
  * C++
  * Software engineering principles
- * Optional: Libraries for serialisation, file handling, etc
- * Optional: Linear algebra
 
 ### Description
 Every line of code in SHOGUN has a long history and have gone through
@@ -29,15 +26,13 @@ aspects.  In addition, lots of new technologies have shown up
 since some parts of the code have been written, which allows us to do
 even cooler things with less code now.
 
-We want this project to improve maintainability, stablility, and
+We want this project to improve maintainability, stability, and
 beauty:
 *  Making heavily used base classes more lightweight to improve
 performance and memory consumption.  
  * Use new and cool technologies
  * New language features (think of C++1x) 
  * and more
-
-The project might also contain parts of the (outdated) [linalg project](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2015_project_linalg).
 
 ### Is this project for you?
 The target group of this project are people with C/C++ background,
@@ -84,22 +79,27 @@ Here are some sub-projects. We are open for more:
    * Working title: Dirty deeds done with with binary data.
    * Alternative working title: Beat the NIH out of here!
 
-  SHOGUN brings its own Serialization framework, which provides a lot
-  of functionality and brings *a lot of code*.  Deep-copy of objects?
-  Checking equality?  Dump objects to disk and get 'em back?  All done
-  in here.  Thousands lines of code, uncountable many switch-case
+  [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), we implemented a new cerealisation framework, which needs some love. 
+ And the old one needs to die!  Deep-copy of objects? Checking equality?  Dump objects to disk and get 'em back?  All done  used to be done in here.  Thousands lines of code, uncountable many switch-case
   statements, and more special per-class and per-data-type code than we
   want to maintain.  Only one good reason why we didn't tackle it yet:
-  It's working.
+  It used to work working.
 
 * Smart pointers
  tl;dr: We want to stop making use of ```SG_REF```, but use c++11 magic instead.
 
+* Ancient multi-threading code
+ tl;dr: We want to get rid of the old threading code that is: unusable, unmaintainable, and uncool. Replace with openmp or similar.
+
+* Progress bars and premature stopping
+ tl;dr: We want to have unified progress bars in Shogun (using `SG_PROGRESS`). It should be possible to prematurely stop algorithms in Shogun (and still getting some results if that makes sense).
+
+* Bug fixes.
+Shogun has many many bugs, we could actually fix some of them.
+
 ### Waypoints and initial work
-  What's to be done here depends on you.  First of all we need to
-  analyze and evaluate existing serialization frameworks.  Check if
-  we can use protobuf, Boost serialization, etc.  The minimal goal is
-  a small prototype to prove the idea.  The full-fletched solution
+  What's to be done here depends on you. The minimal goal is
+  a small prototype to prove the idea of the topic you are working on.  The full-fletched solution
   is, well, you guessed it: Hard work and lot of fame.
 
 ### Optional
@@ -110,9 +110,9 @@ It attempts to improve one of the biggest open problems we have in Shogun: Being
 
 ### Useful ressources
  * All core developers
- * https://github.com/shogun-toolbox/shogun/issues/2113
- * https://github.com/shogun-toolbox/shogun/issues/2999
  * https://github.com/shogun-toolbox/shogun/issues/2824
+ * https://github.com/shogun-toolbox/shogun/issues/3605
+ * https://github.com/shogun-toolbox/shogun/issues/3509
  * ...
 
 Data structures:
