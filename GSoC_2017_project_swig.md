@@ -1,13 +1,10 @@
-# SWIG, Matlab, and modular interfaces
-
-(currently copy paste from 2016)
+# SWIG interfaces: Matlab, Javascript, clean-ups
 
 Shogun's maybe biggest strength is that it supports a wide range of interfacing languages. This project is about polishing the interfaces, and extending them. In addition, we will clean up the testing framework.
 
 ### Mentors
+ * [Fernadno](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias), IRC: iglesias)
  * [Viktor Gal](http://maeth.com/) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
- * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
- * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
 
 ### Difficulty & Requirements
 Medium.
@@ -16,8 +13,9 @@ You need to know about
  * SWIG
  * Matlab
  * Shogun's modular interface framework
- * Shogun's testing framework
+ * Shogun's meta example / testing framework
  * Cmake
+ * javascript, Matlab
 
 ### Description
 This project is about adding Matlab to Shogun's modular interfaces. Since Matlab is the last language that we do not support via SWIG, we can then get ride of the static interfaces and migrate all code examples and tests. This leads to a huge reduction in Shogun's code base and therefore perfectly fits out this year's GSoC focus.
