@@ -31,6 +31,7 @@ Are you a creative person, whose interests are beyond "implementing new algorith
 
 ### Example Projects
 [Data Project - Elections](GSoC_2017_applications_elections)
+[Application Project - Interactive Webdemos](GSoC_2017_applications_webdemos)
 
 ### Waypoints and initial work
  * First step: a dataset or problem to work on, and an Ansatz
@@ -42,3 +43,5 @@ Are you a creative person, whose interests are beyond "implementing new algorith
 With a real world data project we can - finally - use the power of Shogun on data that really matter. E.g. in our example, understanding voter behaviour and predicting election outcomes is not just (one) holy grail of ML; the actual events have a huge impact on a lot of people's lifes. 
 
 ### Useful ressources
+
+* 
