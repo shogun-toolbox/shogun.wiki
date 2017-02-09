@@ -3,14 +3,15 @@
 2016 saw some spectacular popular votes, such as the UK “Brexit” referendum and the US presidential elections. Importantly, the outcomes of these votes were deemed surprising. For example, in the election of Donald Trump as 45th president of the United States major news coverage - up until very late during election night - predicted a win for Hillary Clinton. Can it be so difficult to predict understand and predict voters’s behaviour - even if there are only 2 options (when on the other hand whole personalities can be reconstructed from [someone’s facebook preferences](http://www.sciencemag.org/news/2013/03/facebook-preferences-predict-personality-traits)?  
 
 ## Mentors
- * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Lea](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
+ * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
 
 ### Difficulty and Requirements
 * Easy to Medium
-* data wrangling/ data analysis skills
-* some Shogun and Machine Learning basics
-* some statistics and background knowledge on elections/demographic analysis is helpful
+* High motivation and ability to organise yourself
+* Data wrangling/ data analysis skills
+* Some Shogun and Machine Learning basics
+* Some statistics and background knowledge on elections/demographic analysis is helpful
 
 
 ### Description
