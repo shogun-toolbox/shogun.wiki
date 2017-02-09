@@ -13,9 +13,7 @@ Totally depends on what you are after.
 Most important requirements:
  * you are extremely motivated and ready to work independently
  * some Shogun and Machine Learning basics
- * data wrangling/analysis/statistics skills
  * Docker (optional)
- * (background knowledge if your chosen real world data is very specific)
 
 ### Description
 We are looking for cool ideas of what is possible with the help of Shogun. Imagine you had 3 months and 5000 USD, what would you do?
