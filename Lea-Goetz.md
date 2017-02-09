@@ -4,6 +4,7 @@ irc: leagoetz
 
 ### Personal
 Occupation: PhD student at [Neural Computation Lab, UCL](http://www.dendrites.org)
+
 Interests: Neuroscience, Open-Source, Machine Learning, Classical Music, Rock Climbing
 
 ### Shogun
