@@ -8,6 +8,8 @@
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
  * [Rahul](https://github.com/shogun-toolbox/shogun/wiki/Soumyajit-De-%5BRahul%5D) (github: [lambday](https://github.com/lambday), IRC: lambday)
  * [Pan](https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox) (github: [OXPHOS](https://github.com/OXPHOS), IRC: OXPHOS)
+ * [Sanuj](https://gist.github.com/sanuj/62f576cdaa80ecaa781f78b4b9298de4) (github: [sanuj](https://github.com/sanuj), IRC: sanuj)
+
 
 ### Difficulty & Requirements
 **Medium.** But requires a lot of initiative and willingness to dive into existing code (that is not pretty).
@@ -65,6 +67,9 @@ Here are some sub-projects. We are open for more:
   statements, and more special per-class and per-data-type code than we
   want to maintain.  Only one good reason why we didn't tackle it yet:
   It used to work working.
+
+#### Plugins and tags finalization
+[Sanuj](https://gist.github.com/sanuj/62f576cdaa80ecaa781f78b4b9298de4) did a great job last in GSoC 2016 in writing a new parameter framework. We are working on integrating it, and this needs some more effort. Getting rid of old code, fully integrating new code. Tying thing together with the rest of the framework. Moving towards plugin architecture. Interesting topic!
 
 #### Smart pointers
 
