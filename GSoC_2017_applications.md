@@ -31,6 +31,7 @@ Are you a creative person, whose interests are beyond "implementing new algorith
 
 ### Example Projects
 [Data Project - Elections](GSoC_2017_applications_elections)
+
 [Application Project - Interactive Webdemos](GSoC_2017_applications_webdemos)
 
 ### Waypoints and initial work
