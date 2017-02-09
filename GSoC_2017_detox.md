@@ -127,7 +127,7 @@ Whatever you can imagine
 ### Why this is cool
 It attempts to improve one of the biggest open problems we have in Shogun: Being unable to move because of being chained the framework. A modern, slim Shogun is the dream of every of our developers :)
 
-### Useful ressources
+### Useful resources
  * All core developers
 
 Github issues, in particular 
