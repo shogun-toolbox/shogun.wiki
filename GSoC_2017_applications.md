@@ -39,9 +39,7 @@ Are you a creative person, whose interests are beyond "implementing new algorith
  * Topics for 3 major blog posts about the project.
  * Final step: Docker image to reproduce all results
 
-### Why this is cool
-With a real world data project we can - finally - use the power of Shogun on data that really matter. E.g. in our example, understanding voter behaviour and predicting election outcomes is not just (one) holy grail of ML; the actual events have a huge impact on a lot of people's lifes. 
-
 ### Useful ressources
 
-* 
+* [Map data examples](https://carto.com/data-library)
+* Example of mapping [bike accidents in London](http://collideoscope.org.uk/)
