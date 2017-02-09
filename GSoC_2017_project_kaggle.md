@@ -72,7 +72,7 @@ A successful project will produce a showcase of a data-science workflow applicat
 
 We have long wanted to do this project and we are excited that this summer it is finally happening!
 
-### Useful ressources
+### Useful resources
  * [Kaggle blog](http://blog.kaggle.com/)
  * [Intro to ML using Shogun](http://shogun.ml/notebook/latest/Introduction.html)
  * [XGBoost](http://xgboost.readthedocs.io/)
