@@ -67,7 +67,7 @@ Once the Shogun implementation runs competitive, we can look to gain further spe
 ### Why this is cool
 This project offers the chance to learn about many fundamental ML algorithms from a practical perspective, with a focus on efficiency. As the usual suspects are the most used algorithms by Shogun users, it is likely that many people will execute code that you wrote. 
 
-### Useful ressources
+### Useful resources
 Entrance issues:
  * https://github.com/shogun-toolbox/shogun/issues/2991
  * https://github.com/shogun-toolbox/shogun/issues/3054
