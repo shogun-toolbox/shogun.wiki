@@ -1,3 +1,5 @@
+(please read the general description of application projects [here](GSoC_2017_applications))
+
 # More fancy interactive web-demos
 
 A cute stand-alone GSoC project could be to pimp our [web-demos](https://github.com/shogun-toolbox/shogun-demo), like [binary classifier](http://demos.shogun-toolbox.org/classifier/binary/), [GP regression](http://demos.shogun-toolbox.org/regression/gp/), [hand-written digit recognition](http://demos.shogun-toolbox.org/application/ocr/). 
