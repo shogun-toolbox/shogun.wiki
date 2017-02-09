@@ -1,3 +1,5 @@
+(please read the general description of application projects [here](GSoC_2017_applications))
+
 # Example Data Project - Elections
 
 2016 saw some spectacular popular votes, such as the UK “Brexit” referendum and the US presidential elections. Importantly, the outcomes of these votes were deemed surprising. For example, in the election of Donald Trump as 45th president of the United States major news coverage - up until very late during election night - predicted a win for Hillary Clinton. Can it be so difficult to predict understand and predict voters’s behaviour - even if there are only 2 options (when on the other hand whole personalities can be reconstructed from [someone’s facebook preferences](http://www.sciencemag.org/news/2013/03/facebook-preferences-predict-personality-traits)?  
