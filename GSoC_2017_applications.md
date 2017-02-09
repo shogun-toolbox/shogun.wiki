@@ -39,7 +39,8 @@ Are you a creative person, whose interests are beyond "implementing new algorith
  * Topics for 3 major blog posts about the project.
  * Final step: Docker image to reproduce all results
 
-### Useful ressources
+### Resources
 
 * [Map data examples](https://carto.com/data-library)
 * Example of mapping [bike accidents in London](http://collideoscope.org.uk/)
+* Example of spatial/temporal analysis of [Twitter rumors](https://www.theguardian.com/uk/interactive/2011/dec/07/london-riots-twitter) and [how it was done](https://www.theguardian.com/news/datablog/2011/dec/08/twitter-riots-interactive)
