@@ -6,6 +6,13 @@
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Lea](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
 
+### Difficulty and Requirements
+* Easy to Medium
+* data wrangling/ data analysis skills
+* some Shogun and Machine Learning basics
+* some statistics and background knowledge on elections/demographic analysis is helpful
+
+
 ### Description
 
 Europe has a year of crucial elections ahead of itself, for example France presidential elections, Germany parliamentary elections. The challenge of this GSoC Data Project will be to use Shogun tools in addition to classical data analysis of voter characteristics and understand the election results. Depending on your interest, we can put the focus on mapping voter characteristics or predicting/explaining election outcomes (see for example the [Digital Times analysis](https://medium.com/digital-times/the-election-explained-by-the-times-data-team-482d3ab95f5c#.b23thjo7e) of the UK 2015 elections which explains their method and even provides [code](https://github.com/times/data)). 
