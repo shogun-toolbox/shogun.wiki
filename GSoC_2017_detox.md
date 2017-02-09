@@ -6,6 +6,7 @@
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
+ * [Rahul](https://github.com/shogun-toolbox/shogun/wiki/Soumyajit-De-%5BRahul%5D) (github: [lambday](https://github.com/lambday), IRC: lambday)
  * [Pan](https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox) (github: [OXPHOS](https://github.com/OXPHOS), IRC: OXPHOS)
 
 ### Difficulty & Requirements
