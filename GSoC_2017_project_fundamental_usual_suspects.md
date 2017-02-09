@@ -15,6 +15,7 @@ involved in Shogun itself. Make sure to subscribe to the mailing list to get a f
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * [Rahul](https://github.com/shogun-toolbox/shogun/wiki/Soumyajit-De-%5BRahul%5D) (github: [lambday](https://github.com/lambday), IRC: lambday)
  * [Ryan Curtin](https://github.com/rcurtin)
 
 ### Difficulty & Requirements
