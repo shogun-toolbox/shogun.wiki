@@ -29,7 +29,7 @@ Europe has a year of crucial elections ahead of itself, for example France presi
 * Document the process and show the results - blog entries, a sleek (interactive) visualisation
 
 ### Why this is cool
-With a real world data project we can - finally - use the power of Shogun on data that really matter. In particular, understanding voter behaviour is not just interesting and of immense political importance; predicting election outcomes is also a notoriously difficult challenge - and the actual events have a huge impact on a lot of people's lifes. So making the right prediction or providing a good explanation for the result really matters!
+With a data project we can - finally - use the power of Shogun on real world data. In particular, understanding voter behaviour is not just interesting and of immense political importance; predicting election outcomes is also a notoriously difficult challenge - and the actual events have a huge impact on a lot of people's lifes. So making the right prediction or providing a good explanation for the result really matters!
 
 ### Useful resources
 * Predicted wins for Clinton from [CNN](http://money.cnn.com/2016/11/01/news/economy/hillary-clinton-win-forecast-moodys-analytics/) and [FiveThirtyEight](https://projects.fivethirtyeight.com/2016-election-forecast/)
