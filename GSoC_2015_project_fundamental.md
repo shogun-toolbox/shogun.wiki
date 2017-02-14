@@ -1,5 +1,5 @@
 # Fundamental Machine Learning Algorithms
-**Linear Latent Gaussian Models: Linear and non-linear output**
+**Linear Latent Gaussian Models: Linear and non-linear output. Proper software engineering for the framework API/internals**
 
 Fundamental ML, adding one of the most useful and successful algorithms.
 
