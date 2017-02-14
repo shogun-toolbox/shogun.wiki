@@ -1,7 +1,7 @@
 # Fundamental Machine Learning Algorithms
 **Linear Latent Gaussian Models: Linear and non-linear output**
 
-Fundamental ML, continuing where we stopped [last year](https://www.google-melange.com/gsoc/project/details/google/gsoc2014/mazumdarparijat/5738600293466112).
+Fundamental ML, adding one of the most useful and successful algorithms.
 
 Project proposed by [Alessandro](https://github.com/ialong)
 
