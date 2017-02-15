@@ -1,5 +1,5 @@
 # Getting involved
-Welcome to our FAQ on how to get involved with Shogun and [Google Summer of Code](https://github.com/shogun-toolbox/shogun/wiki/Google%20Summer%20of%20Code%202017%20Projects). While this FAQ is mostly written for GSoC students, it also contains lots of useful tips for getting involved in general. If you can't find what you're looking for, contact us. [EVERYONE](http://blog.smartbear.com/programming/14-ways-to-contribute-to-open-source-without-being-a-programming-genius-or-a-rock-star/) is welcome to contribute.
+Welcome to our FAQ on how to get involved with Shogun and [Google Summer of Code](https://github.com/shogun-toolbox/shogun/wiki/Google%20Summer%20of%20Code%202017%20Projects). While this FAQ is mostly written for GSoC students, it also contains lots of useful tips for getting involved in general. If you can't find what you're looking for, contact us. 
 
 ## First steps - “Shogun seems huge (and messy), where do I start?”
 Shogun **is** huge and messy. Half of the fun is that nobody really understands all parts of it. But don't be intimidated, the basics are very simple ;)
@@ -54,3 +54,16 @@ All code that you write is directly merged into our development branch because w
 In addition, a big part of every GSoC project with us is a final report in the form of a [notebook](http://shogun.ml/showroom), or a [blog post](GSoC-follow-up-blog-posts). You should plan the final two weeks as time to write this - it is the most visible part of your project and therefore it should receive a lot of love. To help you with this, there is a peer-review from among our students at the end of GSoC: another student will review your code with respect to (interface) documentation, usability, and bugs - and you do the same with their work. In the optimal case, you write an example or notebook extension for each other. 
 
 As we are aiming to change our license model from GPL to BSD style license, we will require all code to be submitted under this new model.
+
+# I'm not a very good programmer - can I contribute in other ways?
+YES, YOU CAN! Don't be shy.
+
+Check out this article on SmartBear about [14 Ways to contribute to open source without being a programming genius or a rock star](http://blog.smartbear.com/programming/14-ways-to-contribute-to-open-source-without-being-a-programming-genius-or-a-rock-star/). Here are our favourites:
+
+1. Get to know Shogun better
+
+Join the mailing list, follow us on Twitter (@ShogunToolbox), keep up with our [Blog](http://shogun.ml/) and talk to us in [IRC](http://webchat.freenode.net/?channels=shogun&uio=d4)
+
+2. Make Shogun easier to understand for Newbies aka Documentation
+
+Try to use Shogun and where you struggle - this might be due to a badly written documentation rather than a lack of skill on your side. So go ahead and improve the documentation so that it would have helped you - the easier to follow the documentation, the better. 
