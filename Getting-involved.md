@@ -1,5 +1,5 @@
 # Getting involved
-Welcome to our FAQ on how to get involved with Shogun and [Google Summer of Code](https://github.com/shogun-toolbox/shogun/wiki/Google%20Summer%20of%20Code%202017%20Projects). While this FAQ is mostly written for GSoC students, it also contains lots of useful tips for getting involved in general. If you can't find what you're looking for, contact us. 
+Welcome to our FAQ on how to get involved with Shogun and [Google Summer of Code](https://github.com/shogun-toolbox/shogun/wiki/Google%20Summer%20of%20Code%202017%20Projects). While this FAQ is mostly written for GSoC students, it also contains lots of useful tips for getting involved in general. If you can't find what you're looking for, contact us. [EVERYONE](http://blog.smartbear.com/programming/14-ways-to-contribute-to-open-source-without-being-a-programming-genius-or-a-rock-star/) is welcome to contribute.
 
 ## First steps - “Shogun seems huge (and messy), where do I start?”
 Shogun **is** huge and messy. Half of the fun is that nobody really understands all parts of it. But don't be intimidated, the basics are very simple ;)
