@@ -28,6 +28,7 @@ In addition to the technical project, **all** students will:
 
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
+ * [**The low hanging fruit**](GSoC_2017_low_hanging_fruit)
  * [**Shogun Detox II**](GSoC_2017_detox)
  * [**Efficient ML: The usual suspects II**](GSoC_2017_project_fundamental_usual_suspects)
  * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
