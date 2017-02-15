@@ -60,10 +60,10 @@ YES, YOU CAN! Don't be shy.
 
 Check out this article on SmartBear about [14 Ways to contribute to open source without being a programming genius or a rock star](http://blog.smartbear.com/programming/14-ways-to-contribute-to-open-source-without-being-a-programming-genius-or-a-rock-star/). Here are our favourites:
 
-*1. Get to know Shogun better*
+**1. Get to know Shogun better**
 
 Join the mailing list, follow us on Twitter (@ShogunToolbox), keep up with our [Blog](http://shogun.ml/) and talk to us in [IRC](http://webchat.freenode.net/?channels=shogun&uio=d4)
 
-*2. Make Shogun easier to understand for Newbies aka Documentation*
+**2. Make Shogun easier to understand for Newbies aka Documentation**
 
 Try to use Shogun and where you struggle - this might be due to a badly written documentation rather than a lack of skill on your side. So go ahead and improve the documentation so that it would have helped you - the easier to follow the documentation, the better. 
