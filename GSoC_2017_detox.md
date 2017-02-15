@@ -146,6 +146,3 @@ Data structures:
  * TParameter
  * all FileReader instances
  * CFeatures
-
-
-Get back to the [main projects page](Google%20Summer%20of%20Code%202016%20Projects).
