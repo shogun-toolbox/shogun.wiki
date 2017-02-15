@@ -45,6 +45,8 @@ Involved algorithms definitely would include (but there are many more candidates
 As an example, have a look at the (solved) issue [#2987](https://github.com/shogun-toolbox/shogun/issues/2987), which illustrates the problems on KMeans: It is slow, partly wrong, and does not scale.
 Another example is [#3048](https://github.com/shogun-toolbox/shogun/issues/3048) which shows the kinds of discussions we have around this topic.
 
+In addition, we want to clean up the multi-core implementations of our algorithms, cleaning up old (messy) pthreads code using openmp, thread safety, cache locality, etc. See [this](https://github.com/shogun-toolbox/shogun/pull/3124) or [this](https://github.com/shogun-toolbox/shogun/pull/3621) patch for examples.
+
 ### Waypoints and initial work
 After having identified a number of algorithms, the typical approach would be to
 
@@ -71,3 +73,5 @@ This project offers the chance to learn about many fundamental ML algorithms fro
 Entrance issues:
  * https://github.com/shogun-toolbox/shogun/issues/2991
  * https://github.com/shogun-toolbox/shogun/issues/3054
+ * https://github.com/shogun-toolbox/shogun/pull/3621
+ * https://github.com/shogun-toolbox/shogun/pull/3124
