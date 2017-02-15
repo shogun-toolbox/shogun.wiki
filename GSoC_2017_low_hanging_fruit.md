@@ -2,6 +2,8 @@
 
 Let's face it, Shogun is not in a healthy state. Recent research suggests that taking part in a [5-a-day-scheme](https://en.wikipedia.org/wiki/5_A_Day) offer various health-benefits. This project is about getting your hands on fruits -- low hanging fruits. Let's pick them all!
 
+It is most likely that we will organise a group-harvest this GSoC -- all students will be involved in identifying, collection, and picking/pickling.
+
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
