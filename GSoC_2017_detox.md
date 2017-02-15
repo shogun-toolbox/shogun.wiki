@@ -62,7 +62,7 @@ Here are some sub-projects. We are open for more:
    * Working title: Dirty deeds done with with binary data.
    * Alternative working title: Beat the NIH out of here!
 
-  [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), we implemented a new cerealisation framework, which needs some love. 
+  [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), Pan implemented a new cerealisation framework, which needs some love. 
  And the old one needs to die!  Deep-copy of objects? Checking equality?  Dump objects to disk and get 'em back?  All done  used to be done in here.  Thousands lines of code, uncountable many switch-case
   statements, and more special per-class and per-data-type code than we
   want to maintain.  Only one good reason why we didn't tackle it yet:
@@ -77,7 +77,7 @@ Here are some sub-projects. We are open for more:
 
 #### Ancient multi-threading code
 
- tl;dr: We want to get rid of the old threading code that is: unusable, unmaintainable, and uncool. Replace with openmp or similar.
+ tl;dr: We want to get rid of the old threading code that is: unusable, unmaintainable, and uncool. Replace with openmp or similar. [Example](https://github.com/shogun-toolbox/shogun/pull/3621)
 
 #### Progress bars and premature stopping
 
@@ -130,7 +130,8 @@ It attempts to improve one of the biggest open problems we have in Shogun: Being
 ### Useful resources
  * All core developers
 
-Github issues, in particular 
+Github issues / pull requests, in particular 
+ * https://github.com/shogun-toolbox/shogun/pull/3621
  * https://github.com/shogun-toolbox/shogun/issues/1991
  * https://github.com/shogun-toolbox/shogun/issues/2824
  * https://github.com/shogun-toolbox/shogun/issues/3605
