@@ -26,6 +26,7 @@ In addition to the technical project, **all** students will:
  * jointly help our ever growing [issue list](https://github.com/shogun-toolbox/shogun/milestones) and work on a release
  * contribute to our [GSoC blog](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
  *  [**The low hanging fruit project**](GSoC_2017_low_hanging_fruit)
+
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
  * [**Shogun Detox II**](GSoC_2017_detox)
