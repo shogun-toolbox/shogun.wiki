@@ -25,10 +25,9 @@ In addition to the technical project, **all** students will:
  * peer-review a fellow student's work
  * jointly help our ever growing [issue list](https://github.com/shogun-toolbox/shogun/milestones) and work on a release
  * contribute to our [GSoC blog](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
-
+ *  [**The low hanging fruit project**](GSoC_2017_low_hanging_fruit)
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
- * [**The low hanging fruit**](GSoC_2017_low_hanging_fruit)
  * [**Shogun Detox II**](GSoC_2017_detox)
  * [**Efficient ML: The usual suspects II**](GSoC_2017_project_fundamental_usual_suspects)
  * [**A Kaggle-style pipeline for supervised learning**](GSoC_2017_project_kaggle)
