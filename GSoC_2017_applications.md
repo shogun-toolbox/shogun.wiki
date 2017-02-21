@@ -30,9 +30,11 @@ Below is an idea for a project that will give you a flavour - but a flavour only
 Are you a creative person, whose interests are beyond "implementing new algorithms", and who thrives in applying Machine Learning to real problems? Then this project is for you!
 
 ### Example Projects
-[Data Project - Elections](GSoC_2017_applications_elections)
+ * [Data Project - Elections](GSoC_2017_applications_elections)
+ * [Application Project - Interactive Webdemos](GSoC_2017_applications_webdemos)
+ * Integrate Shogun with [zepelin](https://zeppelin.apache.org/docs/0.7.0/)
 
-[Application Project - Interactive Webdemos](GSoC_2017_applications_webdemos)
+
 
 ### Waypoints and initial work
  * First step: a dataset or problem to work on, and an Ansatz
