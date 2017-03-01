@@ -36,7 +36,7 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
    * [Election data analysis](GSoC_2017_applications_elections)
    * [More fancy web-demos](GSoC_2017_applications_webdemos)
  * [**SWIG interfaces: Matlab, Javascript, clean-ups**](GSoC_2017_project_swig)
-
+ * [**Amalgamation**](GSoC_2017_Amalgamation)
 
 ### New Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
