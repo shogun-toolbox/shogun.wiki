@@ -15,7 +15,8 @@ Quicklink: [Google Summer of Code 2017 projects](Google Summer of Code 2017 Proj
   * [Future ideas](Future-ideas)
 
 ### Documents
- * [Dev meetings](Shogun-developer-meetings).
+ * [Code of conduct](Code-of-conduct)
+ * [Dev meetings](Shogun-developer-meetings)
 
 ### Google Summer of Code
 
