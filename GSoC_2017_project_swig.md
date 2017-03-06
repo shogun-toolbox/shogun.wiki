@@ -3,7 +3,7 @@
 One of Shogun's biggest strengths is that it supports a wide range of interfacing languages. This project is about polishing the interfaces and extending them. In addition, we will clean up the testing framework.
 
 ### Mentors
- * [Fernadno](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias), IRC: iglesias)
+ * [Fernando](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias), IRC: iglesias)
  * [Viktor Gal](http://maeth.com/) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
 
 ### Difficulty & Requirements
