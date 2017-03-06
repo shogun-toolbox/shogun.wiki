@@ -3,8 +3,8 @@ Email: fernando.iglesiasg@gmail.com
 irc: iglesiasg
 
 ### Personal
-Occupation: Marie Curie research fellow at [Thales Nederland](www.thalesgroup.com/en/homepage/netherlands) and PhD student at [the University of Twente](http://www.utwente.nl/en/), associated with [the faculty of EEMCS](http://www.utwente.nl/en/education/eemcs/).
-Research interests: statistical signal processing and information fusion. Mainly, the application of Bayesian statistics and Monte Carlo methods to target tracking.
+Occupation: [BallJames](https://www.balljames.scisports.com/) software engineer at SciSports in Enschede, The Netherlands.
+Research interests: statistical signal processing (mainly Monte Carlo methods) and graph signal processing. Bayesian multiple object tracking.
 Other interests: machine learning in education and open source, the amazing evolution of robotics, competitive programming as a tool to improve problem solving skills, fitness, travel, and video games.
 
 ### Shogun
@@ -15,7 +15,6 @@ At the end of 2012 and during the first half of 2013, Fernando used Shogun for h
 During the summer of 2013, Fernando implemented in Shogun the metric learning algorithm known as [Large Margin Nearest Neighbours](http://www.cse.wustl.edu/~kilian/code/lmnn/lmnn.html) (LMNN) and applied it to a [metagenomics data set](http://nbviewer.ipython.org/gist/iglesias/6576096). This work was performed under the supervision of Georg Zeller.
 
 ### Ask him about
- * The primal SO-SVM and its implementation in Shogun.
- * k-NN and LMNN.
- * [Using valgrind to catch memory leaks and profiling Shogun code](http://iglesiashogun.wordpress.com/2012/07/14/a-memory-leak-killer-combination/).
+ * GSoC student experience in Shogun: primal SO-SVM and LMNN.
+ * [Profiling Shogun code](http://iglesiashogun.wordpress.com/2012/07/14/a-memory-leak-killer-combination/).
  * Anything else :-)
