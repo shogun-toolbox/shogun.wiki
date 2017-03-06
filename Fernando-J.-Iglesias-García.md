@@ -1,5 +1,5 @@
 ### Contact
-Email: fernando.iglesiasg@gmail.com
+Email: GMail.com address: fernando[dot]iglesiasg
 irc: iglesiasg
 
 ### Personal
