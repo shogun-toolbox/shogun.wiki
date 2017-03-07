@@ -15,6 +15,7 @@ In no particular ordering, potentially incomplete. See also [individual contribu
  * [Lea Goetz, irc: leagoetz](Lea Goetz)
 
  * [Wu Lin, irc: yorkerlin](Wu Lin)
+ * [Pan Deng, irc: OXPHOS](Pan-Deng)
 
 ## Inactive members:
  * [Thoralf Klein, irc: thoralf](Thoralf Klein)
