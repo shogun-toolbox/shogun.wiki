@@ -9,8 +9,10 @@ This is an (incomplete) list of our GSoC 2017 mentors (and hopefully soon studen
  * [Wu Lin](Wu-Lin) (github: [yorkerlin](https://github.com/yorkerlin), IRC: yorkerlin)
  * [Fernadno Iglesias](Fernando-J.-Iglesias-García) (github: [iglesiasg](https://github.com/iglesiasg))
  * [Dino Sejdinovic](http://www.csml.ucl.ac.uk/people/sejdinovic) (github: [sejdino](https://github.com/sejdino))
+ * [Pan Deng](Pan-Deng)(github: [OXPHOS](https://github.com/OXPHOS), IRC: OXPHOS)
  * [Emtiyaz Khan](http://www.cs.ubc.ca/~emtiyaz/)
  * [Arthur Gretton](http://www.gatsby.ucl.ac.uk/~gretton/)
  * [Gunnar Rätsch](http://cbio.mskcc.org/research/ratsch-research-group/)
+ 
 
 In addition, ask any of the [Shogun-team](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) members and [past year GSoC students](GSoC-follow-up-blog-posts).
