@@ -5,6 +5,8 @@ See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went in the
 
 *First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aopen+is%3Aissue+label%3Aentrance). Note that **we explicitly encourage female students to apply**.
 
+**Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow**
+
 See [here](GSoC_2017_mentors_students) for the list of participating mentors and students.
 
 # Main focus
