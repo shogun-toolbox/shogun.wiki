@@ -2,7 +2,7 @@
 
 ## Reporting Inappropriate Conduct
 
-If you have experienced or witnessed behavior that violates the Shogun Code of Conduct, please reach out to Shogun developer Heiko Strathmann via email or IRC. The Shogun team takes reports of misconduct very seriously and is committed to preserving and maintaining the welcoming nature of our project.
+If you have experienced or witnessed behavior that violates the Shogun Code of Conduct, please [use the complaint form](https://goo.gl/forms/Prf0yK126KTeC3X22). The Shogun team takes reports of misconduct very seriously and is committed to preserving and maintaining the welcoming nature of our project.
 
 ## Contributor Code of Conduct ​
 
