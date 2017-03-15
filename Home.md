@@ -1,6 +1,6 @@
 Welcome to the Shogun wiki!
 
-Quicklink: [Google Summer of Code 2017 projects](Google Summer of Code 2017 Projects)
+Quicklink: [Google Summer of Code 2017 projects](Google-Summer-of-Code-2017-Projects)
 
 ### Main readmes
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
@@ -21,8 +21,8 @@ Quicklink: [Google Summer of Code 2017 projects](Google Summer of Code 2017 Proj
 ### Google Summer of Code
 
  * [Follow up blog posts](GSoC-follow-up-blog-posts)
- * [2017 projects](Google Summer of Code 2017 Projects)
- * [2016 projects](Google Summer of Code 2016 Projects)
+ * [2017 projects](Google-Summer-of-Code-2017-Projects)
+ * [2016 projects](Google-Summer-of-Code-2017-Projects)
 
 ### Etc.
  * [Shogun and OpenCV](http://github.com/shogun-toolbox/shogun/blob/develop/doc/OpenCV_docs/OpenCV-integration-examples.md).
