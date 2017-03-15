@@ -13,8 +13,8 @@
 
 * GSoC
   * [Follow ups](GSoC-follow-up-blog-posts)
-  * [2016 projects](Google Summer of Code 2016 Projects)
-  * [2017 projects](Google Summer of Code 2017 Projects)
+  * [2016 projects](Google-Summer-of-Code-2016-Projects)
+  * [2017 projects](Google-Summer-of-Code-2017-Projects)
 
 * Credits
  * [Authors](AUTHORS)
