@@ -3,10 +3,10 @@ The Shogun Team  {#authors}
 
 In no particular ordering, potentially incomplete. See also [individual contributions](CONTRIBUTIONS).
 
-## Active members :
+## Active members 
  * Sören Sonnenburg, irc: sonney2k
  * Gunnar Rätsch
- * [Sergey Lisitsyn](Sergey Lisitsyn), irc: lisitsyn
+ * [Sergey Lisitsyn, irc: lisitsyn] (Sergey Lisitsyn)
  * [Heiko Strathmann, irc: HeikoS](Heiko Strathmann)
  * [Fernando J. Iglesias García, irc: iglesiasg](Fernando J. Iglesias García)
  * [Soumyajit De, irc: lambday](Soumyajit De [Rahul])
