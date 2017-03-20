@@ -6,20 +6,20 @@ In no particular ordering, potentially incomplete. See also [individual contribu
 ## Active members 
  * Sören Sonnenburg, irc: sonney2k
  * Gunnar Rätsch
- * [Sergey Lisitsyn, irc: lisitsyn](Sergey Lisitsyn)
- * [Heiko Strathmann, irc: HeikoS](Heiko Strathmann)
- * [Fernando J. Iglesias García, irc: iglesiasg](Fernando J. Iglesias García)
- * [Soumyajit De, irc: lambday](Soumyajit De [Rahul])
- * [Viktor Gal, irc: wiking](Viktor Gal)
- * [Björn Esser, irc: besser82](Bjoern Esser)
+ * [Sergey Lisitsyn, irc: lisitsyn](Sergey%20Lisitsyn)
+ * [Heiko Strathmann, irc: HeikoS](Heiko%20Strathmann)
+ * [Fernando J. Iglesias García, irc: iglesiasg](Fernando-J.-Iglesias-García)
+ * [Soumyajit De, irc: lambday](Soumyajit%20De%20[Rahul])
+ * [Viktor Gal, irc: wiking](Viktor%20Gal)
+ * [Björn Esser, irc: besser82](Bjoern%20Esser)
  * [Lea Goetz, irc: leagoetz](Lea-Goetz)
 
  * [Wu Lin, irc: yorkerlin](Wu-Lin)
  * [Pan Deng, irc: OXPHOS](Pan-Deng)
 
 ## Inactive members:
- * [Thoralf Klein, irc: thoralf](Thoralf Klein)
- * [Kevin Hughes, irc: pickle27](Kevin Hughes)
+ * [Thoralf Klein, irc: thoralf](Thoralf%20Klein)
+ * [Kevin Hughes, irc: pickle27](Kevin%20Hughes)
  * Christian Widmer
  * Shashwat Lal Das
  * Sebastian Henschel
