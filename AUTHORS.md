@@ -12,9 +12,9 @@ In no particular ordering, potentially incomplete. See also [individual contribu
  * [Soumyajit De, irc: lambday](Soumyajit De [Rahul])
  * [Viktor Gal, irc: wiking](Viktor Gal)
  * [Björn Esser, irc: besser82](Bjoern Esser)
- * [Lea Goetz, irc: leagoetz](Lea Goetz)
+ * [Lea Goetz, irc: leagoetz](Lea-Goetz)
 
- * [Wu Lin, irc: yorkerlin](Wu Lin)
+ * [Wu Lin, irc: yorkerlin](Wu-Lin)
  * [Pan Deng, irc: OXPHOS](Pan-Deng)
 
 ## Inactive members:
