@@ -89,8 +89,10 @@ Shogun has many many bugs, we could actually fix some of them. Pick your favouri
 https://github.com/shogun-toolbox/shogun/labels/BUG
 https://github.com/shogun-toolbox/shogun/labels/bugfixing
 
-#### File readers.
+#### ~~File readers.~~
 
+
+  NOTE: This is such a big topic that we decided to not make it part of the project this year.
   tl;dr: File IO and parsing done right using modern C++.
 
   SHOGUN contains tons (how many lines?) of code to just parse input
