@@ -92,7 +92,7 @@ https://github.com/shogun-toolbox/shogun/labels/bugfixing
 #### ~~File readers.~~
 
 
-  NOTE: This is such a big topic that we decided to not make it part of the project this year.
+  **NOTE**: This is such a big topic that we decided to not make it part of the project this year.
   tl;dr: File IO and parsing done right using modern C++.
 
   SHOGUN contains tons (how many lines?) of code to just parse input
@@ -113,9 +113,10 @@ https://github.com/shogun-toolbox/shogun/labels/bugfixing
   of feature classes in algorithm code; online algorithms not possible
   on non-stream features.
 
-  Buzzword bingo:  Separation of concerns; finding invariants in
+  Buzzword bingo:  Iterators(!), Separation of concerns; finding invariants in
   the existing classes; redesign of features APIs; going back to the
   board and analyze what's really needed; gain flexibility.
+
 
 ### Waypoints and initial work
 
