@@ -2,6 +2,8 @@
 
 This year, we would like to try something new: **using** Shogun on “real world” data to demonstrate its capabilities beyond recognising [handwritten digits](http://demos.shogun-toolbox.org/application/ocr/) or [Iris species](http://www.shogun-toolbox.org/notebook/latest/KMeans.html). In practice, this will involve a mix of using and modifying Shogun. The idea is that the projects are stand-alone and the result is something really cool.
 
+**Important:** While these projects have an analysis part where you try to figure out what is going on in your data, the major part should be of a technical/productive nature, i.e. you product things that you can show to us and we can show to others. Ideally, the analysis is done before GSOC start so that you can hit the ground running.
+
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
@@ -33,8 +35,6 @@ Are you a creative person, whose interests are beyond "implementing new algorith
  * [Data Project - Elections](GSoC_2017_applications_elections)
  * [Application Project - Interactive Webdemos](GSoC_2017_applications_webdemos)
  * Integrate Shogun with [zepelin](https://zeppelin.apache.org/docs/0.7.0/)
-
-
 
 ### Waypoints and initial work
  * First step: a dataset or problem to work on, and an Ansatz
