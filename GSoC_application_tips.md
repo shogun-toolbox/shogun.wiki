@@ -1,6 +1,7 @@
 This is an - as yet - unordered collection of things that we frequently encounter in applications. If you can avoid them/ follow the advice here, you can easily improve your application. 
 
-### Be specific and provide a proof of concept/example ###
+### Be specific ###
+
  * *"I will try to use predict/classify/fit X"*
 
 better: 
@@ -9,4 +10,12 @@ better:
 
 even better: 
 
-Whenever you say something like this, it would be great if you could back the statement up with some example or proof of concept. That could be a plot or even using Shogun in a very simple way, e.g. an IPython notebook. It does not have to be complicated (could be as simple a simple fit/clustering, comparing two histograms, etc) - just something to show that what you're suggesting makes sense. This would make a great addition for the application.
+### Provide a proof of concept/example ###
+
+Whenever you say something like the statement above, it would be great if you could back the statement up with some example or proof of concept. That could be a plot or even using Shogun in a very simple way, e.g. an IPython notebook. It does not have to be complicated (could be as simple a simple fit/clustering, comparing two histograms, etc) - just something to show that what you're suggesting makes sense. This would make a great addition for the application.
+
+### Timeline/Deliverables ###
+
+All deliverables should obey the **be specific** and **provide a proof of concept** rule. In particular with deliverables, they should also be *REALISTIC*, and for this, it helps to be as concrete as possible - it will structure your project and it will be a piece of cake to meet our expectations and pass the evaluation if you know exactly what you need to do. 
+
+Sometimes people are afraid that they will be judged on not meeting concrete deliverables and therefore consider it safer to state them only vaguely. This is a misconception and might be interpreted as a lack of thought that you put into your application - if you think clearly about your project and discuss with your mentors, you will be able to come up with realistic, concrete deliverables and you will be able to meet them. If something really takes longer on the way due to unexpected technical problems - we are all humans and can talk to each other. If there is a good reason for it, some of the deliverables might change along the way. But they need to be concrete to begin with.
