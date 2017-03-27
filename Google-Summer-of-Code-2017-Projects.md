@@ -3,9 +3,9 @@
 We ~~applied~~ are accepted to GSoC 2017. This page is our ideas page.
 See the [follow up blog posts](GSoC-follow-up-blog-posts) for how it went in the past.
 
-*First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aopen+is%3Aissue+label%3Aentrance). Note that **we explicitly encourage female students to apply**.
+*First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aopen+is%3Aissue+label%3Aentrance). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). **We explicitly encourage female students to apply**.
 
-**Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow**
+**Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
 See [here](GSoC_2017_mentors_students) for the list of participating mentors and students.
 
