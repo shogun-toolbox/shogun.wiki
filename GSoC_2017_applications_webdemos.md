@@ -11,7 +11,7 @@ These existing ones are nice, but a bit boring -- so let's push them to the next
  * [Lea](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz), IRC: leagoetz)
 
 ### Description
-The project would basically involve going crazy (and we mean it) with all the cool new visualisation frameworks out there, be creative with real-world datasets to be used in there, and creating a nice website to showcase the thing. (Such as this [mobility data visualisation](http://mobility.daliaresearch.com/) - except your project would of course showing of Shogun's algorithm on data, not just the data itself).
+The project would basically involve going crazy (and we mean it) with all the cool new visualisation frameworks out there, be creative with real-world datasets to be used in there, and creating a nice website to showcase the thing. (Such as this [mobility data visualisation](http://mobility.daliaresearch.com/) - except your project would of course be showing off Shogun's algorithm on data, not just the data itself).
 
 Some things we would like to see involve
  * Density estimation / spatial modelling for interactive maps
