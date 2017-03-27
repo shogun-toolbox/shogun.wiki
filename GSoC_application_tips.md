@@ -9,4 +9,4 @@ better:
 
 even better: 
 
-Whenever you say something like this, it would be great if you could back the statement up with some proof of concept. That could be a plot or even using Shogun in a very simple way. This can be as simple as comparing histograms or averages, but would make a great addition for the application.
+Whenever you say something like this, it would be great if you could back the statement up with some example or proof of concept. That could be a plot or even using Shogun in a very simple way, e.g. an IPython notebook. It does not have to be complicated (could be as simple a simple fit/clustering, comparing two histograms, etc) - just something to show that what you're suggesting makes sense. This would make a great addition for the application.
