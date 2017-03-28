@@ -14,6 +14,12 @@ even better:
 
 Whenever you say something like the statement above, it would be great if you could back the statement up with some example or proof of concept. That could be a plot or even using Shogun in a very simple way, e.g. an IPython notebook. It does not have to be complicated (could be as simple a simple fit/clustering, comparing two histograms, etc) - just something to show that what you're suggesting makes sense. This would make a great addition for the application.
 
+Please don't put statements as:
+
+ * I would use libraries XYZ to make interactive visualizations. For the back-end, I’d use ABC.
+
+Instead, make a mock-up, or send proof of concept code for your backend.
+
 ### Timeline/Deliverables ###
 
 All deliverables should obey the **be specific** and **provide a proof of concept** rule. In particular with deliverables, they should also be *REALISTIC*, and for this, it helps to be as concrete as possible - it will structure your project and it will be a piece of cake to meet our expectations and pass the evaluation if you know exactly what you need to do. 
