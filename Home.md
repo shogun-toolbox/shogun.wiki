@@ -21,7 +21,7 @@ Quicklink: [Google Summer of Code 2017 projects](Google-Summer-of-Code-2017-Proj
 ### Google Summer of Code
 
  * [Follow up blog posts](GSoC-follow-up-blog-posts)
- * [2017 projects](Google-Summer-of-Code-2016-Projects)
+ * [2017 projects](Google-Summer-of-Code-2017-Projects)
  * [2016 projects](Google-Summer-of-Code-2016-Projects)
 
 ### Etc.
