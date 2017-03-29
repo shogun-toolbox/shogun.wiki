@@ -56,6 +56,8 @@ with magic internals that are hidden in SHOGUN. :)
 ### Details
 Here are some sub-projects. We are open for more:
 
+**NOTE**: A GSoC project will address multiple (or ideally all) of those topics.
+
 #### Serialization framework finishing touches
 
   tl;dr: Dirty work with binary data.  Beat the NIH out of here!
