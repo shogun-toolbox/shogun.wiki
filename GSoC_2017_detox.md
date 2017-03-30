@@ -58,22 +58,36 @@ Here are some sub-projects. We are open for more:
 
 **NOTE**: A GSoC project will address multiple (or ideally all) of those topics.
 
+
+#### Plugins and tags finalization
+[Sanuj](https://gist.github.com/sanuj/62f576cdaa80ecaa781f78b4b9298de4) did a great job last in GSoC 2016 in writing a new parameter framework. We are working on integrating it, and this needs some more effort. Getting rid of old code, fully integrating new code. Tying thing together with the rest of the framework. Moving towards plugin architecture. Interesting topic!
+
+Key points
+
+ * Replace all `SG_ADD` with tags registration.
+ * Make sure Shogun still works afterwards
+ * Once `SG_ADD` is removed, serialization and `equals` will stop working, but they need to work, see serialization below.
+
+Initial work:
+
+ * Read the [docs on tags](https://github.com/shogun-toolbox/shogun/wiki/README_tags)
+ * Register member variables in a selected class in tag (without removing the SG_ADD yet)
+ * Think about automating the ref-actoring.
+
+
 #### Serialization framework finishing touches
-
-  tl;dr: Dirty work with binary data.  Beat the NIH out of here!
-   * Working title: Dirty deeds done with with binary data.
-   * Alternative working title: Beat the NIH out of here!
-
-  [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), Pan implemented a new cerealisation framework, which needs some love. 
+Once, tags are (more or less) integrated, serialization and `equals` will be next
+   [Last year]((https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox)), Pan implemented a new cerealisation framework, which needs some love. 
  And the old one needs to die!  Deep-copy of objects? Checking equality?  Dump objects to disk and get 'em back?  All done  used to be done in here.  Thousands lines of code, uncountable many switch-case
   statements, and more special per-class and per-data-type code than we
   want to maintain.  Only one good reason why we didn't tackle it yet:
   It used to work working.
 
-Key points of this part:
+Key points:
  * All `SG_ADD` instances need to be replaced (or extended, matter of discussion) with the new tag framework
  * Once a class's parameters are registered, the class needs to be serializable via cereal
  * Once that works, all old serialization code will be deleted
+ * An new `equals` method should also be easy from here
 
 Initial work:
  * Read and understand old serialization code (roughly), the [cereal feature branch](https://github.com/shogun-toolbox/shogun/tree/feature/cereal), and of course [cereal docs](http://uscilab.github.io/cereal/)
@@ -82,9 +96,6 @@ Initial work:
   * Register its parameters in the tags framework
   * Add a `dump` method to `CSGObject` that uses existing cereal code
   * Write a test to ensure serialization works.
-
-#### Plugins and tags finalization
-[Sanuj](https://gist.github.com/sanuj/62f576cdaa80ecaa781f78b4b9298de4) did a great job last in GSoC 2016 in writing a new parameter framework. We are working on integrating it, and this needs some more effort. Getting rid of old code, fully integrating new code. Tying thing together with the rest of the framework. Moving towards plugin architecture. Interesting topic!
 
 #### Smart pointers
 
@@ -138,6 +149,8 @@ https://github.com/shogun-toolbox/shogun/labels/bugfixing
   What's to be done here depends on you. The minimal goal is
   a small prototype to prove the idea of the topic you are working on.  The full-fletched solution
   is, well, you guessed it: Hard work and lot of fame.
+
+**Extremely important** Producing documents that will code the touched internals of Shogun to make future developers' lives easier.
 
 ### Optional
 Whatever you can imagine
