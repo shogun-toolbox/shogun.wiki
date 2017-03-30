@@ -70,6 +70,19 @@ Here are some sub-projects. We are open for more:
   want to maintain.  Only one good reason why we didn't tackle it yet:
   It used to work working.
 
+Key points of this part:
+ * All `SG_ADD` instances need to be replaced (or extended, matter of discussion) with the new tag framework
+ * Once a class's parameters are registered, the class needs to be serializable via cereal
+ * Once that works, all old serialization code will be deleted
+
+Initial work:
+ * Read and understand old serialization code (roughly), the [cereal feature branch](https://github.com/shogun-toolbox/shogun/tree/feature/cereal), and of course [cereal docs](http://uscilab.github.io/cereal/)
+ * Draft a prototype:
+  * Take a Shogun class
+  * Register its parameters in the tags framework
+  * Add a `dump` method to `CSGObject` that uses existing cereal code
+  * Write a test to ensure serialization works.
+
 #### Plugins and tags finalization
 [Sanuj](https://gist.github.com/sanuj/62f576cdaa80ecaa781f78b4b9298de4) did a great job last in GSoC 2016 in writing a new parameter framework. We are working on integrating it, and this needs some more effort. Getting rid of old code, fully integrating new code. Tying thing together with the rest of the framework. Moving towards plugin architecture. Interesting topic!
 
