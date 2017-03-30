@@ -32,3 +32,12 @@ GSoC is the time to **do** things. All planning / exploring / (initial) analysis
  * week 1-3: Exploring datasets
  * Exploring which algorithm is suitable for my problem
  * Designing class structure for framework addition
+
+### Deliverables.
+Please put very explicit deliverables for each of the 3 evaluations. Try to be concrete rather than vague. The better this is planned, the smoother the evaluations will be.
+
+Examples
+ * Merged implementation of algorithm X
+ * A polished Readme on topic Y
+ * A at least 3-page blog post covering XYZ
+ * Replaced all X in Shogun by Y
