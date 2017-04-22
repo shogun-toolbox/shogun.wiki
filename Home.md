@@ -4,10 +4,11 @@ Quicklink: [Google Summer of Code 2017 projects](Google-Summer-of-Code-2017-Proj
 
 ### Main readmes
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
-  * [INSTALL.md](https://github.com/shogun-toolbox/shogun/blob/develop/INSTALL.md)
-  * [INTERFACES.md](https://github.com/shogun-toolbox/shogun/blob/develop/INTERFACES.md)
-  * [EXAMPLES.md](https://github.com/shogun-toolbox/shogun/blob/develop/EXAMPLES.md)
-  * [DEVELOPING.md](https://github.com/shogun-toolbox/shogun/blob/develop/DEVELOPING.md)
+  * [ABOUT.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/ABOUT.md)
+  * [INSTALL.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/INSTALL.md)
+  * [INTERFACES.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/INTERFACES.md)
+  * [EXAMPLES.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/EXAMPLES.md)
+  * [DEVELOPING.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/DEVELOPING.md)
 
 ### Developing Shogun
   * [Getting involved](Getting-involved)
