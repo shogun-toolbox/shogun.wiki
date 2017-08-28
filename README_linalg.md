@@ -1,134 +1,190 @@
-# Internal linear algebra library
+## Internal linear algebra library
 
-**NOTE:** Heavily deprecated as it will soon be replaced with Pan's [GSoC 2016 project](GSoC-2016-Final-Report-:-The-Shogun-Detox)
+#### Table of Contents
 
+- [Motivation](README_linalg#Motivation)
+- [For SHOGUN developers](README_linalg#for-shogun-developers)
+  - [Setting `linalg` backend](README_linalg#setting-linalg-backend)
+  - [Using `linalg` operations](README_linalg#using-linalg-operations)
+  - [Examples](README_linalg#Examples)
+- [For `linalg` developers](README_linalg#for-linalg-developers)
+  - [Understanding operation interface `LinalgNamespace.h`](README_linalg#understanding-operation-interface-linalgnamespace.h)
+  - [Understanding backend interfaces](README_linalg#Understanding-backend-interfaces)
+  - [Understanding operation implementations of different backends](README_linalg#understanding-operation-implementations-of-different-backends)
+  - [Extend external libraries](README_linalg#extend-external-libraries)
 
-**Table of Contents**
-- [Motivation](README_linalg#motivation)
-- [Features of internal linear algebra library](README_linalg#features-of-internal-linear-algebra-library)
-    * [For Shogun developers](README_linalg#for-shogun-developers)
-        * [Using `linalg` operations](README_linalg#using-linalg-operations)
-            * [Relying on globally set `linalg` backend](README_linalg#relying-on-globally-set-linalg-backend)
-            * [Using operation specific `linalg` backend](README_linalg#using-operation-specific-linalg-backend)
-    * [For `linalg` developers](README_linalg#for-linalg-developers)
-        * [Understanding the backend setups](README_linalg#understanding-the-backend-setups)
-        * [Understanding the module setups](README_linalg#understanding-the-module-setups)
-        * [Understanding the global operations](README_linalg#understanding-the-global-operations)
-        * [Understanding the backend specific implementation](README_linalg#understanding-the-backend-specific-implementation)
+### Motivation
 
-## Motivation
-Linear algebra operations form the backbone for most of the computation components in any Machine Learning library. However, writing all of the required linear algebra operations from scratch is rather redundant and undesired, especially when we have some excellent open source alternatives. In Shogun, we prefer 
+Linear algebra operations form the backbone for most of the computation components in any Machine Learning library. However, writing all of the required linear algebra operations from scratch is rather redundant and undesired, especially when we have some excellent open source alternatives. In Shogun, we prefer
+
 - [`Eigen3`](http://eigen.tuxfamily.org/index.php?title=Main_Page) for its speed and simplicity at the usage level,
-- [`ViennaCL`](http://viennacl.sourceforge.net/) version 1.5 for GPU powered linear algebra operations, and
-- [`Lapack`](http://www.netlib.org/lapack/) for its robustness and maturity.
+- [`ViennaCL`](http://viennacl.sourceforge.net/) version 1.5 for GPU powered linear algebra operations.
 
-For Shogun maintainers, however, the usage of different external libraries for different operations can lead to a painful task. 
+For Shogun maintainers, however, the usage of different external libraries for different operations can lead to a painful task.
 
-- For example, consider some part of an algorithm originally written using `Eigen3` API. But a Shogun user wishes to use `ViennaCL` for that algorithm instead, hoping to obtain boosted performance utilizing a GPU powered platform. There is _no way_ of doing that without having the algorithm _rewritten_ by the developers using `ViennaCL`, which leads to _duplication_ of code and effort.
+- For example, consider some part of an algorithm originally written using `Eigen3` API. But a Shogun user wishes to use `ViennaCL` for that algorithm instead, hoping to obtain boosted performance utilizing a GPU powered platform. There is no way of doing that without having the algorithm _rewritten_ by the developers using `ViennaCL`, which leads to _duplication_ of code and effort.
 - Also, there is no way to do a _performance comparison_ for the developers while using _different_ external linear algebra libraries for the _same_ algorithm in Shogun code.
 - It is also somewhat frustrating for a _new_ developer who has to invest significant amount of time and effort to learn each of these external APIs _just_ to add a new algorithm in Shogun.
 
-## Features of internal linear algebra library
-Shogun's **internal linear algebra library** (will be referred as `linalg` hereinafter) is a work-in-progress attempt to overcome these issues. We designed `linalg` as a modularized internal **header only** library in order to
+
+#### Features of internal linear algebra library
+
+Shogun's **internal linear algebra library** (will be referred as `linalg` hereinafter) is a work-in-progress attempt to overcome these issues. We designed `linalg` as a modularized internal library in order to
+
 - provide a uniform API for Shogun developers to choose any supported backend without having to worry about the syntactical differences in the external libraries' operations,
-- handle native Shogun types for linear algebra operations without having to convert to external types,
-- have the backend set for each operations at compile-time (for lesser runtime overhead) and therefore intended to be used internally by Shogun developers.
+- have the backend set for each operations at compile-time (for lesser runtime overhead) and therefore intended to be used internally by Shogun developers,
+- allow Shogun developers to add new linear algebra backend plug-ins easily.
 
 ### For Shogun developers
-----
-#### Using `linalg` operations
-The operations can be used in two ways:
-##### Relying on globally set `linalg` backend
-- Global setup is used whenever an operation **does not specify a particular backend**.
-```c++
-shogun::linalg::operation(arg1, ...);
+#### Setting `linalg` backend
+Users can switch between `linalg` backends via global variable `sg_linalg`.
+- Shogun uses `Eigen3` backend as default linear algebra backend.
+- Enabling of GPU backend allows the data transfer between CPU and GPU, as well as the operations on GPU. `ViennaCL`(GPU) backend can be enabled by assigning new `ViennaCL` backend class to `sg_linalg` or canceled by:
 ```
-- Preferred global backend can be specified via `cmake` options which sets that backend for **all** the `linalg` operations used in this fashion.
-```bash
-# this will set Eigen3 as the global linalg backend for all modules.
-# Use -DUSE_VIENNACL for setting ViennaCL as global linalg backend instead
-#
-cmake -DUSE_EIGEN3
+    sg_linalg->set_gpu_backend(new LinalgBackendViennaCL());
+    sg_linalg->set_gpu_backend(nullptr);
 ```
-[for other cmake options, please refer to the [cmake wiki](README_cmake).]
-- Module specific global setups can also be done via `cmake` options. We presently have 2 modules - `Core` and `Redux`.
-```bash
-# this will set Eigen3 for Redux module's global linalg backend
-# and ViennaCL for Core module's global linalg backend.
-cmake -DUSE_EIGEN3_REDUX -DUSE_VIENNACL_CORE
-```
-[see below for a complete list of supported operations under these modules].
-- If no particular setup is specified in the `cmake` options, a `DEFAULT` backend is used as a global backend.
-- Also, if module specific setup is specified but not for _all_ modules, then for the modules the setup is unspecified, `DEFAULT` backend is used.
-[see below for the `DEFAULT` backend settings].
-```bash
-# this will set ViennaCL for Redux module's global linalg backend
-# and Default for the rest of the modules
-cmake -DUSE_VIENNACL_REDUX
-```
-##### Using operation specific `linalg` backend
-- It is possible to use a **specific backend for a particular operation**, if desired, which then ignores the global or module specific setup and works with that particular backend. The backend can be specified using the `enum Backend`.
-```c++
-shogun::linalg::operation<Backend::backend_name>(arg1, ...);
-```
-- Currently supported backends are `EIGEN3`, `VIENNACL`, `NATIVE`.
 
-**[The recommended practice for using `linalg` is to include just the file `linalg.h` (in `src/shogun/mathematics/linalg`) in the implementation of a Shogun algorithm (`.cpp` file). Please do not include this file in the `.h` file of an algorithm that is expected to be exposed to the modular API (exposed to SWIG). See [CustomKernel.cpp](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/kernel/CustomKernel.cpp#L274) for an example.]**
+- Though backends can be extended, only one CPU backend and one GPU backend are allowed to be registered each time.
+
+#### Using `linalg` operations
+`linalg` library works for both `SGVectors` and `SGMatrices`. The operations can be called by:
+
+```
+#include <shogun/mathematics/linalg/LinalgNamespace.h>
+shogun::linalg::operation(args)
+```
+
+- To use `linalg` operations on GPU data (vectors or matrices) and transfer data between GPU, one can call `to_gpu` and `from_gpu` methods. Users should pre-allocate memory to complete the transfer.
+
+```
+    // Pre-allocate SGVectors a, b, and c
+    SGVector<int32_t> a(size), b, c;
+
+    // Initialize SGVector a
+    // SGVectors and SGMatrices are initialized on CPU by default
+    a.range_fill(0);
+
+    // Copy values from CPU SGVector(a) to GPU SGVector(b) by pre-assigned GPU backend
+    // If SGVector a is already on GPU: no operation will be done
+    // If there is no GPU backend available: shallow copy a to b
+    to_gpu(a, b);
+
+    // Copy values from GPU SGVector(b) to CPU SGVector(c) by pre-assigned GPU backend
+    // If SGVector a is already on CPU: no operation will be done
+    // If there is no GPU backend available: raise error
+    from_gpu(b, c);
+
+    // Transfer values from CPU to GPU
+    to_gpu(a);
+```
+
+- `to_gpu` method and `from_gpu` methods are atomic.
+
+- The operations will be carried out on GPU __only if__ the data passed to the operations are on GPU __and__ GPU backend is registered: `sg_linalg->get_gpu_backend() == true`. The `linalg` will be conducted on CPU if the data is on CPU.
+
+- The operations will be carried out on GPU __only if__ the data passed to the operations are on GPU __and__ GPU backend is registered: `sg_linalg->get_gpu_backend() == true`. The `linalg` will be conducted on CPU if the data is on CPU.
+
+- `linalg` will report errors if the data is on GPU but no GPU backend is available anymore. Errors will also occur when an operation requires multiple inputs but the inputs are not on the same backend.
+
+- The status of data can be checked by: `data.on_gpu()`. `True` means the data is on GPU and `false` means the data is on CPU.
+
+#### Examples
+
+ Here we show how to do vector dot with `linalg` library operations on CPU and GPU.
+
+```
+// CPU dot operation
+
+#include <shogun/lib/SGVector.h>
+#include <shogun/mathematics/linalg/LinalgNamespace.h>
+
+using namespace shogun;
+
+// Create SGVectors
+const index_t size = 3;
+SGVector<int32_t> a(size), b(size);
+a.range_fill(0);
+b.range_fill(0);
+
+auto result = linalg::dot(a, b);
+```
+
+```
+// GPU dot operation
+
+#include <shogun/lib/SGVector.h>
+#include <shogun/mathematics/linalg/LinalgNamespace.h>
+#include <shogun/mathematics/linalg/LinalgBackendViennaCL.h>
+
+using namesapce shogun;
+
+// Set gpu backend
+sg_linalg->set_gpu_backend(new LinalgBackendViennaCL());
+
+// Create SGVectors
+const index_t size = 3;
+SGVector<int32_t> a(size), b(size), a_gpu, b_gpu;
+a.range_fill(0);
+b.range_fill(0);
+
+// Transfer vectors to GPU
+linalg::to_gpu(a, a_gpu);
+linalg::to_gpu(b, b_gpu);
+
+// run dot operation
+auto result = linalg::dot(a_gpu, b_gpu);
+```
+If the result is a vector or matrix, it needs to be transferred back
+```
+#include <shogun/lib/SGVector.h>
+#include <shogun/mathematics/linalg/LinalgNamespace.h>
+#include <shogun/mathematics/linalg/LinalgBackendViennaCL.h>
+
+using namesapce shogun;
+
+// set gpu backend
+sg_linalg->set_gpu_backend(new LinalgBackendViennaCL());
+
+// Create a SGVector
+SGVector<float32_t> a(5), a_gpu;
+a.range_fill(0);
+
+// Transfer the vector to gpu
+linalg::to_gpu(a, a_gpu);
+
+// Run scale operation and transfer the result back to CPU
+auto result_gpu = linalg::scale(a_gpu, 0.3);
+SGVector<float32_t> result;
+from_gpu(result_gpu, result);
+```
+
 
 ### For `linalg` developers
-----
-The structure of `linalg` consists of three basic components
-- backend identifier and module type specifier (in `linalg.h`)
-- the operations exposed as global functions (in `linalg/internal/modules/`)
-- the backend specific implementations (in `linalg/internal/implementation/`)
+`linalg` consists of three groups of components:
+- The interface that decides which backend to use for each operation (`LinalgNameSpace.h`)
+- The structure serves as interface of GPU backend libraries (`GPUMemory*.h`)
+- The operation implementations in each backend (`LinalgBackend*.h`).
 
-#### Understanding the backend setups
-`enum class Backend` handles the backend identification in the operations. The `DEFAULT` backend would be the first constant defined. For example, if `cmake` finds all supported backends, the enum is defined as
-```c++
-// inside shogun::linalg namespace
-enum class Backend
-{
-    EIGEN3, // will be 0
-    VIENNACL, // will be 1
-    NATIVE, // will be 2
-    DEFAULT = 0 // therefore, will be EIGEN3
-};
-```
-If only ViennaCL is found,
-```c++
-enum class Backend
-{
-    VIENNACL, // will be 0
-    NATIVE, // will be 1
-    DEFAULT = 0 // therefore, will be VIENNACL
-};
-```
-If none of the supported backend libraries is found
-```c++
-enum class Backend
-{
-    NATIVE, // will be 0
-    DEFAULT = 0 // therefore, will be NATIVE
-};
-```
-`NATIVE` refers to Shogun's implementation which only provides a few operations. The operations specified with `NATIVE` backends work even in absence of any external linear algebra libraries. Therefore, while using the global backend, it is always safe to use those operations with a native implementation.
+#### Understanding operation interface `LinalgNamespace.h`
 
-**The default backend is `Eigen3` (if found).**
+- `LinalgNamespace.h` defines multiple `linalg` operation interfaces in namespace `linalg`. All operation methods will call `infer_backend()` method on the inputs, and decide the backend to call.
 
-#### Understanding the module setups
-As mentioned earlier, the supported operations are clustered into different modules in order to provide module specific setup is desired. These modules are defined as structs with the backend information, e.g
-```c++
-template <enum Backend>
-struct ModuleName
-{
-    // assuming that Eigen3 was set as the backend of this module
-    const static Backend backend = Backend::EIGEN3;
-};
-```
-In generic code, the backend set for a module can be inquired with `linalg_trait<ModuleName>::backend`.
+#### Understanding backend interfaces
 
-#### Understanding the global operations
-Coming soon.
+- `GPUMemoryBase` class is a generic base class serving as GPU memory library interface.
+The GPU data is referred as `GPUMemoryBase` pointer once it is generated by `to_GPU()` method, and is cast back to specific GPU memory type during operations.
 
-#### Understanding the backend specific implementation
-Coming soon.
+- `GPUMemoryViennaCL` is `ViennaCL` specific GPU memory library interface, which defines the operations to access and manipulate data on GPU with `ViennaCL` operations.
+
+#### Understanding operation implementations of different backends
+
+- `LinalgBackendBase` is the base class for operations on all different backends. The macros in `LinalgBackendBase` class defined the `linalg` operations and data transfer operations available in at least one backend.
+
+- `LinalgBackendGPUBase` has two pure virtual methods: `to_gpu()` and `from_gpu()`. `LinalgBackendViennaCL` and other user-defined GPU backend classes are required to be derived from `LinalgBackendGPUBase` class, and thus GPU transfer methods are required to be implemented.
+
+- `LinalgBackendEigen` and `LinalgBackendViennaCL*` classes provide the specific implementations of linear algebra operations with `Eigen3` library and `ViennaCL` library.
+
+#### Extend external libraries
+
+Current `linalg` framework allows easy addition of external linear algebra libraries. To add CPU-based algebra libraries, users just need to derive from `LinalgBackendBase` and re-implement the methods with new library. For GPU-based libraries, users need to add new class derived from `LinalgBackendGPUBase`, as well as the GPU memory library interface class derived from `GPUMemoryBase` class.
