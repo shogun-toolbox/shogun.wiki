@@ -10,5 +10,5 @@
 * 2017:
   * [Olivier Nguyen](https://olinguyen.github.io/2017-08-21-gsoc-final-post/)
   * [Michele Mazzoni](https://medium.com/@mic.mazzoni)
-  * [Giovanni De Toni]()
+  * [Giovanni De Toni](http://blog.detoni.me/)
   * [WeiJie Lin]()
