@@ -1,4 +1,4 @@
-# Shogun Code of Conduct (draft document)
+# Shogun Code of Conduct
 
 ## Reporting Inappropriate Conduct
 
