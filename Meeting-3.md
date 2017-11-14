@@ -1,4 +1,4 @@
-Irc logs: http://www.shogun-toolbox.org/irclogs/%23shogun.2013-10-04.log.html
+Irc logs: http://www.shogun-toolbox.org/irclog/2013-10-04/
 
 1. Release
   * Expected date of release is 15th of October
