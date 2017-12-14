@@ -1,3 +1,5 @@
+Information and schedule about the 2017 Shogun hackathon in Budapest. Kindly sponsored by [NumFOCUS](https://www.numfocus.org/)
+
 # Friday
 * Everyone arrives.
 * 19:00 Vague dinner plans (either in flat or out), socialising
