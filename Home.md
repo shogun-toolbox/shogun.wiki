@@ -10,14 +10,14 @@ Quicklink: [December 2017 hackathon](Hackathon-2017)
   * [EXAMPLES.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/EXAMPLES.md)
   * [DEVELOPING.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/DEVELOPING.md)
 
+### Meetings
+ * [Meetings](Shogun-developer-meetings)
+
 ### Developing Shogun
   * [Getting involved](Getting-involved)
   * [Development tips](Dev-Tips)
   * [Future ideas](Future-ideas)
-
-### Documents
- * [Code of conduct](Code-of-conduct)
- * [Dev meetings](Shogun-developer-meetings)
+  * [Code of conduct](Code-of-conduct)
 
 ### Google Summer of Code
 
