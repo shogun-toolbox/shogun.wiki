@@ -1,0 +1,59 @@
+# Friday
+* Everyone arrives.
+* 19:00 Vague dinner plans (either in flat or out), socialising
+Visiting some of the https://ruinpubs.com/ (if you have any wishes which one to definitely visit please let @Viktor know) - check the picture on google as well
+
+# Saturday
+* 0830 Breakfast in flat
+* 0930 Departure to venue
+* 1000 Intro
+* 1030 Group session ['modernise' 'doc' 'governance']
+* 1130-1145 Coffee break
+* 1230 Presentation / discussion
+* 1300 Lunch
+* 1430 Group session ['api' 'bsd' 'gsoc']
+* 1530-1545 Coffee break
+* 1630 Presentation / discussion
+* 1700 Putting session results into Wiki, iterating on results, buffer time
+* 1800 End of day
+* 2000 Dinner
+* Next round of the famous Budapest Ruin pubs :)
+
+
+# Sunday
+* 0830 Breakfast in flat
+* 0930 Departure to venue
+* 1030 Group session ['website' 'future' 'devops']
+* 1130-1145 Coffee break
+* 1230 Presentation / discussion
+* 1300 Lunch
+* 1430 Group session ['blog' 'issues']
+* 1530-1545 Coffee break
+* 1630 Presentation / discussion
+* 1700 Putting session results into Wiki, iterating on results, buffer time
+* 1800 End of day
+* 1930 [Spa!](http://www.szechenyibath.hu)
+
+# Monday
+* Some of us will stay around, sightseeing, hacking, or chatting. Feel free to hang out.
+
+# Group sessions
+
+## Topics
+Participants chose a number of sessions they would like to participate in
+* Modernising C++ core
+* Shogun's future
+* Dev-ops
+* API specifications
+* Website
+* Governance
+* GSoC 2018
+* Issue sprint
+* Documentation sprint
+* BSD release sprint
+* Blog post about hackathon
+
+The last one was a suggestion "Put word out about shogun/the hackathon (Not least for the NumFOCUS people)". Good point, we actually promised a blog post that when we asked NF for money :) So maybe we can recruit a few more people for writing that.
+
+The group session schedule is computed to be clash free according to everyone’s questionnaire replies. I.e. everyone can attend all the sessions they voted for, see [Heiko's schedule notebook](https://gist.github.com/karlnapf/8c4dd90b9c2cfe9efe5fda507ec52887) and [Viktor's PCA extension](https://gist.github.com/vigsterkr/d676b41cf66d0b82d4875ddd7c10430b)
+Correct us if there are any bugs in there :)
