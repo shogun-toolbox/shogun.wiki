@@ -1,6 +1,6 @@
 Welcome to the Shogun wiki!
 
-Quicklink: [Google Summer of Code 2017 projects](Google-Summer-of-Code-2017-Projects)
+Quicklink: [December 2017 hackathon](Hackathon-2017)
 
 ### Main readmes
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
