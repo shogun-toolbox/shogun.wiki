@@ -7,7 +7,9 @@ For your topic
 * What is good? What is the problem?
 * What can be improved?
 * How can it be improved?
-* Draft
+* Action items (github project!)
+* Optional: draft
+
 
 # Friday
 * Everyone arrives.
