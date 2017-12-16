@@ -32,4 +32,5 @@ https://anaconda.org/conda-forge/shogun
 
 # Action items
 
+- Buildbot jobs must be green! This needs to be a joint effort. http://buildbot.shogun-toolbox.org:8080/#/waterfall
 - Periodic devops sessions to transfer Viktor's knowledge.
