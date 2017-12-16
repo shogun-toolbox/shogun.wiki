@@ -3,12 +3,13 @@ Presentation by Lea.
 
 Scope: contents of website, it's appearance, how it is developed.
 
-High level: 
+*High level*: 
   - website should target both new users and advanced users (developers will find a link to github (where the developer docs will be))
   - landing page should be illustrated directory and have:
- * gallery + api cookbook
- * quicklinks to getting started/ install
- * show activity: current development, news, testimonials
+   * gallery + api cookbook
+   * quicklinks to getting started/ install
+   * show activity: current development, news, testimonials
+   * compact contacts
  
 
 
