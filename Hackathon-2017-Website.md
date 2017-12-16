@@ -12,10 +12,15 @@ Scope: contents of website, it's appearance, how it is developed.
    * compact contacts
  
 **Details**: 
+
 Section 1a: Shogun title + mini description with buttons for Get started/ Install/ Develop
+
 Section 1b: Gallery
+
 Section 2: Examples
+
 Section 3: On-goings
+
 Section 4: Contacts
 
 
