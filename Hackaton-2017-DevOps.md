@@ -25,3 +25,5 @@ https://anaconda.org/conda-forge/shogun
 
 TODO java packages. It should be done with Maven.
 http://central.sonatype.org
+
+Action items: periodic devops session to transfer Viktor's knowledge.
