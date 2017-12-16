@@ -8,6 +8,8 @@ Small summary of the repo:
 # Coverity
 
 Static code analysis.
+Dashboard: https://scan.coverity.com/projects/shogun-toolbox-shogun?
+View defects.
 
 # Cloud
 
