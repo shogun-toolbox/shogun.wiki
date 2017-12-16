@@ -1,5 +1,6 @@
 ## Shogun's Plugin Architecture
-NOTE: this is taken from sanuj's pull request https://github.com/shogun-toolbox/shogun/pull/3429
+NOTE: this is taken from sanuj's pull request https://github.com/shogun-toolbox/shogun/pull/3429 so it might be incomplete!
+
 ### Table of Contents
 
 - [Motivation](#motivation)
