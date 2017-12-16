@@ -1,4 +1,4 @@
-# Notes on docs session
+Notes from documentation session
 
 # Current state of documentation
 
