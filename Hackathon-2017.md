@@ -18,11 +18,11 @@ Visiting some of the https://ruinpubs.com/ (if you have any wishes which one to 
 * 0830 Breakfast in flat
 * 0930 Departure to venue
 * 1000 Intro
-* 1030 Group session ['modernise' 'doc' 'governance']
+* 1030 Group session: website (3rd floor), doc (2nd), devops
 * 1130-1145 Coffee break
 * 1230 Presentation / discussion
 * 1300 Lunch
-* 1430 Group session ['api' 'bsd' 'gsoc']
+* 1430 Group session
 * 1530-1545 Coffee break
 * 1630 Presentation / discussion
 * 1700 Putting session results into Wiki, iterating on results, buffer time
@@ -34,11 +34,11 @@ Visiting some of the https://ruinpubs.com/ (if you have any wishes which one to 
 # Sunday
 * 0830 Breakfast in flat
 * 0930 Departure to venue
-* 1030 Group session ['website' 'future' 'devops']
+* 1030 Group session
 * 1130-1145 Coffee break
 * 1230 Presentation / discussion
 * 1300 Lunch
-* 1430 Group session ['blog' 'issues']
+* 1430 Group session 
 * 1530-1545 Coffee break
 * 1630 Presentation / discussion
 * 1700 Putting session results into Wiki, iterating on results, buffer time
