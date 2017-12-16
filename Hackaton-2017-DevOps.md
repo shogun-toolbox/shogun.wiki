@@ -1,13 +1,13 @@
 # shogun-toolbox/infra repository
 
-Small summary of directories:
+Small summary of the repo:
 
 - buildbot: http://buildbot.shogun-toolbox.org:8080 the jobs are configured in the Python scripts.
 - packer: is used to reproduce environments (e.g. debian jessie, centos) in aws.
 
 # Coverity
 
-weekly job. Static code analysis.
+Static code analysis.
 
 # Cloud
 
