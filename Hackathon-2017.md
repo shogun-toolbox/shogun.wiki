@@ -20,7 +20,7 @@ Visiting some of the https://ruinpubs.com/ (if you have any wishes which one to 
 * 0830 Breakfast in flat
 * 0930 Departure to venue
 * 1000 Intro
-* 1030 Group session: [website](Hackathon-2017-Website) (3rd floor), [doc](Hackathon-2017-Documentation) (2nd), devops
+* 1030 Group session: [website](Hackathon-2017-Website) (3rd floor), [doc](Hackathon-2017-Documentation) (2nd), [devops](Hackathon-2017-DevOps)
 * 1130-1145 Coffee break
 * 1230 Presentation / discussion
 * 1300 Lunch
