@@ -24,7 +24,10 @@ We need:
   - Three-pane alignment of News / Users / ...
   - Main buttons just below the "Shogun" label: download, github. 
   - Navigating stuff (where am I right now?)
-  - Have a "Get started" page and a link just in front of you
+  - Have a "Get started" page and a link just in front of you (like [tensorflow](https://www.tensorflow.org/get_started/mnist/beginners))
+  - Have a "Programmer's guide" (like [tensorflow](https://www.tensorflow.org/programmers_guide/variables))
+  - Single page site with sections. The more you scroll the more information you get. Links lead to something deeper.
+  - Choose better/brighter color. 
 
 Would be nice to have:
   - Show some prediction about user and their intention. Prediction should be trained using Shogun. 
