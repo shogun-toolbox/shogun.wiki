@@ -2,6 +2,7 @@
 * [Minimal Shogun library usage example](Minimal-library-usage)
 * [Internal Linear Algebra Library](README_linalg)
 * [Tag-based parameter framework](README_tags)
+* [Plugin architecture](README_plugins)
 * [Making a release](Make-a-new-release)
 * [Code formatting and style](Code-style)
 * [SWIG interfaces](SWIG-interfaces)
