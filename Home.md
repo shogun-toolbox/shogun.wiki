@@ -1,7 +1,7 @@
 Welcome to the Shogun wiki!
 
-Quicklink: [December 2017 hackathon](Hackathon-2017)
-Quicklink: [GSoC 2018](Google-Summer-of-Code-2018-Projects)
+* Quicklink: [December 2017 hackathon](Hackathon-2017)
+* Quicklink: [GSoC 2018](Google-Summer-of-Code-2018-Projects)
 
 ### Main readmes
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
