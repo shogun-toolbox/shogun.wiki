@@ -3,7 +3,7 @@ Presentation by Lea.
 
 Scope: contents of website, it's appearance, how it is developed.
 
-*High level*: 
+**High level**: 
   - website should target both new users and advanced users (developers will find a link to github (where the developer docs will be))
   - landing page should be illustrated directory and have:
    * gallery + api cookbook
@@ -11,9 +11,15 @@ Scope: contents of website, it's appearance, how it is developed.
    * show activity: current development, news, testimonials
    * compact contacts
  
+**Details**: 
+Section 1a: Shogun title + mini description with buttons for Get started/ Install/ Develop
+Section 1b: Gallery
+Section 2: Examples
+Section 3: On-goings
+Section 4: Contacts
 
 
-
+**Notes from Discussion**
 What is good in [scikit-learn](http://scikit-learn.org/stable/index.html) website?
   - ML details right at front page
   - [Testimonials](http://scikit-learn.org/stable/testimonials/testimonials.html). We should collect at least some.
