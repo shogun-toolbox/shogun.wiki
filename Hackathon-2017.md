@@ -3,7 +3,7 @@ Information and schedule about the 2017 Shogun hackathon in Budapest. Kindly spo
 # Group sessions
 For your topic
 * First: pick person for notes, timekeeping, and presentation
-* Define your topic!
+* Define your topic! What does it mean/involve, what is the current state?
 * What is good? What is the problem?
 * What can be improved?
 * How can it be improved?
