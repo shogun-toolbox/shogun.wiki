@@ -1,5 +1,12 @@
 Information and schedule about the 2017 Shogun hackathon in Budapest. Kindly sponsored by [NumFOCUS](https://www.numfocus.org/)
 
+# Group sessions
+For your topic
+* What is good? What is the problem?
+* What can be improved?
+* How can it be improved?
+* Draft
+
 # Friday
 * Everyone arrives.
 * 19:00 Vague dinner plans (either in flat or out), socialising
