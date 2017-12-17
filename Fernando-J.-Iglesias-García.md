@@ -3,9 +3,9 @@ GMail: fernando[dot]iglesiasg
 irc: iglesiasg
 
 ### Personal
-Occupation: software engineer in the Netherlands.
-Research interests: graph signal processing and Bayesian Monte Carlo methods. Multiple object tracking.
-Other interests: machine learning in education and open source, the amazing evolution of robotics, competitive programming as a tool to improve problem solving skills, fitness, travel, and games.
+- Occupation: software engineer in the Netherlands.
+- Research interests: graph signal processing and Bayesian Monte Carlo methods. Multiple object tracking.
+- Other interests: machine learning in education and open source, the amazing evolution of robotics, competitive programming as a tool to improve problem solving skills, fitness, travel, and games.
 
 ### Shogun
 Fernando got involved in Shogun back at the beginning of 2012 with the goal of becoming a GSoC student. During that summer, he started [Shogun's framework for structured output learning](http://iglesiashogun.wordpress.com/2012/05/22/first-weekly-report-gsoc-2012/) under the supervision of [Nico Görnitz](http://www.user.tu-berlin.de/nico.goernitz/) and [Georg Zeller](http://www.bork.embl.de/~zeller/).
