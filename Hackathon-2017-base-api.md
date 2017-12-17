@@ -1,20 +1,3 @@
-Lazy evaluation of auxiliary methods, e.g. Gaussian process probabilities that are not computed during "fit"
-gp.sets("param1", ...)
-gp.sets("param2", ...)
-gp.train(feats, labels).gets("crazy_covariance")
-
-# in jupyter notebook
-```
-gp.fit()
->>> GaussianProcessesRegressor(kernel=GaussianKernel(sigma=1), crazy_covariance=Lazy())
-```
-
-hidden in train():
-```setsMatrix('crazy_covariance', this.computeCrazyCovariance, param1, param2)```
-
-GP method
-* `Matrix computeCrazyCovariance(param, param)`
-
 # Machine
 Supervised learning, unsupervised learning
 
@@ -124,3 +107,22 @@ gmm.fit(feats) # runs RM
 gmm.predict(feats_trest) # returns cluster index (multiclass)
 gmm.as(Distribution).log_pdf(feats_test) + return probabilities
 ```
+
+Lazy evaluation of auxiliary methods, e.g. Gaussian process probabilities that are not computed during "fit"
+```
+gp.sets("param1", ...)
+gp.sets("param2", ...)
+gp.train(feats, labels).gets("crazy_covariance")
+```
+
+# in jupyter notebook
+```
+gp.fit()
+>>> GaussianProcessesRegressor(kernel=GaussianKernel(sigma=1), crazy_covariance=Lazy())
+```
+
+hidden in train():
+```setsMatrix('crazy_covariance', this.computeCrazyCovariance, param1, param2)```
+
+GP method
+* `Matrix computeCrazyCovariance(param, param)`
