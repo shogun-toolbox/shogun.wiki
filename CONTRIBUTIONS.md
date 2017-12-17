@@ -1,38 +1,7 @@
 Individual Contributions  {#contributions}
 ========================
 
-## Histogram
-Let the numbers speak: number of commits per developer, cut-off at 50 (last updated: 9. Nov 2014)
-
-	$ git log --format='%aN' | sort | uniq -c | sort -nr
-
-	4325 Soeren Sonnenburg
-	2280 Heiko Strathmann
-	1546 Sergey Lisitsyn
-	690 Viktor Gal
-	560 Sebastian Henschel
-	358 Fernando Iglesias
-	265 iglesias
-	265 Gunnar Raetsch
-	226 Shashwat Lal Das
-	218 Chiyuan Zhang
-	213 Thoralf Klein
-	177 lambday
-	165 Evgeniy Andreev
-	150 Wu Lin
-	141 Jonas Behr
-	134 Baozeng Ding
-	129 Parijat Mazumdar
-	116 Christian Widmer
-	 96 Abhijeet
-	 85 Fabio De Bona
-	 83 puffin444
-	 82 Roman Votyakov
-	 77 tklein23
-	 74 khalednasr
-	 69 Kevin
-	 57 Alesis Novik
-	 56 D. Lehmann
+## [Contribution Statistics](https://github.com/shogun-toolbox/shogun/graphs/contributors)
 
 ## Google Summer of Code Projects
 We greatly appreciate the support by Google and the hard work of our students and mentors!
