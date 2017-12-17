@@ -19,7 +19,7 @@ In addition to the technical project, **all** students will:
  * jointly help with the 5.0 release
  * contribute to our [GSoC blog](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
 
-[GSoC 2016 deliverables](GSoC 2016 deliverables). 
+[GSoC 2016 deliverables](GSoC-2016-deliverables). 
 
 ## Easy Installation on Major Platforms
 [link to project page](GSoC 2016 project   Easy Installation on Major Platforms)
