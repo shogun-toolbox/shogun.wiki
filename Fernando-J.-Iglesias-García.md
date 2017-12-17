@@ -3,8 +3,8 @@ GMail.com address: fernando[dot]iglesiasg
 irc: iglesiasg
 
 ### Personal
-Occupation: [BallJames](https://www.balljames.scisports.com/) software engineer at SciSports in Enschede, The Netherlands.
-Research interests: statistical signal processing (mainly Monte Carlo methods) and graph signal processing. Bayesian multiple object tracking.
+Occupation: software engineer in the Netherlands.
+Research interests: graph signal processing and Bayesian Monte Carlo methods. Multiple object tracking.
 Other interests: machine learning in education and open source, the amazing evolution of robotics, competitive programming as a tool to improve problem solving skills, fitness, travel, and games.
 
 ### Shogun
