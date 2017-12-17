@@ -158,6 +158,7 @@ Daniel Korn
 Fernando José Iglesias Garcia
  * Generic multiclass OvO training
  * Quadratic Discriminant Analysis
+ * Structured output learning
  * Metric Learning via LMNN
 
 J. Liu, S. Ji and J. Ye
