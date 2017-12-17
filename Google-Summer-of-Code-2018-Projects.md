@@ -51,3 +51,6 @@
 
 ## Web assembly (Viktor)
  * Run Shogun in da browser
+
+## Keras integration under Shogun Machine /Transform (Sergey, Viktor)
+ * need to link all the different backends
