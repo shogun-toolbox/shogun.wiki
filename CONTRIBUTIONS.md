@@ -37,6 +37,17 @@ Let the numbers speak: number of commits per developer, cut-off at 50 (last upda
 ## Google Summer of Code Projects
 We greatly appreciate the support by Google and the hard work of our students and mentors!
 
+### 2017
+ * Data Project: patient monitoring and decision support using health data [Olivier; Lea, Heiko]
+ * Shogun DevOps: inside the black box [Giovanni; Viktor, Rahul]
+ * Fundamental Machine Learning Algorithms [Michele; Viktor]
+ * The Shogun Detox 2 [Weijie; Fernando, Viktor]
+
+### 2016
+ * New Parameter Framework and Plugin Based Architecture for Shogun [Sanuj; Sergey, Heiko, Viktor]
+ * The Shogun Detox: refactor linear algebra and serialization framework [Pan Deng; Heiko, Viktor, Rahul]
+ * Fundamental ML : The usual suspects [Saurabh; Heiko, Viktor]
+
 ### 2014
  * OpenCV Integration and Computer Vision Applications [Abhijeet Kislay; Kevin Hughes]
  * Large-Scale Multi-Label Classification [Abinash Panda; Thoralf Klein]
@@ -158,7 +169,6 @@ Daniel Korn
 Fernando José Iglesias Garcia
  * Generic multiclass OvO training
  * Quadratic Discriminant Analysis
- * Structured output learning
  * Metric Learning via LMNN
 
 J. Liu, S. Ji and J. Ye
