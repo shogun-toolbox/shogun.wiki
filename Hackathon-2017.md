@@ -1,30 +1,33 @@
 Information and schedule about the 2017 Shogun hackathon in Budapest. Kindly sponsored by [NumFOCUS](https://www.numfocus.org/)
 
 # Roadmap 2018 discussion
+People named behind a topic will create a wiki page that outlines the intermediate steps, timing, necessary resources, or anything else that is needed to make it happen.
+
+Lea, as she is writing the blog post about the hackathon, will put the roadmap on the website.
 
 ## For users
-* We want to put continuous efforts into making installation of Shogun and running first examples a matter of minutes.
-* We will explicitly develop documentation for users, core-developers, and ML-developers.
-* We want to add JavaScript bindings to Shogun's interfaces, allowing Shogun to be used from the NodeJS community.
-* We want to compile Shogun into a webassembly [link] package, to allow users to directly run Shogun in their webbrowser.
+* We want to put continuous efforts into making installation of Shogun and running first examples a matter of minutes. (Heiko)
+* We will explicitly develop documentation for users, core-developers, and ML-developers. (Giovanni, Esben)
+* We want to add JavaScript bindings to Shogun's interfaces, allowing Shogun to be used from the NodeJS community. (Viktor)
+* We want to compile Shogun into a web-assembly  package, to allow users to directly run Shogun in their web-browser. (Fernando)
 
-* We will bridge Shogun with existing ML frameworks, such as XGBoost, Keras, TensorFlow, or even pretrained networks, in order to expose their functionality through our interfaces.
-* We will expose Shogun via other popular ML frameworks, such as bioconductoR, sklearn, and scilab, in order to indirectly increase our user-base.
-* We will buy hardware to continue running the Shogun cloud at managable costs.
+* We will bridge Shogun with existing ML frameworks, such as XGBoost, Keras, TensorFlow, or even pretrained networks, in order to expose their functionality through our interfaces. (Sergey)
+* We will expose Shogun via other popular ML frameworks, such as bioconductoR, sklearn, and scilab, in order to indirectly increase our user-base. (Gunnar, Lea)
+* We will buy hardware to continue running the Shogun cloud at manageable costs. (Gunnar)
 
 ## For developers
-* We want to change Shogun's API to a more simple, demangled version, and freeze it subsequently [link to prototype].
-* Using the new tags framework, we will move away from Shogun's monolythic structure towards a plugin based one.
-* We will develop a use-case for ML scientists to use Shogun as a vehicle for implementing their algorithms, harnessing ease of installation, numerical computing, and interfaces.
-* We will put continuous effort into modernising the low-level parts of the Shogun library, using latest C++ standards and libraries.
+* We want to change Shogun's API to a more simple, demangled version, and freeze it subsequently [link to prototype]. (Heiko)
+* Using the new tags framework, we will move away from Shogun's monolythic structure towards a plugin based one. (Heiko, Viktor, Sergey)
+* We will develop a use-case for ML scientists to use Shogun as a vehicle for implementing their algorithms, harnessing ease of installation, numerical computing, and interfaces. (Esben, Michele)
+* We will put continuous effort into modernising the low-level parts of the Shogun library, using latest C++ standards and libraries. (Viktor)
 
 ## Outreach / Education / Science
-* We will write a JMLR paper that introduces Shogun's latest features, and compares it to popular packages.
-* We will encourage our community to produce a series of blog posts that showcase end to end data-science applications using Shogun.
-* We will apply to GSoC 2018 and continue to develop close relationship with participating students.
-* We will present Shogun at events in the ML space
-* We will organise two hackathons (April and November-ish) and invite our community members.
-* On our website, we will expicitly approach users and developers.
+* We will write a JMLR paper that introduces Shogun's latest features, and compares it to popular packages. (Heiko)
+* We will encourage our community to produce a series of blog posts that showcase end to end data-science applications using Shogun. (Lea, Pan)
+* We will apply to GSoC 2018 and continue to develop close relationship with participating students. (The team)
+* We will present Shogun at events in the ML space. (Pan)
+* We will organise two hackathons (April and November-ish) and invite our community members. (Gunnar, Heiko)
+* On our website, we will explicitly approach users and developers. (Lea)
 
 
 
