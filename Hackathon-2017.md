@@ -60,7 +60,7 @@ Participants chose a number of sessions they would like to participate in
 * API specifications
 * Website
 * Governance
-* GSoC 2018
+* [GSoC 2018](Google-Summer-of-Code-2018-Projects)
 * Issue sprint
 * Documentation sprint
 * BSD release sprint
