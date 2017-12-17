@@ -36,7 +36,7 @@ Visiting some of the https://ruinpubs.com/ (if you have any wishes which one to 
 # Sunday
 * 0830 Breakfast in flat
 * 0930 Departure to venue
-* 1030 Group session
+* 1030 Group session: BSD release (1), Base ML API (2), Blog post about hackathon (3)
 * 1130-1145 Coffee break
 * 1230 Presentation / discussion
 * 1300 Lunch
