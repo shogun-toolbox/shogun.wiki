@@ -8,7 +8,7 @@ This is an (incomplete) list of our GSoC 2017 mentors (and hopefully soon studen
  * [Soumyajit](Soumyajit%20De%20[Rahul]) (github: [lambday](https://github.com/lambday), IRC: lambday)
  * [Wu Lin](Wu-Lin) (github: [yorkerlin](https://github.com/yorkerlin), IRC: yorkerlin)
  * [Fernadno Iglesias](Fernando-J.-Iglesias-García) (github: [iglesiasg](https://github.com/iglesiasg))
- * [Lea Goetz](github: [lgoetz](https://github.com/lgoetz))
+ * [Lea Goetz](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz))
  * [Dino Sejdinovic](http://www.csml.ucl.ac.uk/people/sejdinovic) (github: [sejdino](https://github.com/sejdino))
  * [Pan Deng](Pan-Deng) (github: [OXPHOS](https://github.com/OXPHOS), IRC: OXPHOS)
  * [Emtiyaz Khan](http://www.cs.ubc.ca/~emtiyaz/)
