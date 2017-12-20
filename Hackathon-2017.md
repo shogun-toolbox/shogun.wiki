@@ -55,7 +55,7 @@ Visiting some of the https://ruinpubs.com/ (if you have any wishes which one to 
 * 1130-1145 Coffee break
 * 1230 Presentation / discussion
 * 1300 Lunch
-* 1430 Group session: modernise (1st floor), governance (2nd floor), issues (3rd floor)
+* 1430 Group session: [website](Hackathon-2017-Modernise) (1st floor), governance (2nd floor), issues (3rd floor)
 * 1530-1545 Coffee break
 * 1630 Presentation / discussion
 * 1700 Putting session results into Wiki, iterating on results, buffer time
