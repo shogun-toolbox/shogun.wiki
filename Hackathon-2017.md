@@ -9,7 +9,7 @@ Lea, as she is writing the blog post about the hackathon, will put the roadmap o
 * We want to put continuous efforts into making installation of Shogun and running first examples a matter of minutes. (Heiko)
 * We will explicitly develop documentation for users, core-developers, and ML-developers. (Giovanni, Esben)
 * We want to add JavaScript bindings to Shogun's interfaces, allowing Shogun to be used from the NodeJS community. (Viktor)
-* We want to compile Shogun into a web-assembly  package, to allow users to directly run Shogun in their web-browser. (Fernando)
+* We want to compile Shogun into [WebAssembly](WebAssembly). (Fernando)
 
 * We will bridge Shogun with existing ML frameworks, such as XGBoost, Keras, TensorFlow, or even pretrained networks, in order to expose their functionality through our interfaces. (Sergey)
 * We will expose Shogun via other popular ML frameworks, such as bioconductoR, sklearn, and scilab, in order to indirectly increase our user-base. (Gunnar, Lea)
