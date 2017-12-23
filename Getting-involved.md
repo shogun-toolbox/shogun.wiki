@@ -8,7 +8,7 @@ First step, install it, see [INSTALL.md](https://github.com/shogun-toolbox/docs/
 
 After an installation, try running the [examples](http://shogun.ml/examples) locally. You can also try to run the tests. Check the [readmes](https://github.com/shogun-toolbox/docs/blob/master/) for that. Once everything is set up and working, have a look at our [showroom](http://shogun.ml/showroom), and maybe try to run things locally. Pick an example of your choice and play with it. You could for example modify the data that is used, or plug in another algorithm. If you find a bug or problem, tell us about it!
 
-###Your first patch
+### Your first patch
 ... is **small and simple**: pick an [entrance task](https://github.com/shogun-toolbox/shogun/labels/good%20first%20issue) you like and submit a small patch that solves it. Do something very simple, like fixing a typo in the docs or [add/port an example](https://github.com/shogun-toolbox/shogun/issues/3555).
 We've compiled a list of [**example patches**](GSoC-2016-example-patches) to give you a better idea of what we're looking for.
 Before sending a patch, check the [DEVELOPING.md](https://github.com/shogun-toolbox/docs/blob/master/DEVELOPING.md) readme.
