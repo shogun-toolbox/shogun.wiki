@@ -1,3 +1,35 @@
+# Google Summer of Code 2018
+
+We applied to GSoC 2018. Here you can find an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts) . 
+
+Students: *First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). Furthermore, **we explicitly encourage female students to apply**.
+
+**Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
+
+See [here](GSoC_2018_mentors_students) for the list of participating mentors (and soon students).
+
+# Main focus
+As in 2016 ans 2017, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
+
+This year, we would like
+ * **Focus on usability**:
+     We want to make Shogun easier to use for both end-users. This means working on API, documentation, error handling, default parameters, and examples. Furthermore, we want to make it easier for scientists to use Shogun to expose new algorithms to wider audiences. This mostly means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
+ * **Focus on students**:
+    We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
+ * **Focus on applications**:
+    We would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
+
+# Joint efforts!
+In addition to the technical projects, **all** students will:
+
+ * [add](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system: http://shogun.ml/examples
+ * peer-review a fellow student's work
+ * jointly help to reduce our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues)
+ * contribute to our [GSoC blog](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
+ * have a good time web-socializing with the other students
+
+# Projects
+Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 # Rough ideas list (collected at hackathon)
 
 ## Data project
