@@ -9,7 +9,7 @@ Students: *First step* to get involved: Read [how to get involved](https://githu
 See [here](GSoC_2018_mentors_students) for the list of participating mentors (and soon students).
 
 # Main focus
-As in 2016 ans 2017, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
+As in 2016 and 2017, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
 
 This year, we would like
  * **Focus on usability**:
