@@ -1,4 +1,4 @@
-# Project ideas (collected at hackathon)
+# Rough ideas list (collected at hackathon)
 
 ## Data project
  * See https://github.com/shogun-toolbox/shogun/wiki/GSoC_2017_applications
