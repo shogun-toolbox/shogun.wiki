@@ -13,7 +13,7 @@ As in 2016 and 2017, this year's GSoC is about improving and showcasing Shogun, 
 
 This year, we would like
  * **Focus on usability**:
-     We want to make Shogun easier to use for both end-users. This means working on API, documentation, error handling, default parameters, and examples. Furthermore, we want to make it easier for scientists to use Shogun to expose new algorithms to wider audiences. This mostly means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
+     We want to make Shogun easier to use for end-users. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientific users to write new algorithms. This mostly means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
  * **Focus on students**:
     We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on applications**:
