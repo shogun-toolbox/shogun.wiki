@@ -1,6 +1,6 @@
 # Google Summer of Code 2018
 
-We applied to GSoC 2018. Here you can find an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts) . 
+We applied to GSoC 2018. Here you can find an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts). 
 
 Students: *First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). Furthermore, **we explicitly encourage female students to apply**.
 
