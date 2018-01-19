@@ -1,8 +1,10 @@
 # Google Summer of Code 2018
 
+**Students, we want you!** :)
+
 We applied to GSoC 2018. Here you can find an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts). 
 
-Students: *First step* to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). Furthermore, **we explicitly encourage female students to apply**.
+First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). Furthermore, **we explicitly encourage female students to apply**.
 
 **Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
@@ -13,19 +15,19 @@ As in 2016 and 2017, this year's GSoC is about improving and showcasing Shogun, 
 
 This year, we would like
  * **Focus on usability**:
-     We want to make Shogun easier to use for end-users. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientific users to write new algorithms. This mostly means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
+     We want to make Shogun easier to use for end-users. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientific users to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
  * **Focus on students**:
     We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - more intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on applications**:
     We would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
 
 # Joint efforts!
-In addition to the technical projects, **all** students will:
+In addition to the individual projects, **all** students will be required to:
 
- * [add](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system: http://shogun.ml/examples
- * peer-review a fellow student's work
- * jointly help to reduce our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues)
- * contribute to our [GSoC blog](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
+ * [add](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
+ * peer-review a fellow student's work in the middle and at the end of GSoC
+ * work on cutting down our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues) on a weekly basis
+ * Write [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts) on a bi-monthly basis
  * have a good time web-socializing with the other students
 
 # Projects
