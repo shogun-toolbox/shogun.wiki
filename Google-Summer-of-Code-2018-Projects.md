@@ -1,16 +1,17 @@
 # Google Summer of Code 2018
 
-**Students, we want you!** :)
+We applied to GSoC 2018. **Students, we want you!** Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
 
-We applied to GSoC 2018. Here you can find an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts). 
+To get a feeling for what GSoC with Shogun is about, see an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts) by developers and students. 
 
+## How to get started?
 First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). Furthermore, **we explicitly encourage female students to apply**.
 
 **Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
 See [here](GSoC_2018_mentors_students) for the list of participating mentors (and soon students).
 
-# Main focus
+## Main focus of this year's GSoC
 As in 2016 and 2017, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
 
 This year, we would like
@@ -21,7 +22,7 @@ This year, we would like
  * **Focus on applications**:
     We would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
 
-# Joint efforts!
+## Joint efforts!
 In addition to the individual projects, **all** students will be required to:
 
  * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
@@ -30,30 +31,30 @@ In addition to the individual projects, **all** students will be required to:
  * Write [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts) on a bi-monthly basis
  * have a good time web-socializing with the other students
 
-# Projects
+## Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 
-## Improvement
+### Improvement
 * [**User experience project**](GSoC_2018_project_usability)
 * [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
 * [**Distribution: web assembly, amalgamation, packaging**](GSoC_2018_project_distribution)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
-## Framework extension
+### Extension
  * [**Model selection v2.0**](GSoC_2018_project_modelselection)
  * [Shogun as a wrapper](GSoC_2018_project_wrapping)
 
-## Applications
+### Applications
  * [**TBA**](GSoC_2018_project_data_application)
 
-## New algorithms
+### Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
  * [Fundamental ML: LGSSMs](GSoC_2015_project_fundamental)
- * [Approximate kernel methods](GSoC_2016_project_approx_kernels)
+ * [Fast approximate kernel methods](GSoC_2016_project_approx_kernels)
 
 
-# Brainstormed ideas list (collected at hackathon)
+# Appendix: Brainstormed ideas list (collected at hackathon)
 
 ## Data project
  * See https://github.com/shogun-toolbox/shogun/wiki/GSoC_2017_applications
