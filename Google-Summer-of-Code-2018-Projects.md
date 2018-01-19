@@ -30,7 +30,7 @@ In addition to the individual projects, **all** students will be required to:
  * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
  * peer-review a fellow student's work in the middle and at the end of GSoC
  * work on cutting down our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues) on a weekly basis
- * Write [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
+ * Write weekly [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
  * have a good time web-socializing with the other students
 
 ## What we expect
