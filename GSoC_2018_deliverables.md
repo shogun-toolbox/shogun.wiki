@@ -9,7 +9,7 @@ The community bonding period is the time for **planning**. Required are
 
 # During GSoC (3 months)
 This is the time for **doing**.
-
+ * Maintaining a personal GSoC page where you collect: schedule, PRs, blog posts.
  * Weekly short blog posts that you publish online, think of those as "status updates", i.e. "This is what I did, this is what went well/wrong, this is what I want to do next. The blog post after every of the three evaluations should be longer, and reflect on the the previous weeks, re-using the shorter posts.
  * Continuous code development with **at least** two merged pull requests per week. These should be small, we don't like big pull requests.
  * A continuous, weekly update of your schedule: what has been done, what hasn't been done, how does that impact next week's work. It is possible to change initial goals with the mentor's consent.
