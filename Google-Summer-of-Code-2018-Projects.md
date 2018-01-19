@@ -24,7 +24,7 @@ This year, we would like
  * **Focus on applications**:
     We would like to use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know.
 
-## Joint efforts!
+## Community efforts!
 In addition to the individual projects, **all** students will be required to:
 
  * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
