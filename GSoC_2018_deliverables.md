@@ -1,13 +1,13 @@
 This is a list of deliverables that every student will be evaluated against. If any of those points is not satisfied, the project will not be successful. Keep in mind that **having fun** is most important :)
 
-# Before GSoC starts
+# Before GSoC starts (community bonding period)
 The community bonding period is the time for **planning**. Required are
 
  * A detailed and concrete list of the goals and code deliverables of your project
  * A detailed and concrete schedule of how you want to achieve those goals
  * Design drafts in code, pseudo-code, or API diagrams of what you plan to implement.
 
-# During GSoC
+# During GSoC (3 months)
 This is the time for **doing**.
 
  * Weekly short blog posts that you publish online, think of those as "status updates", i.e. "This is what I did, this is what went well/wrong, this is what I want to do next. The blog post after every of the three evaluations should be longer, and reflect on the the previous weeks, re-using the shorter posts.
