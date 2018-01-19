@@ -46,6 +46,9 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
  * [**Model selection v2.0**](GSoC_2018_project_modelselection)
  * [Shogun as a wrapper](GSoC_2018_project_wrapping)
 
+## Applications
+ * [**TBA**](GSoC_2018_project_data_application)
+
 ## New algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
