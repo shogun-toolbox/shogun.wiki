@@ -45,16 +45,17 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
 ### Improvements
 * [**User experience project**](GSoC_2018_project_usability)
 * [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
+* [**Continuous detoxification**](GSoC_2018_project_detox)
 * [**Distribution: web assembly, amalgamation, packaging**](GSoC_2018_project_distribution)
-* [**Using Arrow**](GSoC_2018_project_arrow)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Applications
  * [**TBA**](GSoC_2018_project_data_application)
 
 ### Framework
- * [**Model selection v2.0**](GSoC_2018_project_modelselection)
- * [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
+* [**Model selection v2.0**](GSoC_2018_project_modelselection)
+* [**Using Arrow**](GSoC_2018_project_arrow)
+* [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
 
 ### Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
