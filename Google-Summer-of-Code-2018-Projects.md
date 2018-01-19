@@ -33,6 +33,12 @@ In addition to the individual projects, **all** students will be required to:
  * Write [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts) on a bi-monthly basis
  * have a good time web-socializing with the other students
 
+## What we expect
+GSoC is a marathon, not a sprint, and we expect good performance over the whole project.
+This means that you are in daily contact with the community and that you **work 40 hours per week** (you are paid after all!)
+We have compiled a [list of deliverables](GSoC_2018_deliverables) that every student will  have to satisfy.
+Finally, we really would like you to stay around after GSoC.
+
 ## Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 
