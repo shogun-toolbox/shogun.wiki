@@ -36,11 +36,8 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
 ## Improvement
 * [**User experience project**](GSoC_2018_project_usability)
 * [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
+* [**Distribution: web assembly, amalgamation, packaging**](GSoC_2018_project_distribution)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
-
-## Distribution
-* [**Web assembly Shogun**](GSoC_2018_project_web_assembly)
-* [Amalgamation](GSoC_2018_project_amalgamation)
 
 ## Framework extension
  * [**Model selection v2.0**](GSoC_2018_project_modelselection)
