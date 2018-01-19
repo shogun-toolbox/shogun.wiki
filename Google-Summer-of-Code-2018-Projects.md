@@ -2,10 +2,12 @@
 
 We applied to GSoC 2018. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
 
+**We explicitly encourage female students to apply**.
+
 To get a feeling for what GSoC with Shogun is about, see an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts) by developers and students. 
 
 ## How to get started?
-First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). Furthermore, **we explicitly encourage female students to apply**.
+First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). 
 
 **Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
@@ -34,25 +36,28 @@ In addition to the individual projects, **all** students will be required to:
 ## Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 
-### Improvement
+### Improvements
 * [**User experience project**](GSoC_2018_project_usability)
 * [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
 * [**Distribution: web assembly, amalgamation, packaging**](GSoC_2018_project_distribution)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
-### Extension
- * [**Model selection v2.0**](GSoC_2018_project_modelselection)
- * [Shogun as a wrapper](GSoC_2018_project_wrapping)
-
 ### Applications
  * [**TBA**](GSoC_2018_project_data_application)
+
+### Framework
+ * [**Model selection v2.0**](GSoC_2018_project_modelselection)
+ * [Shogun as a wrapper (Keras, XGBoost, ](GSoC_2018_project_wrapping)
+
 
 ### Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
- * [Fundamental ML: LGSSMs](GSoC_2015_project_fundamental)
- * [Fast approximate kernel methods](GSoC_2016_project_approx_kernels)
+ * [Fundamental ML: LGSSMs](GSoC_2018_project_fundamental)
+ * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
 
+### Last year's projects
+If you find something that excites you in [last year's projects](Google-Summer-of-Code-2017-Projects), feel free to contact us about that.
 
 # Appendix: Brainstormed ideas list (collected at hackathon)
 
