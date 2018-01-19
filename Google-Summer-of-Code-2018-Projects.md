@@ -1,6 +1,6 @@
-# Google Summer of Code 2018
+# Students, we want you!
 
-We applied to GSoC 2018. **Students, we want you!** Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
+We applied to GSoC 2018. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
 
 To get a feeling for what GSoC with Shogun is about, see an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts) by developers and students. 
 
