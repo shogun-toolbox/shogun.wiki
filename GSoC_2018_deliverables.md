@@ -31,6 +31,7 @@ Don't worry if any of those happens. It is important that you bring this up earl
 # No-gos
 These things will make your project fail. Please don't.
 
+ * Being in-active during the community bonding period.
  * Going away for a week without having let us know **in your application**. We are fine with people taking a week (max!) off, as long as we know beforehand.
  * Disappearing for a week without anything produced.
  * Missing blog posts (weekly or long).
