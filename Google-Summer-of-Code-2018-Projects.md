@@ -24,7 +24,7 @@ This year, we would like
 # Joint efforts!
 In addition to the individual projects, **all** students will be required to:
 
- * [add](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
+ * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
  * peer-review a fellow student's work in the middle and at the end of GSoC
  * work on cutting down our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues) on a weekly basis
  * Write [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts) on a bi-monthly basis
@@ -32,7 +32,28 @@ In addition to the individual projects, **all** students will be required to:
 
 # Projects
 Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
-# Rough ideas list (collected at hackathon)
+
+## Improvement
+* [**User experience project**](GSoC_2018_project_usability)
+* [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
+* [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
+
+## Distribution
+* [**Web assembly Shogun**](GSoC_2018_project_web_assembly)
+* [Amalgamation](GSoC_2018_project_amalgamation)
+
+## Framework extension
+ * [**Model selection v2.0**](GSoC_2018_project_modelselection)
+ * [Shogun as a wrapper](GSoC_2018_project_wrapping)
+
+## New algorithms
+Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
+
+ * [Fundamental ML: LGSSMs](GSoC_2015_project_fundamental)
+ * [Approximate kernel methods](GSoC_2016_project_approx_kernels)
+
+
+# Brainstormed ideas list (collected at hackathon)
 
 ## Data project
  * See https://github.com/shogun-toolbox/shogun/wiki/GSoC_2017_applications
