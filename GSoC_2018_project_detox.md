@@ -103,6 +103,10 @@ Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/sho
 ##### Untemplated Vector/Matrix classes
 Picking up [this](https://github.com/shogun-toolbox/shogun/pull/3854)
 
+#### Optional
+More topics that one could work on include: serialization, smart pointers, using std:: instead of our own data-structures, and mmore. 
+Let us know if something in particular is of interest for you.
+We might also change things around while the project is running ;)
 
 ### Why this is cool
 Cleaning up the interal APIs of Shogun will lead to a huge exposure to advanced software concept, and you can be sure to learn a lot about API design, algorithms, and good practices in software development.
