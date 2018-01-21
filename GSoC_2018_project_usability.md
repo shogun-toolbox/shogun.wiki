@@ -54,6 +54,18 @@ Topics to cover:
  * Remove all `copy` methods (that create a copy of an instance), but rather implement copy constructors and rely on `clone` for deep copies.
  * There is way more here to do, but you get the idea :)
 
+An example for a clean GMM API.
+```
+gmm = sg.GMM()
+gmm.algorithm = "split_and_merge_em"
+gmm.algorithm = "em"
+gmm.fit(features)
+gmm.predict(features_test) # returns discrete labels, classification
+gmm.as_classifier().predict(features_test) # same as above
+gmm.as_distribution().predict(features_test) # returns the log-probability for each component for each data
+gmm.as_distribution().as_mixture().get_component(idx) # returns a Gaussian component
+gmm.as_distribution().sample(100) # returns 100 samples from the mixture
+
 ### Exception handling
 Currently, Shogun's exception handling is not ideal. It is just the same `ShogunException` that is thrown and in some languages it causes the program to exit. Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
 This part of the project is to introduce a small set of exceptions and populate Shogun with them (e.g. `NotConverged` or `InvalidState`) so in the code the following would be possible:
