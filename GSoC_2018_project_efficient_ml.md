@@ -47,9 +47,10 @@ On the other hand, there are situations that are less than optimal, like for lin
 | cosExp | 0.13s | 0.08s | failure | 17.42s | 0.13s|
 
 Anotoher one is linear ridge regression, where Shogun is extremely slow
+
 | dataset |  scikit | shogun |
-|---------|-------|-------|
- |webpage |1.94s | >9000s |
+|---------|---------|--------|
+| webpage | 1.94s | >9000s |
 
 Again, we don't want Shogun to be the fastest candidate everywhere. We only don't want it to be the slowest by far.
 
