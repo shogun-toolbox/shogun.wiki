@@ -32,7 +32,7 @@ Here are some examples of what topics should be covered.
 
 ### Runtime
 
-Have a look at benchmark comparisons of Shogun with other libraries at [MLPack's benchmarking framework](http://www.mlpack.org/benchmark.html).
+Have a look at benchmark comparisons of Shogun with other libraries at [mlpack's benchmarking framework](http://www.mlpack.org/benchmark.html).
 You will notices that sometimes Shogun does quite well, like for KMeans
 
 | dataset | mlpy | scikit | shogun | weka | mlpack |
