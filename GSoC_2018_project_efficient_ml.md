@@ -56,8 +56,8 @@ Anotoher one is linear ridge regression, where Shogun is extremely slow
 Again, we don't want Shogun to be the fastest candidate everywhere. We only don't want it to be the slowest by far.
 
 ### Awkward API
-Have a look at [GMM](shogun.ml/CGMM).
-It has 3 train methods, awkward methods like `get_nth_mean`, multiple methods to `apply` it (`::cluster, ::get_likelihood_example), etc.
+Example: have a look at [GMM](shogun.ml/CGMM).
+It has 3 train methods, awkward methods like `get_nth_mean`, multiple methods to `apply` it (`::cluster, ::get_likelihood_example`), etc.
 A first step would be to rename the methods to something that looks nice, or to remove them (we have tags so no need for getters/setters anymore).
 Next, GMM is nothing else but a supervised learning algorithm, so it should support that interface: `fit, predict`, and not offer its own methods.
 Next, GMM is also a distribution that can be sampled from, so it should be possible to 
