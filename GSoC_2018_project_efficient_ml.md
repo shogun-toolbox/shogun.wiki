@@ -24,7 +24,7 @@ This project is about identifying fixing all those "bad guys".
  * Re-factoring existing code / design patterns
  * Knowledge of basic ML
  * Basic Linear Algebra, Shogun's `linalg` framework
- * Experience with other ML toolkits (preferably Python, such as [scikit-learn](http://scikit-learn.org/), or c++ such as [MLPack](http://www.mlpack.org/))
+ * Experience with other ML toolkits (preferably Python, such as [scikit-learn](http://scikit-learn.org/), or c++ such as [mlpack](http://www.mlpack.org/))
  * Desirable: Experience with the [benchmarking system](https://github.com/zoq/benchmarks)
 
 ## Details
