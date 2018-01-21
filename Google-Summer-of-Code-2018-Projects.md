@@ -40,23 +40,24 @@ We have compiled a [list of deliverables](GSoC_2018_deliverables) that every stu
 Finally, we really would like you to stay around after GSoC.
 
 ## Projects
-Project Ideas below are roughly **ordered by priority** and projects in **bold type** are more likely to happen.
 
 ### Improvements
-* [**User experience project**](GSoC_2018_project_usability)
-* [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
-* [**Continuous detoxification**](GSoC_2018_project_detox)
-* [**Distribution: web assembly, amalgamation, packaging**](GSoC_2018_project_distribution)
-* [**Inside the black box**](GSoC_2018_project_inside_blackbox)
+* [User experience project](GSoC_2018_project_usability)
+* [Efficient ML: Finding the bad guys](GSoC_2018_project_efficient_ml)
+* [Continuous detoxification**](GSoC_2018_project_detox)
+* [Distribution: web assembly, amalgamation, packaging](GSoC_2018_project_distribution)
+* [Inside the black box](GSoC_2018_project_inside_blackbox)
 
 ### Applications
-* [**TBA**](GSoC_2018_project_data_application)
+* [Data project: TBA](GSoC_2018_project_data_application)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Framework
-* [**Model selection v2.0**](GSoC_2018_project_modelselection)
-* [**Using Arrow**](GSoC_2018_project_arrow)
+* [Model selection v2.0](GSoC_2018_project_modelselection)
+* [Integrating Arrow](GSoC_2018_project_arrow)
 * [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
+* [Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
+
 
 ### Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
