@@ -60,7 +60,8 @@ Example: have a look at [GMM](shogun.ml/CGMM).
 It has 3 train methods, awkward methods like `get_nth_mean`, multiple methods to `apply` it (`::cluster, ::get_likelihood_example`), etc.
 A first step would be to rename the methods to something that looks nice, or to remove them (we have tags so no need for getters/setters anymore).
 Next, GMM is nothing else but a supervised learning algorithm, so it should support that interface: `fit, predict`, and not offer its own methods.
-Next, GMM is also a distribution that can be sampled from, so it should be possible to 
+Next, GMM is also a distribution that can be sampled from, so it should be possible to turn it into an API that supports sampling.
+
 We actually wrote some API desiderata for the [user experience project](GSoC_2018_project_usability), which overlaps with the project in terms of API.
 Think: you identify bad API, and how it should be instead, user experience project person implements basics for your changes to be possible, you change the algorithm.
 
