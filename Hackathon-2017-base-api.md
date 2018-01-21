@@ -6,7 +6,7 @@ Methods
 * `Machine fit(Features)` # might do "empty" labels
 * `Labels predict(Features)`
 
-* ~~no predict_log_proba~~ We actually do want `predict_log_proba`
+* no predict_log_proba
 * no fit_predict
 
 Examples
