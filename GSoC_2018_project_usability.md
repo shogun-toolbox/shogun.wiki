@@ -52,9 +52,10 @@ Topics to cover:
  * Merge `preprocessor` and `converter` as they do the same thing. Clean up their API.
  * Implement some of the operator chaining ideas from the [notes](Hackathon-2017-base-api). This is a bigger topic and will require some code logic that implements the ideas. Could take a few weeks but results in a really cool improvement.
  * Remove all `copy` methods (that create a copy of an instance), but rather implement copy constructors and rely on `clone` for deep copies.
+ * Put in methods to change the interface for algorithms that support multiple APIs (see below)
  * There is way more here to do, but you get the idea :)
 
-An example for a clean GMM API.
+An example for a clean GMM API using `as_*`
 ```
 gmm = sg.GMM()
 gmm.algorithm = "split_and_merge_em"
