@@ -55,8 +55,17 @@ Topics to cover:
  * There is way more here to do, but you get the idea :)
 
 ### Exception handling
-Currently, Shogun's exception handling is not ideal. In some languages just the same `ShogunException` is thrown and in some languages it causes the program to exit. Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
-This part of the project is to introduce a small set of exceptions and populate Shogun with them (e.g. `NotConverged` or `InvalidState`). The next step is to connect them to the SWIG interfaces.
+Currently, Shogun's exception handling is not ideal. It is just the same `ShogunException` that is thrown and in some languages it causes the program to exit. Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
+This part of the project is to introduce a small set of exceptions and populate Shogun with them (e.g. `NotConverged` or `InvalidState`) so in the code the following would be possible:
+```(python)
+try:
+   svm.train()
+except shogun.NotConverged:
+   ...
+except shogun.InvalidState:
+   ...
+```
+The next step is to connect them to the SWIG interfaces.
 Some planing/prototyping is needed here.
 
 ### API example coverage
