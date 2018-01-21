@@ -47,10 +47,11 @@ Project Ideas below are roughly **ordered by priority** and projects in **bold t
 * [**Efficient ML: Finding the bad guys**](GSoC_2018_project_efficient_ml)
 * [**Continuous detoxification**](GSoC_2018_project_detox)
 * [**Distribution: web assembly, amalgamation, packaging**](GSoC_2018_project_distribution)
-* [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
+* [**Inside the black box**](GSoC_2018_project_inside_blackbox)
 
 ### Applications
- * [**TBA**](GSoC_2018_project_data_application)
+* [**TBA**](GSoC_2018_project_data_application)
+* [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Framework
 * [**Model selection v2.0**](GSoC_2018_project_modelselection)
