@@ -55,18 +55,15 @@ Topics to cover:
  * There is way more here to do, but you get the idea :)
 
 ### Exception handling
-Shogun's current exception handling is flat, i.e. it always throws the same type of exception.
-Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
-This part of the project is to introduce a (small) set of defined exceptions and populate Shogun with them.
-Examples: `DimensionMismatch`, `OutOfBound`, `NotConverged`, `NotSet`.
-The next step is to connect them to the SWIG interfaces.
+Currently, Shogun's exception handling is not ideal. In some languages just the same `ShogunException` is thrown and in some languages it causes the program to exit. Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
+This part of the project is to introduce a small set of exceptions and populate Shogun with them (e.g. `NotConverged` or `InvalidState`). The next step is to connect them to the SWIG interfaces.
 Some planing/prototyping is needed here.
 
 ### API example coverage
 We would like to see **all** of Shogun's API covered in the meta examples (which also makes them be integration tested). We currently do lack examples (and cookbooks) for
 
  * StringFeatures
- * Fast SMVs in Shogun
+ * Fast SVMs in Shogun
  * Dimensionality reduction
  * many more ...
 
