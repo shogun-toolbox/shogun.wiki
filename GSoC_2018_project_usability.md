@@ -74,13 +74,9 @@ Furthermore, users might be interested in what the parameters do, so we need to 
 In this part of the project, you will
 
  * Make sure (i.e. test with real-world examples) that the default parameters of Shogun are well-chosen. Compare the choices to other libraries. One that does a particularly good job in sklearn.
- * Implement a nice way to expose parameter documentation (currently done via doxygen, see the [API](http://www.shogun-toolbox.org/api)) **at runtime**. This is likely to be done via the tags framework.  We could for example see a Python script that reads parameter documents in tags and then makes sure they appear in the doxygen API.
- * To be clear what this leads to: `help(svm)`, `help(svm.get("C")`
- * Update `@brief` descriptions of Shogun's algorithms.
- * ...
+ * Implement a nice way to expose parameter documentation (currently done via doxygen, see the [API](http://www.shogun-toolbox.org/api)) **at runtime**. This is likely to be done via the tags framework.  We could for example see a Python script that reads parameter documents in tags and then makes sure they appear in the doxygen API. Example: `help(svm)` (we have that already, but it needs polish), `help(svm.C)`. This should also work for all target inferfaces.
+ * Update `@brief` descriptions of Shogun's algorithms (some are good, some are completely missing)
 
-## Plugin architecure
-TBC
 
 ### Optional
 Anything else that sucks about using Shogun?
@@ -88,12 +84,17 @@ Put it in here :)
 
 ### Is this project for you?
 You like thinking about API design?
+You like things to be neat?
+You enjoy exploring existing code-bases?
+You like to have an impact on Shogun?
 
 
 ### Why this is cool
 This project will massively improve Shogun's usability, and therefore has a potentially significant impact on the project's user-base.
-You will get exposed to **a lot** of Shogun's internals and have a say in design decisions that will impact face of Shogun.
-There is a lot to learn here: some of our developers are quite serious software
+You will get exposed to a lot of Shogun's internals and have a say in design decisions that will impact face of Shogun.
 
 ### Useful resources
- * 
+ * Shogun [tags](https://github.com/shogun-toolbox/shogun/blob/develop/tests/unit/base/SGObject_unittest.cc#L365) and the [README](https://github.com/shogun-toolbox/shogun/wiki/README_tags)
+ * [Our most basic learner class: `CMachine`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/machine/Machine.h)
+ * [Base API notes](Hackathon-2017-base-api)
+ * [How to write new examples](https://github.com/shogun-toolbox/docs/blob/master/EXAMPLES.md)
