@@ -13,8 +13,8 @@ This project is about identifying fixing all those "bad guys".
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
- * [Ryan Curtin from MLPack](https://github.com/rcurtin), IRC: rcurtin
- * [Marcus Edel from MLPack](https://github.com/zoq), IRC: zoq
+ * [Ryan Curtin from mlpack](https://github.com/rcurtin), IRC: rcurtin
+ * [Marcus Edel from mlpack](https://github.com/zoq), IRC: zoq
 
 
 ### Difficulty & Requirements
