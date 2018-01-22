@@ -1,4 +1,4 @@
-# Continuous detoxification
+# Inside that black box
 
 
 ...picking from from [last year](http://blog.detoni.me/), featuring 2017 student Giovanni as mentor.
