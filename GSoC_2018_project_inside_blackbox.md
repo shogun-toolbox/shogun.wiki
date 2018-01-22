@@ -3,16 +3,14 @@
 ...picking from [last year](https://gist.github.com/geektoni/6fa8ab3beb2c8593df1ddb64a89771c0), featuring 2017 student Giovanni as a mentor.
 
 This project picks up Giovanni's great initiative to ["open the black box"](https://www.youtube.com/watch?v=yNn-zwfZtHU) of Shogun implementations.
-The idea is simple and appealing: when calling an expensive C++ algorithm from e.g. a Python interface, it blocks until the call finishes which can take a long time to complete. The user has no control over the program execution
+The idea is simple and appealing: when calling an expensive C++ algorithm from e.g. a Python interface, it blocks until the call finishes which can take a long time to complete. The user has no control over the program execution and therefore he has no clue on how long it will take and, more importantly, how well the model is doing.
 
-What we would like is all iterative algorithms to be:
+We would like to have Shogun's iterative algorithms to be:
+* emitting their progress (how much was done? how much is left?);
+* emitting the internals (residuals, partial results, convergence diagnostics);
+* being stoppable (resulting in partially trained models that can be deployed!);
 
-* emitting their progress (how much was done? how much is left? how long will it take?)
-* emitting the internals (residuals, partial results, convergence diagnostics)
-* being stoppable (resulting in partially trained models that can be deployed!)
-
-The foundations of this have been laid last year.
-This year is about polishing and extending these ideas to the whole of Shogun and illustrate some cool use-cases.
+The foundations of this have been laid last year. This year is about polishing and extending these ideas to the whole of Shogun and illustrate some cool use-cases. This project is also slightly related to the others (like the [Detox](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2018_project_detox) or [Usability](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2018_project_usability) projects) since the internal API for premature stopping and parameter's observers may require a bit of refactoring, to reflect the future changes of Shogun's class and interfaces.
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
@@ -40,13 +38,13 @@ You need know:
 * Rinse and repeat (work on an algorithm-by-algorithm basis);
 
 #### Optional
-* For each of the algorithms, make them emits value such that to be able to record some informations and visualize them with Tensorboard;
+* For each of the algorithms, make them emits value such that to be able to record some information and visualize them with Tensorboard;
 
 Refine the TensorBoard integration even further. Tensorboard permits to visualize also different types of data, more specifically: images, audios and texts. Currently, Shogun supports only scalars and histograms visualization. We would like to know if we could extend the observable/observer code to output also such data from Shogun's algorithms, in a way to being able to show them through Tensorboard. 
 
 ### Why this is cool
-It makes Shogun so much more applicable to large problems and it improves the workflow of using Shogun. It will enhance the codebase and it will modernize our library. 
-You will touch a lot of ML code and therefore you will learn how commonly used algorithms work and how they are implemented in Shogun. You will also come in touch with many new technologies which build the skeleton of the framework (SWIG, RxCPP, etc.) which will make your CV even cooler!
+It makes Shogun so much more applicable to large problems and it improves the workflow of using Shogun. It will enhance the codebase and it will modernize our library by giving users the possibility to actually see what is going on inside their models. 
+You will touch a lot of ML code and therefore you will learn how commonly used algorithms work and how they are implemented in Shogun. You will also come in touch with many new technologies which build the skeleton of the project's framework (SWIG, RxCPP, etc.) which will make your CV even cooler!
 
 ### Useful resources
 * Read some Shogun code of stoppable algorithms, e.g. [`CPerceptron`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/classifier/Perceptron.cpp), [`CCrossValidation`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L239), or [`CMachineEvaluation`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/MachineEvaluation.cpp#L143)
