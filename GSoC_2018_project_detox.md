@@ -103,8 +103,13 @@ Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/sho
 ##### Untemplated Vector/Matrix classes
 Picking up [this](https://github.com/shogun-toolbox/shogun/pull/3854)
 
+##### Split implementation from header files
+Many parts of Shogun are split into `.cpp` and `.h`, which makes compilation/development much easier: changes in the implementation of a low level data-structure does not cause the whole project to be re-compiled.
+There are many cases, however, where this is not done (especially in templated code).
+This part of the project can serve as a nice initial contribution.
+
 #### Optional
-More topics that one could work on include: serialization, smart pointers, using std:: instead of our own data-structures, and mmore. 
+More topics that one could work on include: serialization, smart pointers, using std:: instead of our own data-structures, and more. 
 Let us know if something in particular is of interest for you.
 We might also change things around while the project is running ;)
 
