@@ -1,8 +1,7 @@
 Welcome to the Shogun wiki!
-
-* Quicklink: [December 2017 hackathon](Hackathon-2017)
 * Quicklink: [GSoC 2018](Google-Summer-of-Code-2018-Projects)
 * Quicklink: [Top 10 entrance tasks December 2017](https://github.com/shogun-toolbox/shogun/issues/4047)
+* Quicklink: [December 2017 hackathon](Hackathon-2017)
 
 ### Main readmes
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
@@ -24,8 +23,8 @@ Welcome to the Shogun wiki!
 ### Google Summer of Code
 
  * [Follow up blog posts](GSoC-follow-up-blog-posts)
+ * [2018 projects](Google-Summer-of-Code-2018-Projects)
  * [2017 projects](Google-Summer-of-Code-2017-Projects)
- * [2016 projects](Google-Summer-of-Code-2016-Projects)
 
 ### Etc.
  * [Shogun and OpenCV](http://github.com/shogun-toolbox/shogun/blob/develop/doc/OpenCV_docs/OpenCV-integration-examples.md).
