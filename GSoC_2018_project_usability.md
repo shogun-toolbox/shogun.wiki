@@ -107,6 +107,8 @@ In this part of the project, you will
 
 
 ### Optional
+* We would like to integrate / merge all existing sources of documentation into a single one: cookbooks, API, parameter docs should all use the same content in order to improve maintainability (TODO: explain this better)
+
 Anything else that sucks about using Shogun?
 Put it in here :)
 
