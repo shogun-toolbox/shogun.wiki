@@ -62,8 +62,8 @@ Finally, we really would like you to stay around after GSoC.
 ### Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
- * [TBA: Fundamental ML: LGSSMs](GSoC_2018_project_fundamental)
- * [TBA: Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
+ * [Fundamental ML: LGSSMs](GSoC_2018_project_fundamental)
+ * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
 
 ### Last year's projects
 If you find something that excites you in [last year's projects](Google-Summer-of-Code-2017-Projects), feel free to contact us about that.
