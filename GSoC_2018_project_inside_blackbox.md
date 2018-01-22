@@ -1,7 +1,7 @@
 # Inside that black box
 
 
-...picking from [last year](http://blog.detoni.me/), featuring 2017 student Giovanni as a mentor.
+...picking from [last year](https://gist.github.com/geektoni/6fa8ab3beb2c8593df1ddb64a89771c0), featuring 2017 student Giovanni as a mentor.
 
 This project picks up Giovanni's great initiative to ["open the black box"](https://www.youtube.com/watch?v=yNn-zwfZtHU) of Shogun implementations.
 The idea is simple and appealing: when calling an expensive C++ algorithm from e.g. a Python interface, it blocks until the call finishes ... which can take longer.
@@ -41,7 +41,7 @@ You need know
 
 
 #### Optional
-Refine the TensorBoard integration further.
+Refine the TensorBoard integration even further. Tensorboard permits to visualize also different types of data, more specifically: images, audios and texts. Currently, Shogun supports only scalars and histograms visualization. We would like to know if we could extend the observable/observer code to output also such data from Shogun's algorithms, in a way to being able to show them through Tensorboard. 
 
 ### Why this is cool
 It makes Shogun so much more applicable to large problems, it improves the workflow of using Shogun.
