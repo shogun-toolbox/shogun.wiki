@@ -44,7 +44,7 @@ Finally, we really would like you to stay around after GSoC.
 ### Improvements
 * [User experience project](GSoC_2018_project_usability)
 * [Efficient ML: Finding the bad guys](GSoC_2018_project_efficient_ml)
-* [Continuous detoxification**](GSoC_2018_project_detox)
+* [Continuous detoxification](GSoC_2018_project_detox)
 * [Distribution: web assembly, amalgamation, packaging](GSoC_2018_project_distribution)
 * [Inside the black box](GSoC_2018_project_inside_blackbox)
 
