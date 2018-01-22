@@ -1,22 +1,22 @@
 # Inside that black box
 
 
-...picking from from [last year](http://blog.detoni.me/), featuring 2017 student Giovanni as mentor.
+...picking from [last year](http://blog.detoni.me/), featuring 2017 student Giovanni as a mentor.
 
 This project picks up Giovanni's great initiative to ["open the black box"](https://www.youtube.com/watch?v=yNn-zwfZtHU) of Shogun implementations.
-The idea is simple and appealing: when calling an expensive C++ algorithm from e.g. a Python interface, it blocks until the call finishes ... which can take long.
+The idea is simple and appealing: when calling an expensive C++ algorithm from e.g. a Python interface, it blocks until the call finishes ... which can take longer.
 What we would like is all iterative algorithms to be:
 
 * emitting their progress (how much was done? how much is left? how long will it take?)
 * emitting the internals (residuals, partial results, convergence diagnostics)
-* being stoppable (resulting in a partially trained models that can be deployed!)
+* being stoppable (resulting in partially trained models that can be deployed!)
 
 The foundations of this have been laid last year.
 This year is about polishing and extending these ideas to the whole of Shogun and illustrate some cool use-cases.
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
- * Giovanni(github: [](https://github.com/), IRC: )
+ * Giovanni (github: [geektoni](https://github.com/geektoni), IRC: geektoni )
 
 ### Difficulty & Requirements
 **Easy to medium** 
@@ -37,7 +37,7 @@ You need know
 * Make sure every algorithm **can continue to train** (requires some concept design before it is done)
 * Write tests where you make sure that one can use partially trained models, i.e. can call `apply/predict` after having stopped training, the instance is in a "good" state, it is serializable, etc
 * For every algorithm that has residuals, connect them to TensorBoard via RxCPP
-* Work on an algorithm-by-algororithm basis.
+* Work on an algorithm-by-algorithm basis.
 
 
 #### Optional
