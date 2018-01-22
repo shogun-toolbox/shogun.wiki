@@ -32,6 +32,16 @@ This is completely independent of any hyper-parameter tuning.
 * Generalise code of the "trained model serialization" tests to a "trained model" tests, where multiple things can be checked for the trained models (serialization, x-validation for now).
 * Make sure model-selection has a progress bar, is stoppable, continue-able, etc. See also the [black-box project](GSoC_2018_project_inside_blackbox)
 
+#### Cleaning up after the old parameter framework
+We recently changed our internal parameter framework ... or more: we are in the progress of changing it.
+The new framework is cleaner, neater, and as such easier to handle.
+
+Before we start tuning parameters in an automatic way, we need to remove the traces of the old framework.
+This is a messy task that requires diving deeply into the Shogun core, but don't worry -- we will help you :)
+
+* Remove the `m_modelselection_parameters` field from `CSGObject`
+* This will break many things (most of all the current model-selection framework). Fix the problems (good initial task)
+* Remove the `TParameter` construct and eventually the class `Parameter`
 
 #### A clean API
 We want to build  a better way to specify free parameters to learn, which overlaps with the [user experience project](GSoC_2018_project_usability).
@@ -45,7 +55,7 @@ Some steps:
 * Review and compare other libraries ' approaches
 * Collect the most common use cases (random search, grid-search, gradient search (e.g. in our Gaussian Process framework))
 * Come up with a set of clean API examples / user stories for those cases
-* Draft code how to implement this API
+* Draft code how to implement this API. This will include ways to annotate the spaces that parameters live in, as well as whether gradients are available.
 * Implement and test systematically
 * Make sure it works nicely in all target languages.
 
