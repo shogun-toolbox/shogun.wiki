@@ -45,18 +45,18 @@ Finally, we really would like you to stay around after GSoC.
 * [User experience project](GSoC_2018_project_usability)
 * [Efficient ML: Finding the bad guys](GSoC_2018_project_efficient_ml)
 * [Continuous detoxification](GSoC_2018_project_detox)
-* [Distribution: web assembly, amalgamation, packaging](GSoC_2018_project_distribution)
+* [TBA: Distribution: web assembly, amalgamation, packaging](GSoC_2018_project_distribution)
 * [Inside the black box](GSoC_2018_project_inside_blackbox)
 
 ### Applications
-* [Data project: TBA](GSoC_2018_project_data_application)
-* [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
+* [TBA: Data project](GSoC_2018_project_data_application)
+* [TBA: A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Framework
 * [Model selection v2.0](GSoC_2018_project_modelselection)
-* [Integrating Arrow](GSoC_2018_project_arrow)
-* [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
-* [Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
+* [TBA: Integrating Arrow](GSoC_2018_project_arrow)
+* [TBA: Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
+* [TBA: Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
 
 
 ### Algorithms
