@@ -62,7 +62,7 @@ Finally, we really would like you to stay around after GSoC.
 ### Algorithms
 Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
 
- * [Fundamental ML: LGSSMs](GSoC_2018_project_fundamental)
+ * [Fundamental ML: LGSSMs](GSoC_2018_project_lgssm)
  * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
 
 ### Last year's projects
