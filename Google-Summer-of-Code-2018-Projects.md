@@ -16,7 +16,7 @@ See [here](GSoC_2018_mentors_students) for the list of participating mentors (an
 ## Main focus of this year's GSoC
 As in 2016 and 2017, this year's GSoC is about improving and showcasing Shogun, rather than extending it (exceptions allowed). We mainly want to recruit new *long-term* developers.
 
-This year, we would like
+For this year's GSoC, we 
  * **Focus on usability**:
      We want to make Shogun easier to use for end-users. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientific users to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
  * **Focus on students**:
