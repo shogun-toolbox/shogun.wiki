@@ -7,7 +7,7 @@ We applied to GSoC 2018. Join the Shogun team for a summer full of code, learnin
 To get a feeling for what GSoC with Shogun is about, see an [overview](https://summerofcode.withgoogle.com/archive/2017/organizations/4704476053110784/#projects) of our projects and [follow-up blog posts](GSoC-follow-up-blog-posts) by developers and students. 
 
 ## How to get started?
-First step to get involved: Read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved), and that the best way is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). 
+First step to get involved: read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved). THE best way to start is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). We do not consider students who have not contributed any kind of code in the run up to GSoC. In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips). 
 
 **Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
