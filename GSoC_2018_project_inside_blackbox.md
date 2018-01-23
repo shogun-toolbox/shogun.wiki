@@ -51,6 +51,6 @@ You will touch a lot of ML code and therefore you will learn how commonly used a
 * Read some Shogun code of stoppable algorithms, e.g. [`CPerceptron`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/classifier/Perceptron.cpp), [`CCrossValidation`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L239), or [`CMachineEvaluation`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/MachineEvaluation.cpp#L143)
 * The progress bar [code](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/base/progress.h)
 * An [example](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/base/SGObject.cpp#L756) on how RxCpp is employed in Shogun;
-* [The developer's guide on premature stopping](https://github.com/geektoni/shogun/wiki/Premature-Stopping-Guide)
+* [The developer's guide on premature stopping](premature-stopping)
 * [The developer's guide on the progress bar](https://github.com/geektoni/shogun/wiki/Progress-Bar-Guide)
 * [The developer's guide on parameters' observers](https://github.com/geektoni/shogun/wiki/Parameter%27s-Obsevers-Guide)
