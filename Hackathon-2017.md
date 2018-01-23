@@ -1,4 +1,5 @@
 Information and schedule about the 2017 Shogun hackathon in Budapest. Kindly sponsored by [NumFOCUS](https://www.numfocus.org/)
+Check out the [blog about the hackathon!](https://medium.com/@lea.goetz/the-shogun-workshop-c02b91bfd1be)
 
 # Roadmap 2018 discussion
 People named behind a topic will create a wiki page that outlines the intermediate steps, timing, necessary resources, or anything else that is needed to make it happen.
