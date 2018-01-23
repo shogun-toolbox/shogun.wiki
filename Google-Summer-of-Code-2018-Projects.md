@@ -49,7 +49,7 @@ Finally, we really would like you to stay around after GSoC.
 * [Inside the black box](GSoC_2018_project_inside_blackbox)
 
 ### Applications
-* [TBA: Data project](GSoC_2018_project_data_application)
+* [Data project](GSoC_2018_project_data_application)
 * [TBA: A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Framework
