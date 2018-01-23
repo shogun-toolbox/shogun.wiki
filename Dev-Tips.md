@@ -7,4 +7,6 @@
 * [Code formatting and style](Code-style)
 * [SWIG interfaces](SWIG-interfaces)
 * [Assertions and REQUIRE](Assertions)
-
+* [Premature Stopping](premature-stopping)
+* [Parameter Observers](parameter-observers)
+* [Progress Bar](progress-bar)
