@@ -28,14 +28,15 @@ You need know:
 
 ### First steps
 
-* Create a list of algorithms that have an iterative nature. This can be done via grepping for our progress bar, the stopping mechanics (`CSignal`), algorithms that use RxCpp, and generally reading the code base (there are lots of algorithms that are iterative but don't contain any of the mentioned mechanics. Example: [`ICA`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/converter/ica/FastICA.cpp#L133
-* Pick one of them;
-* Propose/Discuss with mentors which are the suitable actions that can be performed when pausing/stopping the method; 
+The first thing that has to be done is create a list of algorithms that have an iterative nature. This can be done via grepping for our progress bar, the stopping mechanics (`CSignal`), algorithms that use RxCpp, and generally reading the code base (there are lots of algorithms that are iterative but don't contain any of the mentioned mechanics. Example: [`ICA`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/converter/ica/FastICA.cpp#L133)
+Secondly, for each of them we will have to do the following:
+* Propose/Discuss which are the suitable actions that can be performed when pausing/stopping the method; 
 * For each of them implements the corresponding methods (on_pause(), on_complete(), on_next());
 * Add a progress bar were possible;
 * Add a meta example which shows these new features such that a prospective user can see how premature stopping works;
 * Write tests where you make sure that one can use partially trained models, i.e. can call `apply/predict` after having stopped training, the instance is in a "good" state, it is serializable, etc.;
-* Rinse and repeat (work on an algorithm-by-algorithm basis);
+
+If you don't know where to start, do not worry ;) see the entrance task testing [iterative algorithms](https://github.com/shogun-toolbox/shogun/issues/3889) and the one regarding [premature stopping](https://github.com/shogun-toolbox/shogun/issues/4106). 
 
 #### Optional
 * For each of the algorithms, make them emits value such that to be able to record some information and visualize them with Tensorboard;
@@ -44,11 +45,10 @@ Refine the TensorBoard integration even further. Tensorboard permits to visualiz
 
 ### Why this is cool
 It makes Shogun so much more applicable to large problems and it improves the workflow of using Shogun. It will enhance the codebase and it will modernize our library by giving users the possibility to actually see what is going on inside their models. 
-You will touch a lot of ML code and therefore you will learn how commonly used algorithms work and how they are implemented in Shogun. You will also come in touch with many new technologies which build the skeleton of the project's framework (SWIG, RxCPP, etc.) which will make your CV even cooler!
+You will touch a lot of ML code and therefore you will learn how commonly used algorithms work and how they are implemented in Shogun. You will also come in touch with many new technologies which build the skeleton of the project's framework (SWIG, RxCPP, Tensorflow, Tensorboard etc.) which will make your CV even cooler!
 
 ### Useful resources
 * Read some Shogun code of stoppable algorithms, e.g. [`CPerceptron`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/classifier/Perceptron.cpp), [`CCrossValidation`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L239), or [`CMachineEvaluation`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/MachineEvaluation.cpp#L143)
-* Entrance task on testing [iterative algorithms](https://github.com/shogun-toolbox/shogun/issues/3889)
 * The progress bar [code](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/base/progress.h)
 * An [example](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/base/SGObject.cpp#L756) on how RxCpp is employed in Shogun;
 * [The developer's guide on premature stopping](https://github.com/geektoni/shogun/wiki/Premature-Stopping-Guide)
