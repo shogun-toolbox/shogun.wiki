@@ -3,8 +3,6 @@ Information and schedule about the 2017 Shogun hackathon in Budapest. Kindly spo
 # Roadmap 2018 discussion
 People named behind a topic will create a wiki page that outlines the intermediate steps, timing, necessary resources, or anything else that is needed to make it happen.
 
-Lea, as she is writing the blog post about the hackathon, will put the roadmap on the website.
-
 ## For users
 * We want to put continuous efforts into making installation of Shogun and running first examples a matter of minutes. (Heiko)
 * We will explicitly develop documentation for users, core-developers, and ML-developers. (Giovanni, Esben)
