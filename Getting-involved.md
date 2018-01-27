@@ -4,7 +4,7 @@ Welcome to our FAQ on how to get involved with Shogun and [Google Summer of Code
 ## First steps - “Shogun seems huge (and messy), where do I start?”
 Shogun **is** huge and messy. Half of the fun is that nobody really understands all parts of it. But don't be intimidated, the basics are very simple ;)
 
-First step, install or compile it, see [INSTALL.md](https://github.com/shogun-toolbox/docs/blob/master/INSTALL.md). If you have trouble, search the web. If you still have trouble, ask us. If you think that your issue might be worth being documented, we greatly appreciate if you then would update the corresponding README (this is what open-source is about).
+First step, install or compile it, see [INSTALL.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/INSTALL.md). If you have trouble, search the web. If you still have trouble, ask us. If you think that your issue might be worth being documented, we greatly appreciate if you then would update the corresponding README (this is what open-source is about).
 
 After an installation, try running the [examples](http://shogun.ml/examples) locally. You can also try to run the tests. Check the [readmes](https://github.com/shogun-toolbox/docs/blob/master/) for that. Once everything is set up and working, have a look at our [showroom](http://shogun.ml/showroom), and maybe try to run things locally. Pick an example of your choice and play with it. You could for example modify the data that is used, or plug in another algorithm. If you find a bug or problem, tell us about it!
 
