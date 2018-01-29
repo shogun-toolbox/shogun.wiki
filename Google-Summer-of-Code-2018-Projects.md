@@ -50,14 +50,14 @@ Finally, we really would like you to stay around after GSoC.
 
 ### Applications
 * [Data project](GSoC_2018_project_data_application)
-* [TBA: A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
+* [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Framework
 * [Model selection v2.0](GSoC_2018_project_modelselection)
 * [Integrating Arrow](GSoC_2018_project_arrow)
 * [Integration with frameworks for model deployments](GSoC_2018_project_deployments)
 * [TBA: Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
-* [TBA: Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
+* [Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
 
 
 ### Algorithms
