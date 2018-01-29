@@ -34,6 +34,7 @@ Are you a creative person, whose interests are beyond "implementing new algorith
 ### Example Projects
  * [Data Project - Elections](GSoC_2017_applications_elections)
  * [Application Project - Interactive Webdemos](GSoC_2017_applications_webdemos)
+ * [Time series prediction](GSoC_2018_time_series_prediciton)
  * Integrate Shogun with [zepelin](https://zeppelin.apache.org/docs/0.7.0/)
 
 ### Waypoints and initial work
