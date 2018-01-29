@@ -1,7 +1,5 @@
 # Large-scale Approximate Kernel Methods
 
-(description copied from 2015 for, might need some review)
-
 Focussing on one of Shogun's main strengths, this project is to polish and unify existing methods, and add a few new players.
 
 ### Mentors
