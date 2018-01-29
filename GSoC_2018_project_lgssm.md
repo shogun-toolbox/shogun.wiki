@@ -1,5 +1,4 @@
 # Fundamental Machine Learning Algorithms
-(project description copies from last year, might need some review)
 
 **Linear Latent Gaussian Models: Linear and non-linear output. Proper software engineering for the framework API/internals**
 
