@@ -14,7 +14,7 @@ The foundations of this have been laid last year. This year is about polishing a
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
- * Giovanni (github: [geektoni](https://github.com/geektoni), IRC: geektoni )
+ * Giovanni (github: [geektoni](https://github.com/geektoni), IRC: geektoni)
 
 ### Difficulty & Requirements
 **Easy to medium** 
