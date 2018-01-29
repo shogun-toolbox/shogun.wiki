@@ -26,9 +26,9 @@ Namely, we would like to integrate with the following packaging systems---the li
  * Maven and JigSaw for Java/JVM
  * PyPi for Python
  * CRAN for R
+ * WebAssembly for JavaScript
  * NuGet for MS Windows and C#
  * RubyGems
  * NPM for JavaScript
 
 Ideally by the end of the GSoC project there would be integration with all of these packaging framework as well as integrating it into our release pipeline (done in buildbot) so the new releases would automatically roll out everywhere.
-
