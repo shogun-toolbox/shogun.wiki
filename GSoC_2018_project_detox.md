@@ -11,7 +11,7 @@ This year, we want to focus on data representations and linear algebra API.
 ### Mentors
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
  * Michele(github: [micmn](https://github.com/micmn), IRC: micmn)
-
+ * [Pan](Pan%20Deng) (github: [oxphos](https://github.com/OXPHOS), IRC: OXPHOS)
 
 ### Difficulty & Requirements
 **Medium to difficult** 
