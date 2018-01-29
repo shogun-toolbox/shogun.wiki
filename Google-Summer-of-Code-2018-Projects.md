@@ -54,7 +54,7 @@ Finally, we really would like you to stay around after GSoC.
 
 ### Framework
 * [Model selection v2.0](GSoC_2018_project_modelselection)
-* [TBA: Integrating Arrow](GSoC_2018_project_arrow)
+* [Integrating Arrow](GSoC_2018_project_arrow)
 * [TBA: Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
 * [TBA: Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
 
