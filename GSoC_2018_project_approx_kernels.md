@@ -7,6 +7,7 @@ Focussing on one of Shogun's main strengths, this project is to polish and unify
 ### Mentors
  * [Sören](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) (IRC: sonney2k)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * [Arthur Gretton](http://www.gatsby.ucl.ac.uk/~gretton/index.html)
 
 ### Difficulty & Requirements
 Easy to difficult - depends on what we aim for. Let's discuss this if you're interested. You need knowledge of
