@@ -24,7 +24,7 @@ We imagine the project roughly like this: you have data and an interesting quest
 
 Projects are aimed to be self-contained. This means that they do not necessarily need to be integrated within the main part of the library. They do not even need to be C++ code. Consequently, you have more freedom when working as the sometimes hard-to-dodge quality checks for our framework do not need to be passed. At the end, we expect a Docker container with an installed (potentially modified) Shogun and code to reproduce everything that you did. In addition, we require a number of major in-depth blog posts about your project, and what problem you are solving.
 
-While the  project is of a much less technical nature than the others, experience tells us that for these kind of projects, frequent communication with the mentor is very important, so you need to both be able to work independently (on your code) as well as be very responsive and seekig advice (on what it is you should be coding up). We also expect a detailed timeline and together will work out a number of milestones that will make up success/fail of the project.
+While the  project is of a much less technical nature than the others, experience tells us that for these kind of projects, frequent communication with the mentor is very important, so you need to both be able to work independently (on your code) as well as be very responsive and seeking advice (on what it is you should be coding up). We also expect a detailed timeline and together will work out a number of milestones that will make up success/fail of the project.
 
 Below is an idea for a project that will give you a flavour.
 
