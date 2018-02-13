@@ -1,6 +1,8 @@
 # Students, we want you!
 
-We applied to GSoC 2018. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
+Good news! Our umbrella organisation [NumFOCUS](https://www.numfocus.org/) has been accepted to GSoC 2018, and we will be participating as part of them this year. Students will need to apply directly to NumFOCUS, see [here](https://summerofcode.withgoogle.com/organizations/5724916167475200/).
+
+This is our ideas page- Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
 
 **We explicitly encourage female students to apply**.
 
