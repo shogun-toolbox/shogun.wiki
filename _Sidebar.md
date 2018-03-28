@@ -2,7 +2,7 @@
 
 * Readmes:
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
-  * [INSTALL.md](https://github.com/shogun-toolbox/docs/blob/master/INSTALL.md)
+  * [INSTALL.md](https://github.com/shogun-toolbox/shogun/blob/develop/doc/readme/INSTALL.md)
   * [INTERFACES.md](https://github.com/shogun-toolbox/docs/blob/master/INTERFACES.md)
   * [EXAMPLES.md](https://github.com/shogun-toolbox/docs/blob/master/EXAMPLES.md)
   * [DEVELOPING.md](https://github.com/shogun-toolbox/docs/blob/master/DEVELOPING.md)
