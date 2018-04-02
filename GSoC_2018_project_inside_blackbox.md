@@ -21,8 +21,8 @@ The foundations of this have been laid last year. This year is about polishing a
 
 You need know:
  * C++; 
- * Shogun (how it's internal works);
- * [RxCpp](https://github.com/Reactive-Extensions/RxCpp) (just a basic level it's enough);
+ * Shogun (how its internals work);
+ * [RxCpp](https://github.com/Reactive-Extensions/RxCpp) (just a basic level is enough);
  * Machine learning code basics (what are iterative algorithms);
  * [openmp](http://www.openmp.org/) (optional);
 
@@ -39,7 +39,7 @@ Secondly, for each of them we will have to do the following:
 If you don't know where to start, do not worry ;) see the entrance task testing [iterative algorithms](https://github.com/shogun-toolbox/shogun/issues/3889) and the one regarding [premature stopping](https://github.com/shogun-toolbox/shogun/issues/4106). 
 
 #### Optional
-* For each of the algorithms, make them emits value such that to be able to record some information and visualize them with Tensorboard;
+* For each of the algorithms, make them emit values such that to be able to record some information and visualize them with Tensorboard;
 
 Refine the TensorBoard integration even further. Tensorboard permits to visualize also different types of data, more specifically: images, audios and texts. Currently, Shogun supports only scalars and histograms visualization. We would like to know if we could extend the observable/observer code to output also such data from Shogun's algorithms, in a way to being able to show them through Tensorboard. 
 
