@@ -62,8 +62,8 @@ This is an example of a more complex usage. Since `progress` support also custom
 int condition=1;
 for (auto i : progress(
     range(0, 10),
-    UTF8,
     "Prefix:",
+    UTF8,
     [&]{ return condition < 5;})
 )
 {
