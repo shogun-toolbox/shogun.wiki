@@ -1,1 +1,2 @@
 - Open issue about refactoring distance meta examples following the pattern in [Euclidean distance port](https://github.com/shogun-toolbox/shogun/commit/31307149467c840e151df79b16dcf186feb3378e)
+- Add distance in factory.sg
