@@ -1,2 +1,3 @@
 - Open issue about refactoring distance meta examples following the pattern in [Euclidean distance port](https://github.com/shogun-toolbox/shogun/commit/31307149467c840e151df79b16dcf186feb3378e)
-- Add distance in factory.sg
+- Add distance to factory.sg tester
+- Have a look / open issue / "do something" about CMahine's SolverType (cplex, elastic net, etc). Also CMachine's MachineType - seems to be used only in MKL. Can these ones go away? For MachineType, can we just use dynamic_cast instead?
