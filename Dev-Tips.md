@@ -10,3 +10,4 @@
 * [Premature Stopping](premature-stopping)
 * [Parameter Observers](parameter-observers)
 * [Progress Bar](progress-bar)
+* [List of iterative Algorithms](List-of-iterative-algorithms)
