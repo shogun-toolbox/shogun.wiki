@@ -20,6 +20,7 @@
  * [Meeting 1 (August 8, 2013)](Meeting-1)
  * [Meeting 2 (August 27, 2013)](Meeting-2)
  * [Meeting 3 (October 4, 2013)](Meeting-3)
+ * [Meeting 4 (May 22, 2018)](Meeting-4)
 
 Other
  * [Brain storm on future of Shogun (2013)](Future-of-Shogun-Brainstorming).
