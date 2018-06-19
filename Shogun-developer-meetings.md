@@ -1,4 +1,5 @@
 ## 2018
+ * [June 19](Stammtisch-2018_06_19)
  * [June 05](Stammtisch-2018_06_05)
  * [May 22](Stammtisch-2018_05_22)
 
