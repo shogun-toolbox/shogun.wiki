@@ -16,12 +16,13 @@ ASSERT(i>=0);
 ```
 All the user will get when running Shogun is an assertion error. If he is brave and turns on printing line and file of the error, the information is very sparse, resulting in frustration.
 
-Instead, use the ```REQUIRE``` macro, and give **proper error messages**, which means information of what is wrong, and in particular _how it differs from what was expected_. Example
+Instead, use the ```REQUIRE``` or ```REQUIRE_E``` macro, and give **proper error messages**, which means information of what is wrong, and in particular _how it differs from what was expected_. ```REQUIRE``` throws ```ShogunException``` when the assertion fails, while ```REQUIRE_E``` throws an exception of the custom type specified in the second argument. Example
 ```
 void foo(index_t i, SGVector<index_t> inds)
 {
 ...
 REQUIRE(i>=0, "Provided index (%d) must be greater than 0.\n", i);
+REQUIRE_E(i>=0, std::invalid_arguments, "Provided index (%d) must be greater than 0.\n", i);
 ...
 REQUIRE(inds.vlen==this->bar.vlen, "Provided index vector length (%d) must match the length of internal vector (%d).\n", inds.vlen, this->bar.vlen);
 }
@@ -33,7 +34,7 @@ Finally
 * Use **proper** English (Start with capital letters, write sentences)
 * Don't forget ```\n``` at the end.
 * Make sure that you **don't cause segfaults** in your assertions, check bounds, pointer valid, etc
-
+* Use ```REQUIRE_E``` to throw exceptions of proper types if possible
 ```
 void foo(SGVector<index_t> inds)
 {
