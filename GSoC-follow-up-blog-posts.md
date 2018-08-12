@@ -12,3 +12,5 @@
   * [Michele Mazzoni](https://medium.com/@mic.mazzoni)
   * [Giovanni De Toni](http://blog.detoni.me/)
   * [WeiJie Lin]()
+* 2018:
+  * [Shubham Shukla](https://shubham808.github.io/blog/)
