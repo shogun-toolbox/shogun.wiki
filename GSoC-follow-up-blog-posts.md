@@ -14,3 +14,4 @@
   * [WeiJie Lin]()
 * 2018:
   * [Shubham Shukla](https://shubham808.github.io/blog/)
+  * [Wuwei Lin](https://wuwei.io/post/2018/08/gsoc18-summary-page/)
