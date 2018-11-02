@@ -26,6 +26,9 @@ Welcome to the Shogun wiki!
  * [2018 projects](Google-Summer-of-Code-2018-Projects)
  * [2017 projects](Google-Summer-of-Code-2017-Projects)
 
+### Developer meetings:
+ * [Enabling meta-learning in Shogun.ML (ATI)](Enabling-meta-learning-in-Shogun)
+
 ### Etc.
  * [Shogun and OpenCV](http://github.com/shogun-toolbox/shogun/blob/develop/doc/OpenCV_docs/OpenCV-integration-examples.md).
 
