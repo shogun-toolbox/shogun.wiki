@@ -1,5 +1,5 @@
 ### Contact
-GMail: fernando[dot]iglesiasg
+github: iglesias
 irc: iglesiasg
 
 ### Personal
