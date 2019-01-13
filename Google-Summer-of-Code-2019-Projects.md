@@ -24,8 +24,8 @@ OUR goal, apart from improving Shogun, is to recruit new *long-term* developers.
 
 For this year's GSoC, we 
  * **Focus on usability**:
-     We want to make Shogun easier to use for end-users, algorithm developers. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientist developers to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. A new theme will be working on integrating Shogun with existing standards that rose during the last few years.
-Finally, we want to continue on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
+     We want to make Shogun easier to use for end-users, algorithm developers, and other open-source projects. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientist developers to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. A new theme will be working on integrating Shogun with existing standards that rose during the last few years. This means working gluing APIs together.
+Finally, we want to continue on improving the quality of the code-base, in particular  algorithms that either crash, are slow, or otherwise unreliable.
  * **Focus on students**:
     We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on applications**:
