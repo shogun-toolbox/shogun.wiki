@@ -18,11 +18,14 @@ The best tip for your application: rather than contacting us and asking what to 
 See [here](GSoC_2019_mentors_students) for the list of participating mentors (and soon students).
 
 ## Main focus of this year's GSoC
-As in 2016 and 2017, 2018 this year's GSoC is about improving and showcasing Shogun, picking up the red lines from previous years (some exceptions allowed). OUR goal, apart from improving Shogun, is to recruit new *long-term* developers. If you can show us that you are likely to become a regular contributor for Shogun (by getting involved early, showing curiosity beyond your project, getting involved in work on releases, answering other users' questions), that will supercharge your chances getting selected and delivering a kick-ass project.
+As in 2016 and 2017, 2018 this year's GSoC is about improving and showcasing Shogun, picking up the red lines from previous years (some exceptions allowed). One new theme will be the **integration** of Shogun with other open-source ML/AI/data tools.
+
+OUR goal, apart from improving Shogun, is to recruit new *long-term* developers. If you can show us that you are likely to become a regular contributor for Shogun (by getting involved early, showing curiosity beyond your project, getting involved in work on releases, answering other users' questions), that will supercharge your chances getting selected and delivering a kick-ass project.
 
 For this year's GSoC, we 
  * **Focus on usability**:
-     We want to make Shogun easier to use for end-users and algorithm developers. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for algorithm developers to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. See [here](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017) for a high-level roadmap for 2018/19. Finally, we want to work on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
+     We want to make Shogun easier to use for end-users, algorithm developers. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientist developers to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. A new theme will be working on integrating Shogun with existing standards that rose during the last few years.
+Finally, we want to continue on removing "bad implementations", algorithms that either crash, are slow, or otherwise unreliable.
  * **Focus on students**:
     We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - intense mentoring, interaction between students, blogging and documenting for individual students.
  * **Focus on applications**:
