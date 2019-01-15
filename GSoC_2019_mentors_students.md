@@ -5,7 +5,7 @@ This is an (incomplete) list of our GSoC 2019 mentors (and hopefully soon studen
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC wiking)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * Giovanni (github: [geektoni](https://github.com/geektoni))
- * Wuwei Lin
+ * Wuwei Lin (gitHub: [vinx13](https://github.com/vinx13), IRC: wuwei)
  * [Fernando](Fernando-J.-Iglesias-García) (github: [iglesiasg](https://github.com/iglesiasg))
  * [Lea Goetz](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz))
  
