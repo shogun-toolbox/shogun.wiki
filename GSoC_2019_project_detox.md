@@ -46,8 +46,10 @@ see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-bas
 #### Cleanup StringFeatures
 * [Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248)
 * Implement EmbededStringFeatures. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call EmbededStringFeatures). Currently StringFeatures can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of StringFeatures each `StringKernel` and `StringFeatures` actually accept, and then replace it we the correct feature types.
-* Immutable features
-A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
+
+#### Immutable features
+* A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
+* There are several non-const math methods (`dot`, `dense_dot`, `add_to_vec`). We can use iterator (see section below) and dropped these methods.
 
 #### Re-designing `CFeatures`
 We want to modernize Shogun's main data representation, [`CFeatures`](http://shogun.ml/CFeatures).
@@ -68,6 +70,7 @@ We have already made a few transitions in this direction, for example see [Perce
 Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/shogun/features/iterators) for inspiration.
 
 ##### Cross-validation
+see https://github.com/shogun-toolbox/shogun/issues/4334
 Once that immutable features and views are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258).
 
 Something in the lines of (could be more elegant, but this is to illustrate the purpose)
