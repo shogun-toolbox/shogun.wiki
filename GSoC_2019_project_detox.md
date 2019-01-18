@@ -39,6 +39,16 @@ Here are some sub-projects. We are open for more:
 
 **NOTE**: A GSoC project will address multiple (or ideally all) of those topics.
 
+
+#### Stateless Distance/Kernel API
+see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-base-api) We need a way to port current caching mechanism in distance/kernel. After we have new distance/kernel api, we can adapt `DistanceMachine` to the new machine API (see [LinearMachine refactor](https://github.com/shogun-toolbox/shogun/pull/4319) for example) 
+
+#### Cleanup StringFeatures
+* [Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248)
+* Implement EmbededStringFeatures. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call EmbededStringFeatures). Currently StringFeatures can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of StringFeatures each `StringKernel` and `StringFeatures` actually accept, and then replace it we the correct feature types.
+* Immutable features
+A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
+
 #### Re-designing `CFeatures`
 We want to modernize Shogun's main data representation, [`CFeatures`](http://shogun.ml/CFeatures).
 
@@ -46,6 +56,16 @@ We want to modernize Shogun's main data representation, [`CFeatures`](http://sho
 In order to make thread-safety easier, we plan to make the interface immutable. This means making all methods `const`.
 Everything that changes the state or content of a features object will have to create a copy first, and return a new instance (that might share the underlying memory).
 The first step is to come up with a list of all non-`const` methods in features, decide which ones can be made `const` easily.
+
+##### Iterators instead of direct memory access.
+Features should not offer direct access to the underlying memory, i.e. the feature vector for `CDenseFeatures`.
+This is since for that one needs to know the basic word-size (float32, float64) of the underlying data, which would convolute the algorithm codes (those should be independent of the word-size).
+As a consequence, we would like to remove all methods that return vectors/matrices/etc.
+This is a long list of changes, and we need to start by collecting all cases, and discussing which ones to change first.
+
+Instead, we would like to perform computation over features using an API based on iterators.
+We have already made a few transitions in this direction, for example see [Perceptron](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/classifier/Perceptron.cpp).
+Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/shogun/features/iterators) for inspiration.
 
 ##### Cross-validation
 Once that immutable features and views are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258).
@@ -80,19 +100,6 @@ For that, we would like to have a global factory method that can do exactly that
 * `Features features(Strings)`
 ```
 The resulting features would transparently load/read/stream the underlying data and all behave the same. 
-
-##### Iterators instead of direct memory access.
-Features should not offer direct access to the underlying memory, i.e. the feature vector for `CDenseFeatures`.
-This is since for that one needs to know the basic word-size (float32, float64) of the underlying data, which would convolute the algorithm codes (those should be independent of the word-size).
-As a consequence, we would like to remove all methods that return vectors/matrices/etc.
-This is a long list of changes, and we need to start by collecting all cases, and discussing which ones to change first.
-
-Instead, we would like to perform computation over features using an API based on iterators.
-We have already made a few transitions in this direction, for example see [Perceptron](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/classifier/Perceptron.cpp).
-Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/shogun/features/iterators) for inspiration.
-
-##### Untemplated Vector/Matrix classes
-Picking up [this](https://github.com/shogun-toolbox/shogun/pull/3854)
 
 ##### Split implementation from header files
 Many parts of Shogun are split into `.cpp` and `.h`, which makes compilation/development much easier: changes in the implementation of a low level data-structure does not cause the whole project to be re-compiled.
