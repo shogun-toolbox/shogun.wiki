@@ -1,7 +1,7 @@
 # Continuous detoxification
 
 
-...continuing from [last year](GSoC_2017_detox), featuring Michele, [who was student last year](https://medium.com/@mic.mazzoni), as mentor.
+...continuing from [last year](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2018_project_detox), featuring [Wuwei](https://github.com/vinx13), as mentor.
 
 
 This project is the third of its kind: attempting to clean the internals of Shogun and replace obsolete code and concepts with more modern counterparts.
@@ -12,7 +12,7 @@ This year, we want to focus on data representations and linear algebra API.
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
  * [Michele](https://medium.com/@mic.mazzoni) (github: [micmn](https://github.com/micmn), IRC: micmn)
  * [Pan](Pan%20Deng) (github: [oxphos](https://github.com/OXPHOS), IRC: OXPHOS)
-
+ * Wuwei (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
 ### Difficulty & Requirements
 **Medium to difficult** 
 
