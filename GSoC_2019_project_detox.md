@@ -1,130 +1,123 @@
-# Improving the user experience
+# Continuous detoxification
 
-Let's make it easier for people to **use** and **develop** Shogun.
-For users, we would like to cover: user API & pipelining, parameters defaults and descriptions, exception handling, documentation & examples.
-In a second step, for scientists/developers, we would like to cover: plugin architecture, internal API (e.g. linear algebra), simplification.
+
+...continuing from [last year](GSoC_2017_detox), featuring Michele, [who was student last year](https://medium.com/@mic.mazzoni), as mentor.
+
+
+This project is the third of its kind: attempting to clean the internals of Shogun and replace obsolete code and concepts with more modern counterparts.
+This year, we want to focus on data representations and linear algebra API.
+
 
 ### Mentors
- * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
- * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
+ * [Michele](https://medium.com/@mic.mazzoni) (github: [micmn](https://github.com/micmn), IRC: micmn)
+ * [Pan](Pan%20Deng) (github: [oxphos](https://github.com/OXPHOS), IRC: OXPHOS)
 
 ### Difficulty & Requirements
-**Medium.** The biggest challenge of this project is the vast scope -- you will touch a lot of Shogun's internals, both framework and ML code. Good planning required!
+**Medium to difficult** 
 
 You need know
- * C++, Python
- * How Shogun's interfaces work, aka SWIG.
- * Shogun's new parameter framework, aka [tags](https://github.com/shogun-toolbox/shogun/blob/develop/tests/unit/base/SGObject_unittest.cc#L365)
- * Exception handling
- * Machine Learning basics
- * Other ML libraries (with good APIs)
+ * C++
+ * In particular, type systems & safety (I.e. a language that is type safe, like C++ or Java)
+ * Linear algebra in computers, Eigen3, Shogun's `linalg`
+ * Machine learning code basics
+ * Design patterns and software engineering principles
+
 
 ### First steps
-Write user stories!
-Those are pseudo-code examples of how the user interacts with the library, and how that should look like.
-Your application needs to contain a couple of those (and ideas how to make them happen inside Shogun).
-Cover all the topics you want to address (see below), and try to be as precise as possible.
-See also below for more details.
+For every sub-project:
+
+* Write down a list of classes/methods/concepts that will need change (there are comments below)
+* Think (and discuss) how every sub-project's problems could be solved efficiently
+* Write down pseudo-code of how the API should look like
+* Write down pseudo-code of how the internals would look like
+* Draft minimal a prototype of how you want to implement your change
+* Work on a one-by-one basis
 
 ### Details
 Here are some sub-projects. We are open for more:
 
 **NOTE**: A GSoC project will address multiple (or ideally all) of those topics.
 
-#### Base API design
-We would like to put effort into cleaning and re-designing the current **user** API.
-That is, the API that is accessed through SWIG and that is exposed via our [examples](http://shogun.ml/examples). That is not the internal C++ API.
-As a motivation, have a look at e.g. our [very basic learner class: `CMachine`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/machine/Machine.h).
-Observe how many methods there are, and how confusing this must seem to new users.
-Your task is to simplify this. This will include: renaming existing classes and methods, adding new methods, re-factoring existing classes, maybe even adding new classes.
-Most important, we want to make the new API very minimal.
+#### Re-designing `CFeatures`
+We want to modernize Shogun's main data representation, [`CFeatures`](http://shogun.ml/CFeatures).
 
-Steps:
- * Have a look at these [notes](Hackathon-2017-base-api) for some initial ideas and examples.
- * Write a few complete user stories (API usage example, see the notes for some examples) for common ML cases. This requires some research: what are fundamental ML tasks that should definitely be covered, how do other libraries do it?
- * Turn your insights on how the API should look like into a summary: a class diagram for example.
- * Come up with a set of API changes in Shogun required to serve the user stories. This will include adding/renaming/removing.
- * Work incrementally, one "use-case" at a time.
+##### Immutable features
+In order to make thread-safety easier, we plan to make the interface immutable. This means making all methods `const`.
+Everything that changes the state or content of a features object will have to create a copy first, and return a new instance (that might share the underlying memory).
+The first step is to come up with a list of all non-`const` methods in features, decide which ones can be made `const` easily.
 
-Topics to cover:
- * Clean up our learner base class `CMachine`, and make it follow the de-facto standard of `fit/predict`
- * Remove all "casting" methods from Shogun, they are not needed anymore since we have tags. I.e. remove all `::obtain_from_generic` calls, remove `apply_regression, apply_binary` etc.
- * Merge `preprocessor` and `converter` as they do the same thing. Clean up their API.
- * Implement some of the operator chaining ideas from the [notes](Hackathon-2017-base-api). This is a bigger topic and will require some code logic that implements the ideas. Could take a few weeks but results in a really cool improvement.
- * Remove all `copy` methods (that create a copy of an instance), but rather implement copy constructors and rely on `clone` for deep copies.
- * Put in methods to change the interface for algorithms that support multiple APIs (see below)
- * There is way more here to do, but you get the idea :)
-
-An example for a clean GMM API using `as_*`
+##### Views
+We want to support slicing data points (not components), i.e. generating views, behind a clean and simple API. This will replace the [existing subsets], see `void CFeatures::add_subset(SGVector<index_t> subset)`, [CSubsetStack](http://shogun.ml/CSubsetStack), etc.
+We envision an API in the lines of
 ```
-gmm = sg.GMM()
-gmm.algorithm = "split_and_merge_em"
-gmm.algorithm = "em"
-gmm.fit(features)
-gmm.predict(features_test) # returns discrete labels, classification
-gmm.as_classifier().predict(features_test) # same as above
-gmm.as_distribution().predict(features_test) # returns the log-probability for each component for each data
-gmm.as_distribution().as_mixture().get_component(idx) # returns a Gaussian component
-gmm.as_distribution().sample(100) # returns 100 samples from the mixture
+features.view(indices) # returns new instance of features that points to the same data
 ```
 
-### Exception handling
-Currently, Shogun's exception handling is not ideal. It is just the same `ShogunException` that is thrown and in some languages it causes the program to exit. Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
-This part of the project is to introduce a small set of exceptions and populate Shogun with them (e.g. `NotConverged` or `InvalidState`) so in the code the following would be possible:
-```(python)
-try:
-   svm.train()
-except shogun.NotConverged:
-   ...
-except shogun.InvalidState:
-   ...
+There already is a WIP pull request [here](https://github.com/shogun-toolbox/shogun/pull/3970).
+
+##### Cross-validation
+Once that immutable features and views are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258).
+
+Something in the lines of (could be more elegant, but this is to illustrate the purpose)
 ```
-The next step is to connect them to the SWIG interfaces.
-Some planing/prototyping is needed here.
+#pragma omp parallel 
+for (auto i in range(num_folds))
+{
+  inds_train, inds_test = splitting->fold(i) # generate train/test indices
+  auto feats_train = features->view(inds_train) # returns training view instance (thread-safe, no data copying)
+  # ... same for validation set & labels
 
-### API example coverage
-We would like to see **all** of Shogun's API covered in the meta examples (which also makes them be integration tested). We currently do lack examples (and cookbooks) for
+  fold_machine = machine->clone() # clones learning machine instance (without data), cheap
+  fold_machine->fit(feats_train, labels_train) # non const call, but on my own instance, so thread safe
+  result[i] = evaluation(fold_machine->predict(fets_test), labels_test)
+}
 
- * StringFeatures
- * Fast SVMs in Shogun
- * Dimensionality reduction
- * many more ...
+```
 
-This project will involve writing at least 2-3 cookbooks per week (other projects need 2 examples without a cookbook), to increase coverage.
+#### Constructing features, removing templates
+We would like to move towards an un-templated features type, and leave it to algorithms to check types at runtime (is only done once by the algorithm).
+The old classes can stay as specializations, but the public API should not expose them, or at least not all of them but a small set.
 
+Next, features should be easily constructed from files, streams, matrices, etc.
+For that, we would like to have a global factory method that can do exactly that, i.e.
+```
+* `Features features(Matrix)`
+* `Features features(SparseMatrix)`
+* `Features features(FileStream)`
+* `Features features(ArrowBuffer)`
+* `Features features(Strings)`
+```
+The resulting features would transparently load/read/stream the underlying data and all behave the same. 
 
-### Parameters, defaults, and documentation
-Machine Learning algorithms crucially depend on well-chosen parameters.
-While you can tune them automatically with Shogun (takes long though), a user sometimes simply wants to run an algorithm out of the box.
-Therefore, Shogun's default parameters should be sensibly chosen by the people who know what they are doing: the developers.
-Furthermore, users might be interested in what the parameters do, so we need to make it easy to read their descriptions without opening a web-browser.
+##### Iterators instead of direct memory access.
+Features should not offer direct access to the underlying memory, i.e. the feature vector for `CDenseFeatures`.
+This is since for that one needs to know the basic word-size (float32, float64) of the underlying data, which would convolute the algorithm codes (those should be independent of the word-size).
+As a consequence, we would like to remove all methods that return vectors/matrices/etc.
+This is a long list of changes, and we need to start by collecting all cases, and discussing which ones to change first.
 
-In this part of the project, you will
+Instead, we would like to perform computation over features using an API based on iterators.
+We have already made a few transitions in this direction, for example see [Perceptron](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/classifier/Perceptron.cpp).
+Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/shogun/features/iterators) for inspiration.
 
- * Make sure (i.e. test with real-world examples) that the default parameters of Shogun are well-chosen. Compare the choices to other libraries. One that does a particularly good job in sklearn.
- * Implement a nice way to expose parameter documentation (currently done via doxygen, see the [API](http://www.shogun-toolbox.org/api)) **at runtime**. This is likely to be done via the tags framework.  We could for example see a Python script that reads parameter documents in tags and then makes sure they appear in the doxygen API. Example: `help(svm)` (we have that already, but it needs polish), `help(svm.C)`. This should also work for all target inferfaces.
- * Update `@brief` descriptions of Shogun's algorithms (some are good, some are completely missing)
+##### Untemplated Vector/Matrix classes
+Picking up [this](https://github.com/shogun-toolbox/shogun/pull/3854)
 
+##### Split implementation from header files
+Many parts of Shogun are split into `.cpp` and `.h`, which makes compilation/development much easier: changes in the implementation of a low level data-structure does not cause the whole project to be re-compiled.
+There are many cases, however, where this is not done (especially in templated code).
+This part of the project can serve as a nice initial contribution.
 
-### Optional
-* We would like to integrate / merge all existing sources of documentation into a single one: cookbooks, API, parameter docs should all use the same content in order to improve maintainability (TODO: explain this better)
-
-Anything else that sucks about using Shogun?
-Put it in here :)
-
-### Is this project for you?
-You like thinking about API design?
-You like things to be neat?
-You enjoy exploring existing code-bases?
-You like to have an impact on Shogun?
-
+#### Optional
+More topics that one could work on include: serialization, smart pointers, using std:: instead of our own data-structures, and more. 
+Let us know if something in particular is of interest for you.
+We might also change things around while the project is running ;)
 
 ### Why this is cool
-This project will massively improve Shogun's usability, and therefore has a potentially significant impact on the project's user-base.
-You will get exposed to a lot of Shogun's internals and have a say in design decisions that will impact face of Shogun.
+Cleaning up the interal APIs of Shogun will lead to a huge exposure to advanced software concept, and you can be sure to learn a lot about API design, algorithms, and good practices in software development.
+The project will make it much easier to develop clean code within Shogun, and as such make the project more attractive for scientists to implement their work in.
 
 ### Useful resources
- * Shogun [tags](https://github.com/shogun-toolbox/shogun/blob/develop/tests/unit/base/SGObject_unittest.cc#L365) and the [README](https://github.com/shogun-toolbox/shogun/wiki/README_tags)
- * [Our most basic learner class: `CMachine`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/machine/Machine.h)
- * [Base API notes](Hackathon-2017-base-api)
- * [How to write new examples](https://github.com/shogun-toolbox/docs/blob/master/EXAMPLES.md)
+* [Untemplated matrix PE](https://github.com/shogun-toolbox/shogun/pull/3854)
+* [Feature views PR](https://github.com/shogun-toolbox/shogun/pull/3970)
+* 
