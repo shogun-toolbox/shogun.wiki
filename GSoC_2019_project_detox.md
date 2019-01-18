@@ -47,15 +47,6 @@ In order to make thread-safety easier, we plan to make the interface immutable. 
 Everything that changes the state or content of a features object will have to create a copy first, and return a new instance (that might share the underlying memory).
 The first step is to come up with a list of all non-`const` methods in features, decide which ones can be made `const` easily.
 
-##### Views
-We want to support slicing data points (not components), i.e. generating views, behind a clean and simple API. This will replace the [existing subsets], see `void CFeatures::add_subset(SGVector<index_t> subset)`, [CSubsetStack](http://shogun.ml/CSubsetStack), etc.
-We envision an API in the lines of
-```
-features.view(indices) # returns new instance of features that points to the same data
-```
-
-There already is a WIP pull request [here](https://github.com/shogun-toolbox/shogun/pull/3970).
-
 ##### Cross-validation
 Once that immutable features and views are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258).
 
