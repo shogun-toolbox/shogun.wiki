@@ -70,7 +70,7 @@ We have already made a few transitions in this direction, for example see [Perce
 Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/shogun/features/iterators) for inspiration.
 
 ##### Cross-validation
-Once that immutable features are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258). [Here](see https://github.com/shogun-toolbox/shogun/issues/4334) is a TODO list for this task.
+Once that immutable features are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258). [Here](https://github.com/shogun-toolbox/shogun/issues/4334) is a TODO list for this task.
 
 Something in the lines of (could be more elegant, but this is to illustrate the purpose)
 ```
