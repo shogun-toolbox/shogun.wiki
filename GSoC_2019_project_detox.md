@@ -70,8 +70,7 @@ We have already made a few transitions in this direction, for example see [Perce
 Have a look [here](https://github.com/shogun-toolbox/shogun/tree/develop/src/shogun/features/iterators) for inspiration.
 
 ##### Cross-validation
-see https://github.com/shogun-toolbox/shogun/issues/4334
-Once that immutable features and views are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258).
+Once that immutable features are done, we really would like to see a multithreaded version of cross-validation implemented, using **shared memory** for the features (no cloning), see [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/evaluation/CrossValidation.cpp#L258). [Here](see https://github.com/shogun-toolbox/shogun/issues/4334) is a TODO list for this task.
 
 Something in the lines of (could be more elegant, but this is to illustrate the purpose)
 ```
@@ -89,21 +88,6 @@ for (auto i in range(num_folds))
 
 ```
 
-#### Constructing features, removing templates
-We would like to move towards an un-templated features type, and leave it to algorithms to check types at runtime (is only done once by the algorithm).
-The old classes can stay as specializations, but the public API should not expose them, or at least not all of them but a small set.
-
-Next, features should be easily constructed from files, streams, matrices, etc.
-For that, we would like to have a global factory method that can do exactly that, i.e.
-```
-* `Features features(Matrix)`
-* `Features features(SparseMatrix)`
-* `Features features(FileStream)`
-* `Features features(ArrowBuffer)`
-* `Features features(Strings)`
-```
-The resulting features would transparently load/read/stream the underlying data and all behave the same. 
-
 ##### Split implementation from header files
 Many parts of Shogun are split into `.cpp` and `.h`, which makes compilation/development much easier: changes in the implementation of a low level data-structure does not cause the whole project to be re-compiled.
 There are many cases, however, where this is not done (especially in templated code).
@@ -117,8 +101,3 @@ We might also change things around while the project is running ;)
 ### Why this is cool
 Cleaning up the interal APIs of Shogun will lead to a huge exposure to advanced software concept, and you can be sure to learn a lot about API design, algorithms, and good practices in software development.
 The project will make it much easier to develop clean code within Shogun, and as such make the project more attractive for scientists to implement their work in.
-
-### Useful resources
-* [Untemplated matrix PE](https://github.com/shogun-toolbox/shogun/pull/3854)
-* [Feature views PR](https://github.com/shogun-toolbox/shogun/pull/3970)
-* 
