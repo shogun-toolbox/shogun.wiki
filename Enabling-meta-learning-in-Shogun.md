@@ -52,3 +52,8 @@ auto write_summary = [&summaryValue=summaryValue, &value](auto type) {
 };
 sg_for_each_type(value.first.get_value(), sg_all_types, write_summary);
 ```
+
+## Third part
+Type agnostic getters for Python interface and rework focused on Python API
+- Different getters for different types are impractical in a scripting language like Python. This was addressed in [4441](shogun-toolbox/shogun/pull/4441), and will enable us to easily access model parameters. This will facilitate exposing shogun to OpenML. These changes rely on the Python C-API, meaning that this is a Python only feature, but in theory this should be possible to implement in other weakly dynamic typed languages.
+- In addition to this, factories can now be instantiated with **kwargs, giving the shogun Python API a more pythonic feel [4468](shogun-toolbox/shogun/pull/4468) and [4470](shogun-toolbox/shogun/pull/4470)
