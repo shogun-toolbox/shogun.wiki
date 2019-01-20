@@ -43,11 +43,12 @@ Here are some sub-projects. We are open for more:
 #### Stateless Distance/Kernel API
 see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-base-api) We need a way to port current caching mechanism in distance/kernel. After we have new distance/kernel api, we can adapt `DistanceMachine` to the new machine API (see [LinearMachine refactor](https://github.com/shogun-toolbox/shogun/pull/4319) for example) 
 
-#### Cleanup StringFeatures
+#### Clean up StringFeatures
 * [Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248)
-* Implement EmbededStringFeatures. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call EmbededStringFeatures). Currently StringFeatures can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of StringFeatures each `StringKernel` and `StringFeatures` actually accept, and then replace it we the correct feature types.
+* Implement `EmbededStringFeatures`. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call `EmbededStringFeatures`). Currently `StringFeatures` can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of `StringFeatures` each `StringKernel` and `StringFeatures` actually accept, and then replace it with the correct feature types.
 
 #### Immutable features
+Continue from the last year, we can further improve the feature class:
 * A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
 * There are several non-const math methods (`dot`, `dense_dot`, `add_to_vec`). We can use iterator (see section below) and dropped these methods.
 
