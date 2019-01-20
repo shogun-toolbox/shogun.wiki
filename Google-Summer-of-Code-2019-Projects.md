@@ -34,7 +34,7 @@ Finally, we want to continue on improving the quality of the code-base, in parti
 ## Community efforts!
 In addition to the individual projects, **all** students will be required to:
 
- * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis: http://shogun.ml/examples
+ * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis, working towards the new Shogun API.
  * peer-review a fellow student's work in the middle and at the end of GSoC
  * work on cutting down our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues) on a weekly basis
  * Write weekly [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
@@ -47,6 +47,8 @@ We have compiled a [list of deliverables](GSoC_2019_deliverables) that every stu
 Finally, we really would like you to stay around after GSoC.
 
 ## Projects
+
+**NOTE** Projects with "2018" in the link are from last year. We want to migrate all those to 2019 via creating a new page for them, copying the content over, and editing/updating the page.
 
 ### Improvements
 * [User experience project](GSoC_2019_project_usability)
