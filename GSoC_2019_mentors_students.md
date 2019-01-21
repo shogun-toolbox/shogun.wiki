@@ -5,9 +5,11 @@ This is an (incomplete) list of our GSoC 2019 mentors (and hopefully soon studen
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC wiking)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * Giovanni (github: [geektoni](https://github.com/geektoni))
- * Wuwei Lin (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
+ * [Wuwei Lin](https://wuwei.io/) (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
  * [Fernando](Fernando-J.-Iglesias-García) (github: [iglesiasg](https://github.com/iglesiasg))
  * [Lea Goetz](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz))
+ * [Ryan Curtin from mlpack](https://github.com/rcurtin), IRC: rcurtin
+ * [Marcus Edel from mlpack](https://github.com/zoq), IRC: zoq
  
 
 In addition, ask any of the [Shogun-team](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) members and [past year GSoC students](GSoC-follow-up-blog-posts).
