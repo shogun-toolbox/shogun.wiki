@@ -23,7 +23,7 @@ You need know
 
 
 ### First steps
-For every sub-project:
+For every sub-project (see below):
 
 * Write down a list of classes/methods/concepts that will need change (there are comments below)
 * Think (and discuss) how every sub-project's problems could be solved efficiently
@@ -42,7 +42,9 @@ Here are some sub-projects. We are open for more:
 see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-base-api) We need a way to port current caching mechanism in distance/kernel. After we have new distance/kernel api, we can adapt `DistanceMachine` to the new machine API (see [LinearMachine refactor](https://github.com/shogun-toolbox/shogun/pull/4319) for example) 
 
 #### Clean up StringFeatures
-* [Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248)
+* Fully add string features to the new API. See some initial work [here](https://github.com/shogun-toolbox/shogun/pull/4423)
+* [Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248) and replace it with `SGVector`
+* Replace all raw arrays in string features ([example](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/features/StringFeatures.h#L669)) with either `SGVector`, `SGStringList`, `std::vector` or anything else that makes memory management easier.
 * Implement `EmbededStringFeatures`. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call `EmbededStringFeatures`). Currently `StringFeatures` can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of `StringFeatures` each `StringKernel` and `StringFeatures` actually accept, and then replace it with the correct feature types.
 
 #### Immutable features
