@@ -1,6 +1,6 @@
 # Fundamental Machine Learning Algorithms III: Finding the bad guys
 
-... continuing from [last year](GSoC_2017_project_fundamental_usual_suspects)
+... continuing from [2017 GSoC](GSoC_2017_project_fundamental_usual_suspects)
 
 We are continuing the highly popular project of the last years: the aim is to improve our implementations of fundamental ML algorithms.
 As this year's focus is on user experiences with Shogun, we focus on ***finding the bad guys***.
