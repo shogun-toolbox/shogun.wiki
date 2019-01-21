@@ -3,6 +3,7 @@
 
 ...continuing from [last year](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2018_project_detox), featuring [Wuwei](https://github.com/vinx13), as mentor.
 
+You like C++? Come on in!
 
 This project is the third of its kind: attempting to clean the internals of Shogun and replace obsolete code and concepts with more modern counterparts.
 This year, we want to focus on data representations and linear algebra API.
@@ -37,6 +38,14 @@ Here are some sub-projects. We are open for more:
 
 **NOTE**: A GSoC project will address multiple (or ideally all) of those topics.
 
+#### Modern C++
+Many places in Shogun are based on well, kinda old-school C-99.
+While that was en-vogue in 1999 (when Shogun started), it now is more like ... ridiculous.
+C++11 was such a milestone for the language and sparked continuous development of features that come in handy when building ML toolboxes.
+
+Such an example would be explicit template instantiations, as for example done [here](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/lib/SGVector.cpp#L415).
+A much better pattern to solve such problems is SFINAE/tag dispatch. Check out this cool [blog post](https://saatvikshah1994.github.io/TemplateOverloadResolution/) by a contributor, who actually deployed the pattern in [a patch](https://github.com/shogun-toolbox/shogun/pull/4437).
+We would like to see more of those modern concepts being used in Shogun, iteratively replacing the old.
 
 #### Stateless Distance/Kernel API
 see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-base-api) We need a way to port current caching mechanism in distance/kernel. After we have new distance/kernel api, we can adapt `DistanceMachine` to the new machine API (see [LinearMachine refactor](https://github.com/shogun-toolbox/shogun/pull/4319) for example) 
@@ -100,5 +109,5 @@ Let us know if something in particular is of interest for you.
 We might also change things around while the project is running ;)
 
 ### Why this is cool
-Cleaning up the interal APIs of Shogun will lead to a huge exposure to advanced software concept, and you can be sure to learn a lot about API design, algorithms, and good practices in software development.
+Cleaning up the internal APIs of Shogun will lead to a huge exposure to advanced software concept, and you can be sure to learn a lot about API design, algorithms, and good practices in software development.
 The project will make it much easier to develop clean code within Shogun, and as such make the project more attractive for scientists to implement their work in.
