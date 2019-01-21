@@ -2,17 +2,19 @@
 
 Let's make it easier for people to **use** and **develop** Shogun.
 For users, we would like to cover: user API & pipelining, parameters defaults and descriptions, exception handling, documentation & examples.
-In a second step, for scientists/developers, we would like to cover: plugin architecture, internal API (e.g. linear algebra), simplification.
+In a second step, for scientists/developers, we would like to cover: plugin architecture, internal API, simplification.
 
 ### Mentors
  * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * Wuwei
+ * Gil
 
 ### Difficulty & Requirements
-**Medium.** The biggest challenge of this project is the vast scope -- you will touch a lot of Shogun's internals, both framework and ML code. Good planning required!
+**Medium.** The biggest challenge of this project is the vast scope -- you will touch a lot of Shogun's internals, both framework and ML code. Good planning required! Make sure that you pick a number of interesting topics in your application and make sure to show that you have a really good idea of what you want to achieve, the best usually being proof-of-concepts.
 
 You need know
- * C++, Python
+ * C++ software design (not just fast for loops!), Python
  * How Shogun's interfaces work, aka SWIG.
  * Shogun's new parameter framework, aka [tags](https://github.com/shogun-toolbox/shogun/wiki/README_tags)
  * Exception handling
@@ -47,9 +49,9 @@ Steps:
  * Work incrementally, one "use-case" at a time.
 
 Topics to cover:
- * Clean up our learner base class `CMachine`, and make it follow the de-facto standard of `fit/predict`
+ * Clean up our learner base class `CMachine`, and make it follow the de-facto standard of `fit/predict`, see [here](https://github.com/shogun-toolbox/shogun/pull/4319) for some ongoing work.
  * Remove all "casting" methods from Shogun, they are not needed anymore since we have tags. I.e. remove all `::obtain_from_generic` calls, remove `apply_regression, apply_binary` etc.
- * Merge `preprocessor` and `converter` as they do the same thing. Clean up their API.
+ * Give the new [Converter/Transformer classes](https://wuwei.io/post/2018/05/new-transformers-in-shogun/) some love: write examples/notebooks, use them in pipelines, see what happens, fix the errors. Make using them easy!
  * Implement some of the operator chaining ideas from the [notes](Hackathon-2017-base-api). This is a bigger topic and will require some code logic that implements the ideas. Could take a few weeks but results in a really cool improvement.
  * Remove all `copy` methods (that create a copy of an instance), but rather implement copy constructors and rely on `clone` for deep copies.
  * Put in methods to change the interface for algorithms that support multiple APIs (see below)
@@ -80,12 +82,12 @@ except shogun.InvalidState:
    ...
 ```
 The next step is to connect them to the SWIG interfaces.
-Some planing/prototyping is needed here.
+Some initial work has been done as part of [last year's GSoC project by Wuwei]()
 
 ### API example coverage
 We would like to see **all** of Shogun's API covered in the meta examples (which also makes them be integration tested). We currently do lack examples (and cookbooks) for
 
- * StringFeatures
+ * StringFeatures (see [here](https://github.com/shogun-toolbox/shogun/pull/4423) for some initial work
  * Fast SVMs in Shogun
  * Dimensionality reduction
  * many more ...
@@ -104,6 +106,7 @@ In this part of the project, you will
  * Make sure (i.e. test with real-world examples) that the default parameters of Shogun are well-chosen. Compare the choices to other libraries. One that does a particularly good job in sklearn.
  * Implement a nice way to expose parameter documentation (currently done via doxygen, see the [API](http://www.shogun-toolbox.org/api)) **at runtime**. This is likely to be done via the tags framework.  We could for example see a Python script that reads parameter documents in tags and then makes sure they appear in the doxygen API. Example: `help(svm)` (we have that already, but it needs polish), `help(svm.C)`. This should also work for all target inferfaces.
  * Update `@brief` descriptions of Shogun's algorithms (some are good, some are completely missing)
+ * Add nice eye candy interface languages, for example code completion for IPython ([example](https://github.com/shogun-toolbox/shogun/pull/4473))
 
 
 ### Optional
