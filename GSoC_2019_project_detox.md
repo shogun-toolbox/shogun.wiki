@@ -10,9 +10,7 @@ This year, we want to focus on data representations and linear algebra API.
 
 ### Mentors
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
- * [Michele](https://medium.com/@mic.mazzoni) (github: [micmn](https://github.com/micmn), IRC: micmn)
- * [Pan](Pan%20Deng) (github: [oxphos](https://github.com/OXPHOS), IRC: OXPHOS)
- * Wuwei (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
+ * [Wuwei](https://wuwei.io/) (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
 ### Difficulty & Requirements
 **Medium to difficult** 
 
