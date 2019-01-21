@@ -1,4 +1,4 @@
-# Continuous detoxification
+# Detox++
 
 
 ...continuing from [last year](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2018_project_detox), featuring [Wuwei](https://github.com/vinx13), as mentor.
