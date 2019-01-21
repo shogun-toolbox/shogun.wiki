@@ -7,7 +7,7 @@ In a second step, for scientists/developers, we would like to cover: plugin arch
 ### Mentors
  * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
- * Wuwei (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
+ * [Wuwei](https://wuwei.io) (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
  * Gil (github: [gf712](https://github.com/gf712), IRC: gf712)
 
 ### Difficulty & Requirements
