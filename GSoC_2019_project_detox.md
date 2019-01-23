@@ -63,6 +63,7 @@ We want to modernize Shogun's main data representation, [`CFeatures`](http://sho
 In order to make thread-safety easier, we plan to make the interface immutable. This means making all methods `const`.
 Everything that changes the state or content of a features object will have to create a copy first, and return a new instance (that might share the underlying memory).
 The first step is to come up with a list of all non-`const` methods in features, decide which ones can be made `const` easily.
+
 Continue from the last year, we can further improve the feature class:
 * A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
 * There are several non-const math methods (`dot`, `dense_dot`, `add_to_vec`). We can use iterator (see below) and dropped these methods.
