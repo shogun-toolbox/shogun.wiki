@@ -56,11 +56,6 @@ see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-bas
 * Replace all raw arrays in string features ([example](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/features/StringFeatures.h#L669)) with either `SGVector`, `SGStringList`, `std::vector` or anything else that makes memory management easier.
 * Implement `EmbededStringFeatures`. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call `EmbededStringFeatures`). Currently `StringFeatures` can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of `StringFeatures` each `StringKernel` and `StringFeatures` actually accept, and then replace it with the correct feature types.
 
-#### Immutable features
-Continue from the last year, we can further improve the feature class:
-* A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
-* There are several non-const math methods (`dot`, `dense_dot`, `add_to_vec`). We can use iterator (see section below) and dropped these methods.
-
 #### Re-designing `CFeatures`
 We want to modernize Shogun's main data representation, [`CFeatures`](http://shogun.ml/CFeatures).
 
@@ -68,6 +63,9 @@ We want to modernize Shogun's main data representation, [`CFeatures`](http://sho
 In order to make thread-safety easier, we plan to make the interface immutable. This means making all methods `const`.
 Everything that changes the state or content of a features object will have to create a copy first, and return a new instance (that might share the underlying memory).
 The first step is to come up with a list of all non-`const` methods in features, decide which ones can be made `const` easily.
+Continue from the last year, we can further improve the feature class:
+* A common usage that need mutable features is calling `get_feature_matrix` and then modify the data. We can implement copy-on-write data structures (SGVector, SGMatrix).
+* There are several non-const math methods (`dot`, `dense_dot`, `add_to_vec`). We can use iterator (see below) and dropped these methods.
 
 ##### Iterators instead of direct memory access.
 Features should not offer direct access to the underlying memory, i.e. the feature vector for `CDenseFeatures`.
