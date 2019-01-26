@@ -14,7 +14,7 @@ You need to know about
  * Modelselection basics (x-validation, search-algorithms, implementation)
  * Shogun's modelselection framework
  * Shogun's parameter framework
- * C++
+ * C++ (we want to use modern C++, so read up on mix-ins, concepts, and friends)
  * Optimisation frameworks like [MOE](https://github.com/Yelp/MOE) or [cma-es](http://en.wikipedia.org/wiki/CMA-ES)
  * Knowledge of other libraries' approaches ([sklearn](http://scikit-learn.org/stable/model_selection.html), [MLPack](http://www.mlpack.org/gsocblog/cross-validation-and-hyper-parameter-tuning-summary.html))
 
@@ -31,6 +31,8 @@ This is completely independent of any hyper-parameter tuning.
 * Add algorithms on a one-by-one basis.
 * Generalise code of the "trained model serialization" tests to a "trained model" tests, where multiple things can be checked for the trained models (serialization, x-validation for now).
 * Make sure model-selection has a progress bar, is stoppable, continue-able, etc. See also the [black-box project](GSoC_2018_project_inside_blackbox)
+
+We recently started pushing the use of modern C++ concepts for overload dispatching, mixins, concepts and more. Elegant solutions to the cross-validation problem using such are of course highly welcome :)
 
 #### Cleaning up after the old parameter framework
 We recently changed our internal parameter framework ... or more: we are in the progress of changing it.
