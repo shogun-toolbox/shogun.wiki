@@ -1,30 +1,30 @@
 # Inside the black box II
 
-...picking from [last year](https://gist.github.com/geektoni/6fa8ab3beb2c8593df1ddb64a89771c0), featuring Shubham and Giovanni as a mentor.
+...picking from [2018](https://shubham808.github.io/blog/gsoc'18/Final-Report) and [2017](https://gist.github.com/geektoni/6fa8ab3beb2c8593df1ddb64a89771c0), featuring former GSoC students Shubham and Giovanni as a mentors.
 
-This project picks up Giovanni's great initiative to ["open the black box"](https://www.youtube.com/watch?v=yNn-zwfZtHU) of Shogun implementations.
+This project picks up Shubham's great work to "open the black box" of Shogun implementations.
 The idea is simple and appealing: when calling an expensive C++ algorithm from e.g. a Python interface, it blocks until the call finishes which can take a long time to complete. The user has no control over the program execution and therefore he has no clue on how long it will take and, more importantly, how well the model is doing.
 
-We would like to have Shogun's iterative algorithms to :
+Now, we have mixin classes in Shogun that allow iterative algorithms to implement an API for stopping/continuing training. This year, we would like to work more in the lines of each machine
 * emitting their progress (how much was done? how much is left?);
 * emitting the internals (residuals, partial results, convergence diagnostics);
-* being stoppable (resulting in partially trained models that can be deployed!);
 
-The foundations of this have been laid last year. This year is about polishing and extending these ideas to the whole of Shogun and illustrate some cool use-cases. This project is also slightly related to the others (like the [Detox](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2019_project_detox) or [Usability](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2019_project_usability) projects) since the internal API for premature stopping and parameter's observers may require a bit of refactoring, to reflect the future changes of Shogun's class and interfaces.
+The foundations of this have been in the last two years. This year is about polishing and extending these ideas to the whole of Shogun and illustrate some cool use-cases. This project is also slightly related to the others (like the [Detox](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2019_project_detox) or [Usability](https://github.com/shogun-toolbox/shogun/wiki/GSoC_2019_project_usability) projects) since the internal API for premature stopping and parameter's observers may require a bit of refactoring, to reflect the future changes of Shogun's class and interfaces.
 
-Also, we want most algorithms in shogun to behave in a generic manner in the sense that they are type dependent. Generally the train method can accept any type of features as a CFeatures* pointer however it is later assumed that the features provided are of a particular type. We introduced feature dispatching classes last year to enable this behaviour in a more automated way. This year we want to improve the this idea and implement it shogun wide.
+Another point is that we want most algorithms in shogun to behave in a generic manner in the sense that they are type independent. Generally the train method can accept any type of features as a CFeatures* pointer however it is later assumed that the features provided are of a particular type. We introduced feature dispatching classes last year to enable this behaviour in a more automated way. This year we want to improve the this idea and implement it shogun wide.
 
 ### Mentors
- * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
- * Giovanni (github: [geektoni](https://github.com/geektoni), IRC: geektoni)
  * Shubham (github: [shubham808](https://github.com/shubham808), IRC: shubham808)
+ * Giovanni (github: [geektoni](https://github.com/geektoni), IRC: geektoni)
+ * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+
 ### Difficulty & Requirements
-**Easy to medium** 
+**Medium** 
 
 You need know:
  * C++; 
  * Shogun (how its internals work);
- * Mixins in C++ (basic is enough)
+ * Mixins in C++ (basic is enough, and check out last year's work at the end of the post)
  * Python 
  * [RxCpp](https://github.com/Reactive-Extensions/RxCpp) (just a basic level is enough);
  * Machine learning code basics (understanding of iterative algorithms);
@@ -32,6 +32,8 @@ You need know:
 ### First steps
 
 The first thing that has to be done is to improve the list of machines that have an iterative nature. This can be done via grepping for our progress bar, the Iterative Machine mixin, algorithms that use RxCpp, and generally reading the code base (there are lots of algorithms that are iterative but don't contain any of the mentioned mechanics. Example: [`ICA`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/converter/ica/FastICA.cpp#L133)
+
+
 Secondly, for each of them we will have to do the following:
 
 * Use existing machine members (For eg: m_w, bias of CLinearMachine for weights and bias) instead of local member copies. If there are corresponding local members present they must be removed. This is to make sure the model updates its state every iteration.
