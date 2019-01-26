@@ -26,6 +26,7 @@ This project is about identifying fixing all those "bad guys".
  * Basic Linear Algebra, Shogun's `linalg` framework
  * Experience with other ML toolkits (preferably Python, such as [scikit-learn](http://scikit-learn.org/), or c++ such as [mlpack](http://www.mlpack.org/))
  * Desirable: Experience with the [benchmarking system](https://github.com/zoq/benchmarks)
+ * Desirable: The ability to make algorithms more [cache friendly](https://foonathan.net/meetingcpp2018.html)
 
 ## Details
 Here are some examples of what topics should be covered.
