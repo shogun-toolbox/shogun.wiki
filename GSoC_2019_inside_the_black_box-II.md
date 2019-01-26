@@ -55,3 +55,4 @@ You will touch a lot of ML code and therefore you will learn how commonly used a
 * [The developer's guide on Iterative Machine mixin](https://shubham808.github.io/blog/gsoc'18/IterativeMachine)
 * [The developer's guide on Feature dispatching mixin](https://shubham808.github.io/blog/gsoc'18/Feature-type-dispatching)
 * [The developer's guide on parameters' observers](parameter-observers)
+* [Entrance task for mixins](https://github.com/shogun-toolbox/shogun/issues/4488)
