@@ -9,7 +9,7 @@ Notekeeper: Heiko
 
 * Release
   * please help us with the release, see [project](https://github.com/shogun-toolbox/shogun/projects/12)
-  * Most work is porting examples to new API and dropping specialized classes from SWIG as done [here](https://github.com/shogun-toolbox/shogun/pull/4462)
+  * Most work is porting examples to new API and dropping specialized classes from SWIG, see [here](https://github.com/shogun-toolbox/shogun/pull/4463) 
 
 * Discussed xvalidation and Pipeline with wuwei. Needs dicusssion, see [PR](https://github.com/shogun-toolbox/shogun/pull/4380)
 
