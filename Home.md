@@ -1,7 +1,7 @@
 Welcome to the Shogun wiki!
 * Quicklink: [GSoC 2019](Google-Summer-of-Code-2019-Projects)
 * Quicklink: [Top 10 entrance tasks Jan 2019](https://github.com/shogun-toolbox/shogun/issues/4047)
-* Quicklink: [December 2017 hackathon](Hackathon-2017)
+* Quicklink: [Getting involved](Getting-involved)
 
 ### Main readmes
   * [README.md](https://github.com/shogun-toolbox/shogun/blob/develop/README.md)
