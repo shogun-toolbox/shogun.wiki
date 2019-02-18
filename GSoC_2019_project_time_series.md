@@ -4,6 +4,7 @@ This project is to design an API for solving time series related Machine Learnin
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * [Markus](https://www.turing.ac.uk/people/doctoral-students/markus-loning) (github: [mloning](https://github.com/mloning)
 
 ### Difficulty & Requirements
 
