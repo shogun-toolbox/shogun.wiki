@@ -1,6 +1,6 @@
 # Students, we want you!
 
-Shogun will be applying as a mentoring organization for Google Summer of Code 2019.
+Shogun ~~will be applying~~ has been accepted as a mentoring organization for Google Summer of Code 2019.
 
 This is our ideas page. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
 
