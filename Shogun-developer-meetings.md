@@ -1,5 +1,5 @@
 ## 2019
- * Feb 25 nobody made it :(
+ * [Feb 25](Stammtisch-2019_02_25)
  * [Feb 12](Stammtisch-2019_02_12)
  * [Jan 29](Stammtisch-2019_01_29)
 
