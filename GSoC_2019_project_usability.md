@@ -8,7 +8,7 @@ In a second step, for scientists/developers, we would like to cover: plugin arch
  * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Wuwei](https://wuwei.io) (github: [vinx13](https://github.com/vinx13), IRC: wuwei)
- * Gil (github: [gf712](https://github.com/gf712), IRC: gf712)
+ * [Gil](https://gf712.github.io) (github: [gf712](https://github.com/gf712), IRC: gf712)
 
 ### Difficulty & Requirements
 **Medium.** The biggest challenge of this project is the vast scope -- you will touch a lot of Shogun's internals, both framework and ML code. Good planning required! Make sure that you pick a number of interesting topics in your application and make sure to show that you have a really good idea of what you want to achieve, the best usually being proof-of-concepts.
