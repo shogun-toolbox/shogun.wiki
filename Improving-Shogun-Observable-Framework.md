@@ -1,5 +1,3 @@
-# Improving Shogun's Observable Framework
-
 ## Abstract
 
 Being able to monitor model internals of Machine Learning algorithms at runtime is a crucial tool for both scientific investigations of data, and for debugging or development of new algorithms. Many Machine Learning frameworks are written in a high level, often interpreted languages (such as Python), which allow this type of monitoring in a relatively simple manner.
