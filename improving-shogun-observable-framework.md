@@ -10,3 +10,5 @@ In previous Google Summer of Code projects [1][2], techniques from reactive prog
 ## Blog Posts
 
 ## PRs Merged
+
+**Trello Board**: https://trello.com/b/vSRsje9A/observable-shoguns-models
