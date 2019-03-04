@@ -1,11 +1,22 @@
+## Aim
+
+## Introduction
+
 This page contains the logs of things that have been and will be worked on to enable meta learning in Shogun (collaboration with the [ATI](https://www.turing.ac.uk)).
 
-## First part:
+## Blog posts:
+* [Introduction to project](https://gf712.github.io/shogun/enable_meta_learning/intro.html)
+* [Extending C++ with SWIG](https://gf712.github.io/shogun/enable_meta_learning/intro_to_swig.html)
+* [Type agnostic Python getters](https://gf712.github.io/shogun/enable_meta_learning/extend_python_getters.html)
+
+## PRs:
+
+### First part:
 Update the Shogun codebase to use a single method to register parameters that can then be observed using the Reactive model.
 * Refactor [AnyParameter.h](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/base/AnyParameter.h) to have a clean differentiation between model parameters (weights, bias,...), hyperparameters (k in KMeans, regularisation parameters,...) and gradient parameters ([#4412](/shogun-toolbox/shogun/pull/4412)).
 * Refactor SGObject to add all parameters with the new API ([#4417](/shogun-toolbox/shogun/pull/4417))
 
-## Second part:
+### Second part:
 Now that we have a clean interface to add parameters we can start working on the parameter registration.
 
 * `observe` parameters using SGObject (this will allow the user to filter specific parameters, i.e. write out just model parameters, such as weights, or keep track hyper parameters during a grid search
@@ -53,7 +64,7 @@ auto write_summary = [&summaryValue=summaryValue, &value](auto type) {
 sg_for_each_type(value.first.get_value(), sg_all_types, write_summary);
 ```
 
-## Third part
+### Third part
 Type agnostic getters for Python interface and rework focused on Python API
 - Different getters for different types are impractical in a scripting language like Python. This was addressed in [4441](shogun-toolbox/shogun/pull/4441), and will enable us to easily access model parameters. This will facilitate exposing shogun to OpenML. These changes rely on the Python C-API, meaning that this is a Python only feature, but in theory this should be possible to implement in other weakly dynamic typed languages.
 - In addition to this, factories can now be instantiated with **kwargs, giving the shogun Python API a more pythonic feel [4468](shogun-toolbox/shogun/pull/4468) and [4470](shogun-toolbox/shogun/pull/4470)
