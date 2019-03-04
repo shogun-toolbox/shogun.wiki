@@ -28,6 +28,7 @@ Welcome to the Shogun wiki!
 
 ### Current Shogun projects:
  * [Enabling meta-learning in Shogun.ML (ATI)](Enabling-meta-learning-in-Shogun) by [gf712](https://github.com/gf712)
+ * [Improving Shogun's Observable Framework](improving-shogun-observable-framework) by [geektoni](https://github.com/geektoni)
 
 ### Etc.
  * [Shogun and OpenCV](http://github.com/shogun-toolbox/shogun/blob/develop/doc/OpenCV_docs/OpenCV-integration-examples.md).
