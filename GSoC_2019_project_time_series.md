@@ -27,8 +27,7 @@ Rather than directly start implementing algorithms, it is most crucial to first 
 
 ### Details
 * Design/implement API for forecasting learning tasks 
-* Design/implement simple classical forecasting algorithms (e.g. ARIMA)
-* Design/implement feature extraction algorithms (see e.g. [tsfresh](https://tsfresh.readthedocs.io/en/latest/)) for using supervised learning algorithms for forecasting
+* Implement simple classical forecasting algorithms (e.g. ARIMA)
 
 ### Optional
 TBC
