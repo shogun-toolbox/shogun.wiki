@@ -26,7 +26,9 @@ Rather than directly start implementing algorithms, it is most crucial to first 
 * What are the most basic time series algorithms that you would like to add (Kalman filters for sure, what else?).
 
 ### Details
-
+* Design/implement API for forecasting learning tasks 
+* Design/implement simple classical forecasting algorithms (e.g. ARIMA)
+* Design/implement feature extraction algorithms (see e.g. [tsfresh](https://tsfresh.readthedocs.io/en/latest/) for using supervised learning algorithms for forecasting)
 
 ### Optional
 TBC
