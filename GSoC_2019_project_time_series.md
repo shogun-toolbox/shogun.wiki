@@ -26,11 +26,8 @@ Rather than directly start implementing algorithms, it is most crucial to first 
 * What are the most basic time series algorithms that you would like to add (Kalman filters for sure, what else?).
 
 ### Details
-* Design/implementation of unified interface for time-series/panel data related supervised learning tasks/algorithms, this may involve the design of a `task` object which encapsulates instructions on how to derive the target/label to be predicted from the time series data for forecasting tasks;
-* Design/implementation of specialised data container for the purpose of handling time series (extending existing ones) in a supervised learning context with separated meta-data, e.g. whether instances have series with equal or unequal length, and efficient methods for indexing/slicing/applying functions in time dimension;  
-* Implementation of algorithms for simple classical time-series forecasting (e.g. ARIMA), supervised/panel forecasting and time-series classification/regression;
-* Design/implementation of reduction strategies where time-series/panel data related prediction tasks are reduced to tasks that can be solved with classical supervised learning algorithms by re-arranging/transforming the data into the required tabular format.
-* Design/implementation of meta-estimators for tuning estimators in a forecasting setting. 
+
+
 ### Optional
 TBC
 
