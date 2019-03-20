@@ -27,7 +27,7 @@ Rather than directly start implementing algorithms, it is most crucial to first 
 
 ### Details
 * Design/implement API for forecasting learning tasks 
-* Implement simple classical forecasting algorithms (e.g. ARIMA)
+* Implement simple classical forecasting algorithms (e.g. ARIMA, Kalman filter)
 
 ### Optional
 TBC
