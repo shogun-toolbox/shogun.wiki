@@ -12,7 +12,7 @@ Medium.
 You need know
  * What time series are
  * Some basic algorithms that work on time series
- * Have some basic understanding of how major ML libs deal with time series (e.g. Pandas)
+ * Have some basic understanding of how major ML libs deal with time series (e.g. pandas)
  * Know a thing or two about object oriented API design
  * Understand how the (new) Shogun API works (see meta examples)
 
@@ -20,14 +20,14 @@ You need know
 The very first step is to understand that we first and foremost want to develop an *API* for time series problems.
 Rather than directly start implementing algorithms, it is most crucial to first have a couple of iterations on deciding the following questions:
 
-* How do other ML libs deal with time series. We need to document and compare, then pick the best approaches.
-* What are the use-cases we want to serve with this project. Write down pseudo code for time series applications that users might have. This requires some creativity or web-search to find a problem. Then imagine you already built the framework -- what would the user interface look like? It would be best to write down such use-cases for multiple algorithm classes (classification, prediction, smoothing, etc)
-* What base classes have to be added for data representation, transformations, and algorithms. A class diagram would be useful here
-* What are the most basic time series algorithms that you would like to add (Kalman filters for sure, what else?).
+* How do other ML libs deal with time series? We need to document and compare, then pick the best approaches.
+* What are the use-cases we want to serve with this project? Write down pseudo code for time series applications that users might have. This requires some creativity or web-search to find a problem. Then imagine you already built the framework -- what would the user interface look like? It would be best to write down such use-cases for multiple algorithm classes (classification, prediction, smoothing, etc).
+* What base classes have to be added for data representation, transformations, and algorithms? A class diagram would be useful here.
+* What are the most basic time series algorithms that you would like to add (Kalman filters for sure, what else?)
 
 ### Details
-* Design/implement API for forecasting learning tasks 
-* Implement simple classical forecasting algorithms (e.g. ARIMA, Kalman filter)
+* Design/implement API for specifying forecasting learning tasks and for specifying strategies that solve a given task, e.g. prediction algorithms and possibly prior data transformations.  
+* Implement simple forecasting algorithms (e.g. AR, ARIMA, Kalman filter)
 
 ### Optional
 TBC
