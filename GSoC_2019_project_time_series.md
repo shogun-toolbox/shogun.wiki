@@ -12,7 +12,7 @@ Medium.
 You need know
  * What time series are
  * Some basic algorithms that work on time series
- * Have some basic understanding of how major ML libs deal with time series (e.g. pandas)
+ * Have some basic understanding of how major ML libs deal with time series (e.g. pandas, [sktime](https://github.com/alan-turing-institute/sktime))
  * Know a thing or two about object oriented API design
  * Understand how the (new) Shogun API works (see meta examples)
 
