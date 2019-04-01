@@ -10,6 +10,8 @@ In previous Google Summer of Code projects, techniques from reactive programming
 
 ## Schedule
 
+**Trello Board**: https://trello.com/b/vSRsje9A/observable-shoguns-models
+
 ### Phase 1 (One month) - March
 **Deliverables: a series of observable algorithms (at least 50% of the previously given list).**
 
@@ -30,6 +32,8 @@ In previous Google Summer of Code projects, techniques from reactive programming
   * Write a Jupyter Notebook (one for each application) so to showcase the newly added functionalities to the users. 
 
 
-## PRs Merged
-
-**Trello Board**: https://trello.com/b/vSRsje9A/observable-shoguns-models
+## PRs
+1. [Refactor ObservedValue](https://github.com/shogun-toolbox/shogun/pull/4552)
+2. [Create ObservedValue from AnyParameter and extend put()](https://github.com/shogun-toolbox/shogun/pull/4590)
+3. [Add factory for the ParameterObservers](https://github.com/shogun-toolbox/shogun/pull/4557)
+4. [Make classifiers observable.](https://github.com/shogun-toolbox/shogun/pull/4592)
