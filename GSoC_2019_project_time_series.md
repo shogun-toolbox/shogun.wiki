@@ -32,9 +32,9 @@ More concretely, this would involve the following tasks:
 
 * Extend existing Shogun data containers (Features) to handle time series/panel data,  
 * Implement time series/panel data specific transformers that work on new data container (e.g. Fourier transform, auto-correlation, etc.),
-* Implement time-series classification algorithms (for a good overview of algorithms, see e.g. this [paper](https://arxiv.org/abs/1602.01711); for Python implementations see e.g. [sktime](https://github.com/alan-turing-institute/sktime), for Java implementations, see e.g. [this code repository](http://www.timeseriesclassification.com/code.php)),
+* Implement time-series classification algorithms (for a good overview of algorithms, see e.g. this [paper](https://arxiv.org/abs/1602.01711); for Python implementations see e.g. [sktime](https://github.com/alan-turing-institute/sktime); for Java implementations, see e.g. [this code repository](http://www.timeseriesclassification.com/code.php)),
 
-A good starting point that combines all of the above implementations is [time series forest](https://www.sciencedirect.com/science/article/pii/S0020025513001473), a generalisation of random forest in which each tree of the ensemble extracts features from random intervals of the time series before fitting a decision tree on the extracted features, so that each tree functions as a pipeline chaining prior transformations with a final estimator rather than a simply a single estimator. 
+A good starting point that combines all of the above implementations may be [time series forest](https://www.sciencedirect.com/science/article/pii/S0020025513001473), a generalisation of random forest in which each tree of the ensemble extracts features from random intervals of the time series before fitting a decision tree on the extracted features, so that each tree is no longer a single estimator but rather a pipeline chaining prior transformations with a final estimator. 
 
 Finally, this also involves more applied tasks:   
 
@@ -42,8 +42,9 @@ Finally, this also involves more applied tasks:
 * Apply and benchmark implemented algorithms on your favourite time series dataset.
 * To better understand the predictions of time series forest algorithm, implement/extent the computation of simple feature importances to feature importance curves over time (as described in the paper). 
 
-### Optional
-TBC
+Besides time series classification, there are also other interesting time series/panel data related learning tasks, including:
+* [Forecasting](https://otexts.com/fpp2/) (simple algorithms are e.g. ARIMA model or Kalman filter),
+* Sequential supervised learning (see this [paper](https://link.springer.com/chapter/10.1007/3-540-70659-3_2), for a good introduction and overview).
 
 ### Is this project for you?
 You like designing nice APIs for ML problems? You enjoy implementing fundamental algorithms and showcase how those are used? You are not afraid of writing some C++? You don't mind writing documentation? Then this project is for you!
@@ -51,5 +52,4 @@ You like designing nice APIs for ML problems? You enjoy implementing fundamental
 ### Why this is cool
 There are very few principles time-series libraries out there, so you would be working on something that could be potentially very useful for a large number of people :)
 
-### Useful resources
  
