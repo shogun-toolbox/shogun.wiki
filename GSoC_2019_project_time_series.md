@@ -26,8 +26,21 @@ Rather than directly start implementing algorithms, it is most crucial to first 
 * What are the most basic time series algorithms that you would like to add (Kalman filters for sure, what else?)
 
 ### Details
-* Design/implement API for specifying forecasting learning tasks and for specifying strategies that solve a given task, e.g. prediction algorithms and possibly prior data transformations.  
-* Implement simple forecasting algorithms (e.g. AR, ARIMA, Kalman filter)
+On a more abstract level, the task is to design/implement API for defining time series related supervised learning tasks and for specifying corresponding learning strategies that can solve the given task, e.g. prediction algorithms possibly with prior data transformations.
+
+More concretely, this would involve the following tasks:
+
+* Extend existing Shogun data containers (Features) to handle time series/panel data,  
+* Implement time series/panel data specific transformers that work on new data container (e.g. Fourier transform, auto-correlation, etc.),
+* Implement time-series classification algorithms (for a good overview of algorithms, see e.g. this [paper](https://arxiv.org/abs/1602.01711); for Python implementations see e.g. [sktime](https://github.com/alan-turing-institute/sktime), for Java implementations, see e.g. [this code repository](http://www.timeseriesclassification.com/code.php)),
+
+A good starting point that combines all of the above implementations is [time series forest](https://www.sciencedirect.com/science/article/pii/S0020025513001473), a generalisation of random forest in which each tree of the ensemble extracts features from random intervals of the time series before fitting a decision tree on the extracted features, so that each tree functions as a pipeline chaining prior transformations with a final estimator rather than a simply a single estimator. 
+
+Finally, this also involves more applied tasks:   
+
+* Benchmark and compare implemented algorithms in terms of speed and predictive performance on the [collection of UEA/UCR datasets](http://www.timeseriesclassification.com) against existing Java and Python implementations. 
+* Apply and benchmark implemented algorithms on your favourite time series dataset.
+* To better understand the predictions of time series forest algorithm, implement/extent the computation of simple feature importances to feature importance curves over time (as described in the paper). 
 
 ### Optional
 TBC
