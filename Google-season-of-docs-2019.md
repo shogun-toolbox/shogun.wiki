@@ -6,10 +6,10 @@ The library contains many state-of-the-art implementations of modern ML algorith
 The project is one of the oldest ML libraries (started 1999), and one of the largest ML codebases, see e.g. https://www.openhub.net/p/shogun for code statistics, with many scientific citations and users world-wide.
 
 # The state of Shogun's documentation
-Shogun's documentation has been written by multiple generations of: core developers, external developers, GSoC students, interns, etc -- most on a volunteer basis -- as such, it is heavily fragmented.
-We made a heavy effort in 2015 to re-structure documentation in a way that it reflect different groups of users the project has.
+Shogun's documentation has been written by multiple generations of core and external developers, GSoC students, interns, etc. -- most on a volunteer basis -- and, as such, it is heavily fragmented.
+We made a heavy effort in 2015 to re-structure documentation in a way that it became useful to different groups of Shogun users.
 Those are 
-* data-scientists / end-users, who simply want to run an algorithm from their favourite language. We have the cookbook API examples 
+* data-scientists / end-users, who want to run an algorithm from their favourite language.
 * scientists, who want to use the Shogun framework to implement their own algorithms. 
 * developers, who extend the framework, make algorithms more efficient, learn about ML coding, etc.
 
@@ -21,7 +21,7 @@ The classes of documentation we developed are:
 * a developer wiki with (incomplete) development tips, https://github.com/shogun-toolbox/shogun/wiki/Dev-Tips
 
 These classes of documentation have proven helpful, but what is lacking is a systematic stream of energy going into their improvements, development, and maintenance.
-As such, many of the above parts are partly incomplete.
+As a consequence, many of the above parts are partly incomplete.
 In addition, Shogun does not have a central user-guide style documentation that takes a new user by the hand going from running her first model, to building the source-code, to adding a new model using the framework, to changing/extending the framework itself.
 
 # Shogun's approach to documentation work
@@ -49,16 +49,16 @@ Please read our "getting involved"-guide for how to best get started working on 
 
 
 # Project idea: An integrated Shogun user-guide
-Sub-title: Integrate existing documentation, fill the gaps.
+Sub-title: Integrate existing documentation, fill in the gaps.
 
-As outlined above, Shogun has three groups interacting with it: end-users, scientists, developers; and Shogun's documentation reflects this, resulting in a fragmented overall documentation.
-The goal of this project is to produce a Shogun user-guide that would guide a person new to Shogun along their path from downloading the project for the first time, to using it for data-science tasks, to adding new algorithms to the framework, to changing the framework.
+As outlined above, there are three different groups connected with Shogun: end-users, scientists, and developers. Shogun's documentation reflects this, resulting in a somewhat fragmented documentation.
+The goal of this project is to produce a Shogun user-guide that would guide a person new to Shogun along their path from downloading the project for the first time, to (1) using it for data-science tasks, to (2) adding new algorithms to the framework, and/or to (3) updating the framework itself.
 
-This user guide
-* integrates all existing documentation into a single guide with three parts that build on each other
-* fills the gaps on individual documentation parts (missing reference API, cookbook example, build/framework instructions)
-* removes redundancy along different documentation parts
-* is maintainable, as outlined above.
+This user guide will
+* integrate all existing documentation into a single guide with three parts that build on each other;
+* fill the gaps on individual documentation parts (missing reference API, cookbook example, build/framework instructions);
+* remove redundancy along different documentation parts;
+* be extensible and more maintainable.
 
 ## Possible sub-topics include:
 - Writing a quick-start section that makes installation of Shogun and running first examples a matter of minutes.
