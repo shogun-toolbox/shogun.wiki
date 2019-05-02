@@ -8,6 +8,8 @@ In previous Google Summer of Code projects, techniques from reactive programming
 
 ## Blog Posts
 
+* [Observable Machine Learning Models for Shogun (Part 1)](http://blog.detoni.me/2019/04/04/Observable-Machine-Learning-Models-Shogun/)
+
 ## Schedule
 
 **Trello Board**: https://trello.com/b/vSRsje9A/observable-shoguns-models
