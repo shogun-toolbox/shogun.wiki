@@ -4,6 +4,8 @@
  * [Feb 12](Stammtisch-2019_02_12)
  * [Jan 29](Stammtisch-2019_01_29)
 
+[Shogun Workshop 2019](SgTomTom)
+
 ## 2018
  * [July 31](Stammtisch-2018_07_31)
  * [July 3](Stammtisch-2018-07-03)
