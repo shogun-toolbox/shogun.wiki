@@ -1,0 +1,21 @@
+# Agenda
+
+ * INFRA!!!! DEVOPS!!! neeed help! <3
+ 7nn.de goes down on the 23rd of June -> move everything to donbot
+ * GSoD
+ 	* check the application and propose feedback
+ * GSoC talk with Ahmed (likely before noon)
+ * Giovanni Obsercer refactor (feature branch)
+ * Shared_ptr PR -> remove C prefix
+ 	* parameter opt is dead
+ * Serialization PR
+ * Libtooling tools (maybe in a repo)
+ * Labels mapping - label refactor maybe
+ * Release 7.0.0
+ * Present OpenML/Optional/Auto/Constrains - templating hax0r
+ * ATI wrapup
+ * shogun.js
+ * show the new website
+ 	* define new buildbot pipeline
+ * fix all the notebooks
+ * @fernando: keep your promise and write the preview notebook job
