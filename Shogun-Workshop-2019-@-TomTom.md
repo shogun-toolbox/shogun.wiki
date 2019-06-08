@@ -1,5 +1,6 @@
 # Agenda
 
+ * [x] Admin, reimbursement
  * INFRA!!!! DEVOPS!!! neeed help! <3
  7nn.de goes down on the 23rd of June -> move everything to donbot
  * GSoD
