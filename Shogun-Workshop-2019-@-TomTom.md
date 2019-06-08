@@ -3,8 +3,10 @@
  * [x] Admin, reimbursement
  * INFRA!!!! DEVOPS!!! neeed help! <3
  7nn.de goes down on the 23rd of June -> move everything to donbot
- * GSoD
+ * [x] GSoD
  	* check the application and propose feedback
+        * Heiko will send the application for those who are interested (Gil, et al)
+
  * GSoC talk with Ahmed (likely before noon)
  * Giovanni Obsercer refactor (feature branch)
  * Shared_ptr PR -> remove C prefix
