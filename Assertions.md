@@ -18,8 +18,6 @@ void foo(index_t i, SGVector<index_t> inds)
 ```
 Note that you should not type class or method name, but instead write clear and descriptive error messages that make sense to the user, not the developer.
 
-For more information, see [SGIO class](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/io/SGIO.h) source code.
-
 Finally
 * Use **proper** English (Start with capital letters, write sentences)
 * Make sure that you **don't cause segfaults** in your assertions, check bounds, pointer valid, etc
@@ -43,3 +41,4 @@ void foo(CKernel* kernel)
     require(kernel->get_width() >= 1, "Provided kernel width ({}) must be greater than 1.0.", kernel->get_width());
 }
 ```
+For more information, see [SGIO class](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/io/SGIO.h) source code.
