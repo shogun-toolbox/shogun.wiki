@@ -3,45 +3,34 @@ Lots of times, we want to make sure certain conditions in the code, such as rang
 1.  User specified inputs. I.e. when users have the power to break these conditions
 2. Internal checks. I.e. when the user is not able to break the condition, but you want to make sure that things are working in your code
 
-First of all, number 2. is not necessary at all. It is _just for your convenience_. You should rather write **proper [unit-tests](Unit-Testing)** for your code than being lazy and relying on assertions to check whether things are working correctly.
+First of all, number 2. is not necessary at all. It is _just for your convenience_. You should rather write **proper [unit-tests](Unit-Testing)** for your code than being lazy and relying on assertions to check whether things are working correctly. But if you must, you should use the ```ASSERT``` macro, which will throw an error when assertion fails with information on file name and line number where it was used. Make sure that you're building in debug mode, by providing cmake with the flag ```DCMAKE_BUILD_TYPE=Debug```, since these assertions are removed in release builds.
 
-For the other one: Although we have an ```ASSERT``` macro, please try to avoid it where possible. Imagine there is code like
-```
-void foo(index_t i)
-{
-...
-ASSERT(i>=0);
-...
-}
-```
-All the user will get when running Shogun is an assertion error. If he is brave and turns on printing line and file of the error, the information is very sparse, resulting in frustration.
-
-Instead, use the ```REQUIRE``` or ```REQUIRE_E``` macro, and give **proper error messages**, which means information of what is wrong, and in particular _how it differs from what was expected_. ```REQUIRE``` throws ```ShogunException``` when the assertion fails, while ```REQUIRE_E``` throws an exception of the custom type specified in the second argument. Example
+For the other one use the templated function ```require<ExceptionType>```, and give **proper error messages**, which means information of what is wrong, and in particular _how it differs from what was expected_. If ``ExceptionType`` is not specified ```require``` throws by default ```ShogunException``` when the assertion fails. It is encouraged, however, that you use more specific exception type. Example
 ```
 void foo(index_t i, SGVector<index_t> inds)
 {
 ...
-REQUIRE(i>=0, "Provided index (%d) must be greater than 0.\n", i);
-REQUIRE_E(i>=0, std::invalid_arguments, "Provided index (%d) must be greater than 0.\n", i);
+    require(i >= 0, "Provided index ({}) must be greater than 0.", i);
+    require<std::invalid_arguments>(i >= 0, , "Provided index ({}) must be greater than 0.", i);
 ...
-REQUIRE(inds.vlen==this->bar.vlen, "Provided index vector length (%d) must match the length of internal vector (%d).\n", inds.vlen, this->bar.vlen);
+    require(inds.size() == this->bar.size(), "Provided index vector length ({}) must match the length of internal vector ({}).\n", inds.size(), this->bar.size());
 }
 ```
+Note that you should not type class or method name, but instead write clear and descriptive error messages that make sense to the user, not the developer.
 
-Note that you do not need to type class or method name, this can all be done by the user via for example ```any_shogun_object->io->set_location_info(location)```, where ```location``` can be one of ```MSG_NONE, MSG_FUNCTION, MSG_LINE_AND_FILE```, see [SGIO class](http://www.shogun-toolbox.org/doc/en/latest/classshogun_1_1SGIO.html).
+For more information, see [SGIO class](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/io/SGIO.h) source code.
 
 Finally
 * Use **proper** English (Start with capital letters, write sentences)
-* Don't forget ```\n``` at the end.
 * Make sure that you **don't cause segfaults** in your assertions, check bounds, pointer valid, etc
-* Use ```REQUIRE_E``` to throw exceptions of proper types if possible
+* Provide ```require``` with exceptions of proper types if possible.
 ```
 void foo(SGVector<index_t> inds)
 {
 ...
-// First check makes sure that second check does not segfault
-REQUIRE(inds.vlen>=1, "Length of provided vector (%d) must be at least 1.\n", inds.vlen);
-REQUIRE(inds[0]>0, "First element of provided vector (%d) must be greater than 0.\n", inds[0]);
+    // First check makes sure that second check does not segfault
+    require(inds.size() >= 1, "Length of provided vector ({}) must be at least 1.", inds.size());
+    require(inds[0] > 0, "First element of provided vector ({}) must be greater than 0.", inds[0]);
 }
 ```
 
@@ -49,8 +38,8 @@ REQUIRE(inds[0]>0, "First element of provided vector (%d) must be greater than 0
 void foo(CKernel* kernel)
 {
 ...
-// First check makes sure that second check does not segfault
-REQUIRE(kernel, "No kernel provided.\n");
-REQUIRE(kernel->get_width()>=1, "Provided kernel width (%f) must be greater than 1.0.\n", kernel->get_width());
+    // First check makes sure that second check does not segfault
+    require(kernel, "No kernel provided.");
+    require(kernel->get_width() >= 1, "Provided kernel width ({}) must be greater than 1.0.", kernel->get_width());
 }
 ```
