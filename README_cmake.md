@@ -1,7 +1,7 @@
 * Getting a list of possible interfaces to enable:
 
 ```
-$ grep -E "OPTION.*(Modular|Static)" CMakeLists.txt
+$  grep -E "(INTERFACE_)*(_DESCRIPTION)" CMakeLists.txt
 ```
 
 * If eigen3 or json-c are missing use the following to download and compile these dependencies:
@@ -15,7 +15,7 @@ $ cmake -DBUNDLE_EIGEN=ON -DBUNDLE_JSON=ON
 ```
 $ mkdir build-debug
 $ cd build-debug
-$ cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_TESTING=ON -DTRACE_MEMORY_ALLOCS=OFF -DPythonModular=ON -DBUILD_DASHBOARD_REPORTS=ON -DCMAKE_INSTALL_PREFIX="$BUILDDIR/install" ..
+$ cmake -DCMAKE_BUILD_TYPE=Debug -DENABLE_TESTING=ON -DTRACE_MEMORY_ALLOCS=OFF -DINTERFACE_PYTHON=ON -DBUILD_DASHBOARD_REPORTS=ON -DCMAKE_INSTALL_PREFIX="$BUILDDIR/install" ..
 ```
 
 * Specify a different swig executable:
@@ -70,7 +70,7 @@ so one might observe crashes if the wrong Python version is linked against. To u
 for Python bindings one would under brew use:
 
 ```
-$ cmake -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python/2.7.5/Frameworks/Python.framework/Headers -DPYTHON_LIBRARY=/usr/local/Cellar/python/2.7.5/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib  -DPythonModular=ON ..
+$ cmake -DPYTHON_INCLUDE_DIR=/usr/local/Cellar/python/2.7.5/Frameworks/Python.framework/Headers -DPYTHON_LIBRARY=/usr/local/Cellar/python/2.7.5/Frameworks/Python.framework/Versions/2.7/lib/libpython2.7.dylib  -DINTERFACE_PYTHON=ON ..
 ```
 
 or, in general:
@@ -84,5 +84,5 @@ $ cmake -DPYTHON_INCLUDE_DIR=/path/to/python/include/dir -DPYTHON_LIBRARY=path/t
 For example:
 
 ```
-cmake -DPYTHON_INCLUDE_DIR=/usr/include/python3.3 -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python3 -DPYTHON_PACKAGES_PATH=/usr/local/lib/python3.3/dist-packages -DPythonModular=ON ..
+cmake -DPYTHON_INCLUDE_DIR=/usr/include/python3.3 -DPYTHON_EXECUTABLE:FILEPATH=/usr/bin/python3 -DPYTHON_PACKAGES_PATH=/usr/local/lib/python3.3/dist-packages -DINTERFACE_PYTHON=ON ..
 ```
