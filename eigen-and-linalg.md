@@ -40,7 +40,7 @@
   * need to refactor all algos
 
 * Expression trees are built at compile time and we rely on compiler to optimize/distribute
-  * should allow for autodiff (that's what eigen's autodiff does)
+  * should allow for autodiff (that's what eigen's autodiff does), although there are still open questions re re-using expressions in various places of the codebase
   * still fast
   * fits shogun more as our models are fixed at compile time -> less heavy refactoring if any
   * easier to implement and integrates well with the Eigen lazy evaluation pattern
