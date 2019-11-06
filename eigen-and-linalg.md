@@ -9,6 +9,7 @@
 * due to the lack of expression trees at compile or runtime, no heterogeneous computing devices can be exploited
 
 
+
 # pro eigen
 * simplicity, less code, outsourcing
 * linalg has many issues even though although we tried to write something that lasts. Maybe we shouldn't do this ourselves? This in particular includes GPU/CPU/mix stuff
@@ -23,6 +24,7 @@
 
 
 # con eigen
+* eigen has 2 devs, what if they are hit by a bus?
 * We had eigen to replace lapack, then we built linalg. The point was not to be dependent on a single lib, but have something that can be easily interchanged (at runtime even). There is a danger that tomorrow a new lib comes about and we have to refactor everything again.
   * The question is whether this is feasible, as we would have to make assumptions on how a future lib will work, and anticipate designs ... very difficult
   * An example of how difficult this anticipation is, is our the GPU stuff...which we never even made work.
