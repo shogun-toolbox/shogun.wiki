@@ -31,12 +31,12 @@
 # The optimal solution
 
 * Expression trees built at runtime that are JIT'ed
-  * allows for easy autodiff
+  * allows for easy autodiff, one can have code to build expressions and then access this from different parts of the framework
   * should be as fast as compiled (?)
   * writing this ourselves is nuts, do frameworks for this exist?
   * need to refactor all algos
 
 * Expression trees built are built at compile time and we rely on compiler to optimize/distribute
-  * should allow for autodiff (that's what eigen's autodiff does)
+  * should allow for autodiff, although not as elegant from a framework perspective (re-using expressions tricky) (that's what eigen's autodiff does)
   * still fast
   * fits shogun more as our models are fixed at compile time -> less heavy refactoring if any
