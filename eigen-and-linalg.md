@@ -34,7 +34,9 @@
 * Question: could there be Shogun users out there depending on linalg?
 
 
-# The optimal solution
+# The optimal solution(s)
+
+Both seem unlikely to happen
 
 * Expression trees built at runtime that are JIT'ed (tensorflow XLA jit style)
   * allows for easy autodiff
