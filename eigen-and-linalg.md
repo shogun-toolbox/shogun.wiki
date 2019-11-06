@@ -31,6 +31,7 @@
   * With unlimited manpower, we could built the thing we want. But we don't have that.
   * compile time increases, but workload would be spread accross each translation unit (as opposed to eigen linalg stuff now)
   * plugins would at least allow to compile only algorithms that are wanted
+* Question: could there be Shogun users out there depending on linalg?
 
 
 # The optimal solution
