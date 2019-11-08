@@ -33,6 +33,8 @@
   * plugins would at least allow to compile only algorithms that are wanted
 * Question: could there be Shogun users out there depending on linalg?
 
+# Questions
+* Can we avoid the shogun-core (after plugins) to be independent of eigen, so that only plugins will include it
 
 # The optimal solution(s)
 
