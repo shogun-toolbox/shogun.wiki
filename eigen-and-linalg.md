@@ -34,7 +34,7 @@
 * Question: could there be Shogun users out there depending on linalg? Answer (Heiko) it was never part of a release afaik
 
 # Questions
-* Can we avoid the shogun-core (after plugins) to be independent of eigen, so that only plugins will include it
+* Can we avoid the shogun-core (after plugins) to be independent of eigen, so that only plugins will include it?
 
 # The optimal solution(s)
 
