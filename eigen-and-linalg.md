@@ -27,10 +27,11 @@
 * eigen has 2 devs, what if they are hit by a bus?
 * We had eigen to replace lapack, then we built linalg. The point was not to be dependent on a single lib, but have something that can be easily interchanged (at runtime even). There is a danger that tomorrow a new lib comes about and we have to refactor everything again.
   * The question is whether this is feasible, as we would have to make assumptions on how a future lib will work, and anticipate designs ... very difficult
-  * An example of how difficult this anticipation is, is our the GPU stuff...which we never even made work.
+  * An example of how difficult this anticipation is, is our the GPU stuff...which we never even made work. - not entirely true [Viktor] 
   * With unlimited manpower, we could built the thing we want. But we don't have that.
   * compile time increases, but workload would be spread accross each translation unit (as opposed to eigen linalg stuff now)
   * plugins would at least allow to compile only algorithms that are wanted
+  * SG14 is a [proposal](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1385r3.pdf) going on for linalg 'wrapper' in c++ standards. The API is as usual quite clean, and allows different allocators/executors. Instead of eigen it would be more interesting to start implementing the draft our own (or if there's already one going on fork that).
 * Question: could there be Shogun users out there depending on linalg? Answer (Heiko) it was never part of a release afaik
 
 # Questions
@@ -42,7 +43,7 @@ Both seem unlikely to happen
 
 * Expression trees built at runtime that are JIT'ed (tensorflow XLA jit style)
   * allows for easy autodiff
-  * should be as fast as compiled (potentially faster)
+  * should be as fast as compiled (potentially faster) 
   * writing this ourselves is nuts, do frameworks for this exist? (something like [this](https://github.com/jmmartinez/easy-just-in-time))
   * need to refactor all algos
 
