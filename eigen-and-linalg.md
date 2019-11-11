@@ -35,7 +35,7 @@
 * Question: could there be Shogun users out there depending on linalg? Answer (Heiko) it was never part of a release afaik
 
 # Questions
-* Can we avoid the shogun-core (after plugins) to be independent of eigen, so that only plugins will include it?
+* ~Can we avoid the shogun-core (after plugins) to be independent of eigen, so that only plugins will include it?~ Yes, and no need to include it just have the shared lib that contains the linalg functionalities that the LinalgNamespace defines...
 
 # The optimal solution(s)
 
