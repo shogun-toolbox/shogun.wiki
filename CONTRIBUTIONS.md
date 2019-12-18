@@ -6,6 +6,13 @@ Individual Contributions  {#contributions}
 ## Google Summer of Code Projects
 We greatly appreciate the support by Google and the hard work of our students and mentors!
 
+### 2019
+ * Detox++ [Ahmed; Viktor, Wuwei]
+
+### 2018
+ * Continuous Detoxification [Wuwei; Viktor, Michele]
+ * Shogun DevOps: inside the black box 2.0 [Shubham; Heiko, Giovanni]
+
 ### 2017
  * Data Project: patient monitoring and decision support using health data [Olivier; Lea, Heiko]
  * Shogun DevOps: inside the black box [Giovanni; Viktor, Rahul]
