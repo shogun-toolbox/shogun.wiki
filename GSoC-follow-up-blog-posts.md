@@ -15,3 +15,5 @@
 * 2018:
   * [Shubham Shukla](https://shubham808.github.io/blog/)
   * [Wuwei Lin](https://wuwei.io/post/2018/08/gsoc18-summary-page/)
+* 2019:
+  * [Ahmed Essam](https://medium.com/@theartful.ae/gsoc-19-with-shogun-project-review-c3cebddd1c)
