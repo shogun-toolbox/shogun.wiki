@@ -11,7 +11,7 @@ To get a feeling for what GSoC with Shogun is about, see our [follow-up blog pos
 ## How to get started?
 First step to get involved: read [how to get involved](https://github.com/shogun-toolbox/shogun/wiki/Getting-involved). THE best way to start is to solve [entrance tasks](https://github.com/shogun-toolbox/shogun/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). We do not consider students who have not contributed any kind of code in the run up to GSoC. In addition to your "technical application", we have collected some [tips for your written application](GSoC_application_tips).
 
-The best tip for your application: rather than contacting us and asking what to do, send a patch! :)
+The best tip for your application: rather than contacting us and asking what to do, send a patch! 📨
 
 **Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
