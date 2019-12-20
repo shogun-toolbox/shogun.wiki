@@ -1,4 +1,4 @@
-This is an (incomplete) list of our GSoC 2019 mentors (and hopefully soon students)
+This is an (incomplete) list of our GSoC 2019 mentors and other active supporters
 
 # Mentors:
  * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
@@ -12,5 +12,6 @@ This is an (incomplete) list of our GSoC 2019 mentors (and hopefully soon studen
  * [Ryan Curtin from mlpack](https://github.com/rcurtin), IRC: rcurtin
  * [Marcus Edel from mlpack](https://github.com/zoq), IRC: zoq
  
+and, most important, our GsoC 2019 student Ahmed Essam.
 
 In addition, ask any of the [Shogun-team](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) members and [past year GSoC students](GSoC-follow-up-blog-posts).
