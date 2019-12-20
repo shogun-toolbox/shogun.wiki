@@ -1,6 +1,6 @@
 ### Contact
 github: iglesias
-irc: iglesiasg
+irc: feriglegarc
 
 ### Personal
 - Occupation: software engineer in the Netherlands.
