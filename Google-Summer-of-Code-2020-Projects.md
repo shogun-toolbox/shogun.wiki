@@ -2,7 +2,7 @@
 
 Shogun will be applying as a mentoring organization for Google Summer of Code 2020.
 
-This is our ideas page. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing :)
+This is our ideas page. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing 🐝
 
 **We explicitly encourage female students to apply**.
 
