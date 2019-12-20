@@ -24,6 +24,7 @@ Welcome to the Shogun wiki!
 ### Google Summer of Code
 
  * [Follow up blog posts](GSoC-follow-up-blog-posts)
+ * [2019 projects](Google-Summer-of-Code-2019-Projects)
  * [2018 projects](Google-Summer-of-Code-2018-Projects)
  * [2017 projects](Google-Summer-of-Code-2017-Projects)
 
