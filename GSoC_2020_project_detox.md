@@ -11,8 +11,8 @@ This year, we want to focus on data representations and linear algebra API.
 
 
 ### Mentors
- * [Fernando](Viktor%20Gal) (github: [iglesias](https://github.com/iglesias), IRC: feriglegarc)
- * [Heiko](Viktor%20Gal) (github: [karlnapf](https://github.com/karnapf), IRC: karlnapf)
+ * [Fernando](Fernando%20Iglesias) (github: [iglesias](https://github.com/iglesias), IRC: feriglegarc)
+ * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: karlnapf)
 
 ### Difficulty & Requirements
 **Medium to difficult** 
