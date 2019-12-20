@@ -77,4 +77,4 @@ Note that projects extending Shogun have a lower priority than projects improvin
  * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
 
 ### Last year's projects
-If you find something that excites you in [last year's projects](Google-Summer-of-Code-2018-Projects), feel free to contact us about that.
+If you find something that excites you in [last year's projects](Google-Summer-of-Code-2019-Projects), feel free to contact us about that.
