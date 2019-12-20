@@ -48,12 +48,12 @@ Finally, we really would like you to stay around after GSoC.
 
 ## Projects
 
-**NOTE** Projects with "2018" in the link are from last year. We want to migrate all those to 2019 via creating a new page for them, copying the content over, and editing/updating the page.
+**NOTE** Projects with "2018" or "2019" in the link are from previous years. We want to migrate creating a new page for them, copying the content over, and editing/updating the page.
 
 ### Improvements
 * [User experience project](GSoC_2019_project_usability)
 * [Efficient ML: Finding the bad guys](GSoC_2019_project_efficient_ml)
-* [Detox++](GSoC_2019_project_detox)
+* [Detox++](GSoC_2020_project_detox)
 * [Distribution: web assembly, amalgamation, packaging](GSoC_2019_project_distribution)
 * [Inside the black box II](GSoC_2019_inside_the_black_box-II)
 
