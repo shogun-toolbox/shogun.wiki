@@ -15,7 +15,7 @@ The best tip for your application: rather than contacting us and asking what to 
 
 **Please do not contact Shogun developers directly, but always use the mailing list, GitHub, or StackOverflow.**
 
-See [here](GSoC_2019_mentors_students) for the list of participating mentors (and soon students).
+See [here](GSoC_2019_mentors_students) for the list of participating mentors and students.
 
 ## Main focus of this year's GSoC
 As in 2016, 2017, and 2018 this year's GSoC is about improving and showcasing Shogun, picking up the red lines from previous years (some exceptions allowed). One new theme will be the **integration** of Shogun with other open-source ML/AI/data tools.
