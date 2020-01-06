@@ -50,6 +50,10 @@ Finally, we really would like you to stay around after GSoC.
 
 **NOTE** Projects with "2018" or "2019" in the link are from previous years. We want to migrate creating a new page for them, copying the content over, and editing/updating the page.
 
+### Algorithms
+ * [Fundamental ML: LGSSMs](GSoC-2020-project-lgssm)
+ * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
+
 ### Improvements
 * [User experience project](GSoC_2019_project_usability)
 * [Efficient ML: Finding the bad guys](GSoC_2019_project_efficient_ml)
@@ -68,13 +72,6 @@ Finally, we really would like you to stay around after GSoC.
 * [Integration with frameworks for model deployments](GSoC_2018_project_deployments)
 * [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
 * [Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
-
-
-### Algorithms
-Note that projects extending Shogun have a lower priority than projects improving Shogun. If you are really keen and can show that you are the right person, we might consider (max) one project here.
-
- * [Fundamental ML: LGSSMs](GSoC-2020-project-lgssm)
- * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
 
 ### Last year's projects
 If you find something that excites you in [last year's projects](Google-Summer-of-Code-2019-Projects), feel free to contact us about that.
