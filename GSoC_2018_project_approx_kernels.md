@@ -8,7 +8,7 @@ Focussing on one of Shogun's main strengths, this project is to polish and unify
  * [Arthur Gretton](http://www.gatsby.ucl.ac.uk/~gretton/index.html)
 
 ### Difficulty & Requirements
-Easy to difficult - depends on what we aim for. Let's discuss this if you're interested. You need knowledge of
+Easy to difficult - depends on the project's goals, adapted to the students' interest and experience. You need knowledge of
  * The kernel trick (any of SVM, KRR, K-PCA, etc)
  * The relation between the [dual and the primal formulation](https://en.wikipedia.org/wiki/Duality_(optimization)) when using kernels
  * desirable: knowledge of approximate kernel methods (random features, etc)
