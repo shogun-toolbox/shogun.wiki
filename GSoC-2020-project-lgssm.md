@@ -1,6 +1,6 @@
-# Fundamental ML algorithms / Linear Latent Gaussian Models: Linear and non-linear output.
+# Fundamental ML algorithms: Linear Latent Gaussian Models
 
-Fundamental ML, adding one of the most useful and successful algorithms, with proper software engineering for the framework API/internals
+A set of the most useful and successful algorithms, state-space models with both linear and non-linear observations, based on proper software engineering for the framework API/internals.
 
 Project proposed by [Alessandro](https://github.com/ialong)
 
