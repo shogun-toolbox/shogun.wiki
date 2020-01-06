@@ -8,8 +8,6 @@ Project proposed by [Alessandro](https://github.com/ialong)
 ### Mentors
  * [Alessandro](https://github.com/ialong)
  * [Fernando](Fernando-J.-Iglesias-García)
- * ~~[Lars Buesing](http://www.gatsby.ucl.ac.uk/~lars/)~~
- * [Vincent Adam](https://sites.google.com/site/myvincentadam/)
 
 ### Difficulty & Requirements
 Easy/medium/advanced.
