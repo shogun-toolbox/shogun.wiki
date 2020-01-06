@@ -11,4 +11,4 @@ This is an (incomplete) list of our GSoC 2020 mentors and other active supporter
  * [Ryan Curtin from mlpack](https://github.com/rcurtin), IRC: rcurtin
  * [Marcus Edel from mlpack](https://github.com/zoq), IRC: zoq
  
-In addition, you can always reach out to [Shogun-team](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) members and [past year GSoC students](GSoC-follow-up-blog-posts).
+In addition, you can always reach out to [Shogun-team](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) members and [past GSoC students](GSoC-follow-up-blog-posts).
