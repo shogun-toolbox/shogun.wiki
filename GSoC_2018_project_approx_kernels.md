@@ -61,5 +61,5 @@ Papers:
 Code:
  * [incomplete Cholesky](https://github.com/karlnapf/kernel_exp_family/blob/master/kernel_exp_family/kernels/incomplete_cholesky.py) and [unit tests](https://github.com/karlnapf/kernel_exp_family/blob/master/tests/kernels/test_incomplete_cholesky.py) in Python
  * [scikit on approximate kernel methods](http://scikit-learn.org/stable/auto_examples/plot_kernel_approximation.html)
- * [Shogun class for random features](http://shogun-toolbox.org/doc/en/3.0.0/classshogun_1_1CRandomFourierDotFeatures.html)
+ * Shogun class for random features
  * [recently merged Nystrom version of KRR](https://github.com/shogun-toolbox/shogun/pull/3172)
