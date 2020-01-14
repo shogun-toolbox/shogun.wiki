@@ -1,7 +1,7 @@
 Welcome to the Shogun wiki!
 * Quicklink: [GSoC 2020](Google-Summer-of-Code-2020-Projects)
 * Quicklink: [GSoD (Google Season of Docs) 2019](Google-season-of-docs-2019)
-* Quicklink: [Top 10 entrance tasks Jan 2019](https://github.com/shogun-toolbox/shogun/issues/4047)
+* Quicklink: [Top 10 entrance tasks](https://github.com/shogun-toolbox/shogun/issues/4047)
 * Quicklink: [Getting involved](Getting-involved)
 
 ### Main readmes
