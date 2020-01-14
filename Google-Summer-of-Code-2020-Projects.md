@@ -52,7 +52,7 @@ Finally, we really would like you to stay around after GSoC.
 
 ### Algorithms
  * [Fundamental ML: LGSSMs](GSoC-2020-project-lgssm)
- * [Fast approximate kernel methods](GSoC_2018_project_approx_kernels)
+ * [Fast approximate kernel methods](GSoC-2020-project-approx-kernels)
 
 ### Improvements
 * [User experience project](GSoC_2019_project_usability)
