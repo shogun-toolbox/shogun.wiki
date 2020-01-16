@@ -2,11 +2,8 @@
 
 A set of the most useful and successful algorithms, state-space models with both linear and non-linear observations, based on proper software engineering for the framework API/internals.
 
-Project proposed by [Alessandro](https://github.com/ialong)
-
-
 ### Mentors
- * XXXXX
+ * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * XXXXX
 
 ### Difficulty & Requirements
