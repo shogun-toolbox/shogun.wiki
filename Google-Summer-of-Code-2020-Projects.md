@@ -74,4 +74,4 @@ Finally, we really would like you to stay around after GSoC.
 * [Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
 
 ### Last year's projects
-If you find something that excites you in [last year's projects](Google-Summer-of-Code-2019-Projects), feel free to contact us about that.
+If you find something that excites you in [last year's projects](Google-Summer-of-Code-2019-Projects), feel free to contact us and tell us what you would like to work on.
