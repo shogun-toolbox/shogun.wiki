@@ -16,7 +16,6 @@ Another point is that we want most algorithms in shogun to behave in a generic m
 ### Mentors
  * Shubham (github: [shubham808](https://github.com/shubham808), IRC: shubham808)
  * Giovanni (github: [geektoni](https://github.com/geektoni), IRC: geektoni)
- * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
 
 ### Difficulty & Requirements
 **Medium** 
