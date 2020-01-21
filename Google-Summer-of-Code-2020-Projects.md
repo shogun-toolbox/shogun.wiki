@@ -62,6 +62,7 @@ Finally, we really would like you to stay around after GSoC.
 * [Inside the black box II](GSoC_2020_inside_the_black_box-II)
 
 ### Applications
+* [Web-Tool for Disease Estimation with Shogun](GSoC_2020_Data_Project_Influenza_Prediction)
 * [Data project](GSoC_2018_project_data_application)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
