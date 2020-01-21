@@ -22,6 +22,11 @@ You need to know:
 
 ## First Steps
 
+Ideally, this GSoC project can be divided into two parts:
+
+* Training a model over the Wikipedia's data and evaluate the results;
+* Expose the model to the internet and expose some REST API to obtain estimates;
+
 ## Why this is cool
 
 ## Useful Resources
