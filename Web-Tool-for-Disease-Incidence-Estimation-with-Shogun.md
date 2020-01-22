@@ -1,5 +1,3 @@
-# Web-Tool for Disease Incidence Estimation with Shogun
-
 Predicting how some diseases spread among the population of certain countries
 is a useful application to machine learning techniques to a real-world problem.
 Several studies highlighted how it is possible to estimate the incidence of certain
