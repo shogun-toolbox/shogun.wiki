@@ -12,20 +12,23 @@ influenza-like illness in the USA by looking at Wikipedia's page views of certai
 
 Several hints suggest that this model can also work for other countries as well.
 
-Ideally, this GSoC project can be divided into two parts:
+## Description
 
-* Training a model over Wikipedia's data and evaluate the results;
-* Expose the model to the internet and expose some REST API to obtain estimates;
+This GSoC project can be divided into two parts:
+
+- **Develop a machine learning model by using Wikipedia's data with Shogun**;
+- **Expose the model to the internet with some REST API and provide a web interface to access the results**;
 
 The first part is aimed to replicate the results of the original paper by using Shogun architecture.
-The output of this first part will be a complete script/notebook which shows the obtained results, a data
+The output of this first part will be a complete script/notebook which shows the obtained results with a data
 analysis/visualization section and a description of the models used with their strength and weaknesses.
+To have an idea of what it should look like, you can have a look at several good Kaggle Notebooks (for instance, [this one here](https://www.kaggle.com/serigne/stacked-regressions-top-4-on-leaderboard) about predicting house prices).
 Moreover, the first part must also produce a serialized version of the final Shogun model such to be reused
 and updated. 
 
 The second part of the project is aimed to expose this model to the internet by an API. The ideal outcome of
 this would be a docker container which deploys the model. A web interface must be available such to show the
-current ILI estimated levels by fetching data from the Wikipedias API [3]. 
+current ILI estimated levels by fetching data from the Wikipedias API [3].
 
 ## Mentors
 
@@ -34,20 +37,35 @@ current ILI estimated levels by fetching data from the Wikipedias API [3].
 ## Requirements
 
 You need to know:
-* C++
-* Python
-* Shogun (just a little bit)
-* Machine Learning Basics (understanding of regression models)
-* Docker and Flask (basic level)
+* _C++_
+* _Python_
+* _Shogun (just a little bit :wink: )_
+* _Machine Learning Basics (understanding of regression models)_
+* _Docker and Flask (basic level)_
+* _HTML/CSS/Javascript (basic level)_
+
+If you already have experience in working on machine learning projects (e.g., previous open-source contributions, coursework, etc.) then it would be a plus, but it is not mandatory. 
+
+**Bear in mind that the focus of this project will be on the machine learning application of Shogun. Therefore, you do not necessarily need to possess phantasmagorical frontend/backend skills.**
+ 
+## Why this is cool
+
+This project will give you the opportunity to apply machine learning techniques to a real-world project. Moreover, it will be possible for you to advance your skills in several areas (programming, data analysis,
+data visualizations, web servers, etc.). You will be able to develop a full-fledged system which exposes
+automatically a trained machine learning model online. Moreover, this project could be used in the future
+to showcase your abilities.
 
 ## First Steps
 
- 
+The first steps would be to document yourselves initially about the topic itself and to do a little research
+about which are the solutions already available out there. You should then produce a plan about which kind of
+techniques you plan to use (this can be discussed directly with the mentors) and about what you imagine the web application to be like. **Be creative!**. Don't be afraid to propose new ideas. In the end, this will be YOUR project and the mentor(s) will just help you to make it a reality :wink:
 
-## Why this is cool
+**This project requires close collaboration between you and your future mentor(s), so in order to increase the changes to be selected, be sure to start interacting as soon as possible with them
+to discuss your ideas and various details.**
 
 ## Useful Resources
 
-- [1] [Wikipedia Usage Estimates Prevalence of Influenza-Like Illness in the United States in Near Real-Time](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581)
-- [2] [Wikipedia's Pageview + Influenza Incidence in Europe](https://zenodo.org/record/2248501#.XidYnsZKimE)
-- [3] [Wikipedia Pageview API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
+1. [Wikipedia Usage Estimates Prevalence of Influenza-Like Illness in the United States in Near Real-Time](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581)
+2. [Wikipedia's Pageview + Influenza Incidence in Europe Dataset](https://zenodo.org/record/2248501#.XidYnsZKimE)
+3. [Wikipedia Pageview API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
