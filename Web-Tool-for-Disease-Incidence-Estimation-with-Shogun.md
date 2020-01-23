@@ -1,14 +1,17 @@
+Disease outbreaks will be a major issue in the future for our civilized society. The recent
+[Western Africa Ebola virus epidemic (2013-2016)](https://en.wikipedia.org/wiki/Western_African_Ebola_virus_epidemic) and [Zika virus epidemic](https://en.wikipedia.org/wiki/2015%E2%80%9316_Zika_virus_epidemic) are proofs of it.
+However, the next pandemic could be caused by some more common viruses, like Influenza.
+Therefore, being able to estimate how these diseases spread and their incidence over
+the population is really important to prevent and contain possible epidemic.
 Predicting how some diseases spread among the population of certain countries
 is a useful application to machine learning techniques to a real-world problem.
 Several studies highlighted how it is possible to estimate the incidence of certain
 diseases by looking at social networks (e.g. Twitter) and/or other sources of information.
 
-This project means to replicate the work of McIver and Brownstein [1] by using Shogun
-and by creating a tool which can be used to monitor influenza-like illnesses in near-real-time.
+This project means to replicate the work of [McIver and Brownstein](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581) [1] by using Shogun
+and by creating an interactive tool which can be used to monitor influenza-like illnesses in near-real-time.
 In the presented paper, the author shows how it is possible to estimate the incidence of
 influenza-like illness in the USA by looking at Wikipedia's page views of certain articles.
-
-Several hints suggest that this model can also work for other countries as well.
 
 ## Description
 
@@ -20,9 +23,7 @@ This GSoC project can be divided into two parts:
 The first part is aimed to replicate the results of the original paper by using Shogun architecture.
 The output of this first part will be a complete script/notebook which shows the obtained results with a data
 analysis/visualization section and a description of the models used with their strength and weaknesses.
-To have an idea of what it should look like, you can have a look at several good Kaggle Notebooks (for instance, [this one here](https://www.kaggle.com/serigne/stacked-regressions-top-4-on-leaderboard) about predicting house prices).
-Moreover, the first part must also produce a serialized version of the final Shogun model such to be reused
-and updated. 
+To have an idea of what it should look like, you can have a look at several good Kaggle Notebooks (for instance, [this one here](https://www.kaggle.com/serigne/stacked-regressions-top-4-on-leaderboard) about predicting house prices). Ideally, the students will have to play with different techniques to see which one best fits our purposes. Moreover, the first part must also produce a serialized version of the final Shogun model such to be loaded and used again. 
 
 The second part of the project is aimed to expose this model to the internet by an API. The ideal outcome of
 this would be a docker container which deploys the model. A web interface must be available such to show the
@@ -51,13 +52,13 @@ If you already have experience in working on machine learning projects (e.g., pr
 This project will give you the opportunity to apply machine learning techniques to a real-world project. Moreover, it will be possible for you to advance your skills in several areas (programming, data analysis,
 data visualizations, web servers, etc.). You will be able to develop a full-fledged system which exposes
 automatically a trained machine learning model online. Moreover, this project could be used in the future
-to showcase your abilities.
+to showcase your abilities and strengthen your applications for jobs or university admissions.
 
 ## First Steps
 
-The first steps would be to document yourselves initially about the topic itself and to do a little research
-about which are the solutions already available out there. You should then produce a plan about which kind of
-techniques you plan to use (this can be discussed directly with the mentors) and about what you imagine the web application to be like. **Be creative!**. Don't be afraid to propose new ideas. In the end, this will be YOUR project and the mentor(s) will just help you to make it a reality :wink:
+The first step would be to document yourselves about the topic itself and to do a little research
+about which are the solutions already available out there. If you do not know where to start looking, you can consult the list of papers/projects which is shown at the end of the page.  
+You should then produce a plan about which kind of techniques you plan to use (this can be discussed directly with the mentors) and about what you imagine the web application to be like. **Be creative!**. Don't be afraid to propose new ideas. In the end, this will be YOUR project and the mentor(s) will just help you to make it a reality :wink:
 
 **This project requires close collaboration between you and your future mentor(s), so in order to increase the changes to be selected, be sure to start interacting as soon as possible with them
 to discuss your ideas and various details.**
