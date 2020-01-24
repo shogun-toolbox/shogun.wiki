@@ -1,14 +1,15 @@
 Disease outbreaks will be a major issue in the future for our civilized society. The recent
 [Western Africa Ebola virus epidemic (2013-2016)](https://en.wikipedia.org/wiki/Western_African_Ebola_virus_epidemic) and [Zika virus epidemic](https://en.wikipedia.org/wiki/2015%E2%80%9316_Zika_virus_epidemic) are proofs of it.
-However, the next pandemic could be caused by some more common viruses, like Influenza.
+However, the next pandemic could be caused by some more common viruses, like the flu.
 Therefore, being able to estimate how these diseases spread and their incidence over
-the population is really important to prevent and contain possible epidemic.
+the population is really important to prevent and contain a possible epidemic.
 Predicting how some diseases spread among the population of certain countries
-is a useful application to machine learning techniques to a real-world problem.
+is an example of application to machine learning techniques to a real-world problem.
 Several studies highlighted how it is possible to estimate the incidence of certain
 diseases by looking at social networks (e.g. Twitter) and/or other sources of information.
+Major companies were also providing their own forecasting tools (e.g. [Google Flu Trends](https://www.google.org/flutrends/about/))
 
-This project means to replicate the work of [McIver and Brownstein](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581) [1] by using Shogun
+This project aims to replicate the work of [McIver and Brownstein](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581) [1] by using Shogun
 and by creating an interactive tool which can be used to monitor influenza-like illnesses in near-real-time.
 In the presented paper, the author shows how it is possible to estimate the incidence of
 influenza-like illness in the USA by looking at Wikipedia's page views of certain articles.
@@ -68,3 +69,6 @@ to discuss your ideas and various details.**
 1. [Wikipedia Usage Estimates Prevalence of Influenza-Like Illness in the United States in Near Real-Time](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581)
 2. [Wikipedia's Pageview + Influenza Incidence in Europe Dataset](https://zenodo.org/record/2248501#.XidYnsZKimE)
 3. [Wikipedia Pageview API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
+
+- [Are you getting sick? Predicting influenza-like symptoms using human mobility behaviors](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-017-0124-6)
+- [Predicting Flu Trends using Twitter data](https://ieeexplore.ieee.org/abstract/document/5928903)
