@@ -26,6 +26,10 @@ The output of this first part will be a complete script/notebook which shows the
 analysis/visualization section and a description of the models used with their strength and weaknesses.
 To have an idea of what it should look like, you can have a look at several good Kaggle Notebooks (for instance, [this one here](https://www.kaggle.com/serigne/stacked-regressions-top-4-on-leaderboard) about predicting house prices). Ideally, the students will have to play with different techniques to see which one best fits our purposes. Moreover, the first part must also produce a serialized version of the final Shogun model such to be loaded and used again. 
 
+In parallel with building the model, potentially the students will engage also with more proper software developer activities within the library. Shogun may miss some features needed for the project (or it could even
+have some bugs! :fearful:) and therefore those will need to be implemented. However, this will not be the primal
+focus of the project.
+
 The second part of the project is aimed to expose this model to the internet by an API. The ideal outcome of
 this would be a docker container which deploys the model. A web interface must be available such to show the
 current ILI estimated levels by fetching data from the Wikipedias API [3].
@@ -37,12 +41,12 @@ current ILI estimated levels by fetching data from the Wikipedias API [3].
 ## Requirements
 
 You need to know:
-* _C++_
-* _Python_
-* _Shogun (just a little bit :wink: )_
-* _Machine Learning Basics (understanding of regression models)_
-* _Docker and Flask (basic level)_
-* _HTML/CSS/Javascript (basic level)_
+* C++
+* Python
+* Shogun (just a little bit :wink: )
+* Machine Learning Basics (understanding of regression models)
+* Docker and Flask (basic level)
+* HTML/CSS/Javascript (basic level)
 
 If you already have experience in working on machine learning projects (e.g., previous open-source contributions, coursework, etc.) then it would be a plus, but it is not mandatory. 
 
@@ -70,5 +74,6 @@ to discuss your ideas and various details.**
 2. [Wikipedia's Pageview + Influenza Incidence in Europe Dataset](https://zenodo.org/record/2248501#.XidYnsZKimE)
 3. [Wikipedia Pageview API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
 
+### Related works
 - [Are you getting sick? Predicting influenza-like symptoms using human mobility behaviors](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-017-0124-6)
 - [Predicting Flu Trends using Twitter data](https://ieeexplore.ieee.org/abstract/document/5928903)
