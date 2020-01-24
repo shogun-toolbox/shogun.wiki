@@ -20,6 +20,7 @@ This GSoC project can be divided into two parts:
 
 - **Develop a machine learning model by using Wikipedia's data with Shogun**;
 - **Expose the model to the internet with some REST API and provide a web interface to access the results**;
+- **Prepare a final presentation/demo to show the results of the project**.
 
 The first part is aimed to replicate the results of the original paper by using Shogun architecture.
 The output of this first part will be a complete script/notebook which shows the obtained results with a data
@@ -33,6 +34,9 @@ focus of the project.
 The second part of the project is aimed to expose this model to the internet by an API. The ideal outcome of
 this would be a docker container which deploys the model. A web interface must be available such to show the
 current ILI estimated levels by fetching data from the Wikipedias API [3].
+
+Ultimately, the student will be required to write a small presentation/demo of the project, which will be
+presented to the other students/mentors at the end of GSoC.
 
 ## Mentors
 
