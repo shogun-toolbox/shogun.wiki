@@ -8,7 +8,7 @@
    * [Pan summary](https://github.com/OXPHOS/shogun/wiki/GSoC-2016-Final-Report-:-The-Shogun-Detox) & [blog post](https://oxphos.github.io/2016-08-21-GSoCSummary/)
    * [Saurabh summary](https://gist.github.com/Saurabh7/b492519a6044a840145824011229a64b)
 * 2017:
-  * [Olivier Nguyen](https://olinguyen.github.io/2017-08-21-gsoc-final-post/)
+  * [Olivier Nguyen](https://gist.github.com/olinguyen/510f29a2dfeeca1aa30ac9bc2b474580)
   * [Michele Mazzoni](https://medium.com/@mic.mazzoni)
   * [Giovanni De Toni](http://blog.detoni.me/)
   * [WeiJie Lin]()
