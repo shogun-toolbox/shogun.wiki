@@ -18,7 +18,7 @@ Currently, Shogun is made of a monolithic structure of classes which is cumberso
  * too many dependencies
  * takes too long to add algorithms
 
-We want to build a plugin architecture to solve these problems. Such an architecture would support dynamic behaviour of plugins: a user could download a new classifier and run it instantly without rebuilding Shogun. Using the Tags framework the whole object management got simplified and thus it allows us to specify a base set of interface classes of Shogun.
+We want to build a plugin architecture to solve these problems (see [PR 4792](https://github.com/shogun-toolbox/shogun/pull/4792) for initial steps). Such an architecture would support dynamic behaviour of plugins: a user could download a new classifier and run it instantly without rebuilding Shogun. Using the Tags framework the whole object management got simplified and thus it allows us to specify a base set of interface classes of Shogun.
 
 Using these base classes it would significantly simplify the extension of Shogun with new ML models, as it wouldn't require to actually merge to whole codebase into Shogun (see libqp, libocas, etc.), but only specify a simple set of wrapper classes that would be later compiled into dynamically loadable shared libraries.
 
