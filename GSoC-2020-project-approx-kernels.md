@@ -1,6 +1,6 @@
 # Large-scale Approximate Kernel Methods
 
-Focussing on one of Shogun's main strengths, this project is to polish and unify existing methods, and add a few new players.
+Focusing on one of Shogun's main strengths, this project is to polish and unify existing methods, and add a few new players.
 
 ### Mentors
  * [Sören](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) (IRC: sonney2k)
