@@ -3,7 +3,6 @@
 This project is to design an API for solving time series related Machine Learning problems, and to write a reference implementation covering a few selected algorithms.
 
 ### Mentors
- * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * Markus (github: [mloning](https://github.com/mloning))
 
 ### Difficulty & Requirements
