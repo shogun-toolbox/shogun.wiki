@@ -55,7 +55,7 @@ Finally, we really would like you to stay around after GSoC.
  * [Fast approximate kernel methods](GSoC-2020-project-approx-kernels)
 
 ### Improvements
-* [User experience project](GSoC_2019_project_usability)
+* [User experience project](GSoC_2020_project_usability)
 * [Efficient ML: Finding the bad guys](GSoC_2019_project_efficient_ml)
 * [Detox++](GSoC_2020_project_detox)
 * [Distribution: web assembly, amalgamation, packaging](GSoC_2019_project_distribution)
@@ -67,7 +67,7 @@ Finally, we really would like you to stay around after GSoC.
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
 
 ### Framework
-* [Model selection v2.0](GSoC_2019_project_modelselection)
+* [Model selection v2.0](GSoC_2020_project_modelselection)
 * [Time series!](GSoC_2019_project_time_series)
 * [Integrating Arrow](GSoC_2018_project_arrow)
 * [Integration with frameworks for model deployments](GSoC_2018_project_deployments)
