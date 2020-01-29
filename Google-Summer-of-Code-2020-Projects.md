@@ -59,7 +59,7 @@ Finally, we really would like you to stay around after GSoC.
 * [Efficient ML: Finding the bad guys](GSoC_2019_project_efficient_ml)
 * [Detox++](GSoC_2020_project_detox)
 * [Distribution: web assembly, amalgamation, packaging](GSoC_2019_project_distribution)
-* [Inside the black box II](GSoC_2020_inside_the_black_box-II)
+* [Inside the black box II](Inside-the-Black-Box-II)
 
 ### Applications
 * [Web-Tool for Disease Estimation with Shogun](Web-Tool-for-Disease-Incidence-Estimation-with-Shogun)
