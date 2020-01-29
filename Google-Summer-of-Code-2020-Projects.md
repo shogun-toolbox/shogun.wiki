@@ -63,8 +63,8 @@ Finally, we really would like you to stay around after GSoC.
 
 ### Applications
 * [Web-Tool for Disease Estimation with Shogun](Web-Tool-for-Disease-Incidence-Estimation-with-Shogun)
-* [Data project](GSoC_2018_project_data_application)
 * [A Kaggle-style pipeline for supervised learning](GSoC_2018_project_kaggle)
+* [Data project](GSoC-2020:-Apply-Shogun-to-the-Real-World)
 
 ### Framework
 * [Model selection v2.0](GSoC_2020_project_modelselection)
