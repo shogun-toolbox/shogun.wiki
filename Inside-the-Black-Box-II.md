@@ -55,3 +55,5 @@ You will touch a lot of ML code and therefore you will learn how commonly used a
 * [The developer's guide on Feature dispatching mixin](https://shubham808.github.io/blog/gsoc'18/Feature-type-dispatching)
 * [The developer's guide on parameters' observers](parameter-observers)
 * [Entrance task for mixins](https://github.com/shogun-toolbox/shogun/issues/4488)
+* [Example of PR which ports an algorithm to be observable](https://github.com/shogun-toolbox/shogun/pull/4652)
+* [Example of an application of the observable features](http://blog.detoni.me/2019/04/04/Observable-Machine-Learning-Models-Shogun/)
