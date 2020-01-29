@@ -1,5 +1,3 @@
-# Applying Shogun to the real world
-
 This project is about **using** Shogun on “real world” data to demonstrate its capabilities beyond recognising [handwritten digits](http://demos.shogun-toolbox.org/application/ocr/) or [Iris species](http://www.shogun-toolbox.org/notebook/latest/KMeans.html). In practice, this will involve a mix of using and modifying Shogun. The idea is that the data project is stand-alone and the result is a really cool show-off for Shogun :).
 
 **Important:** While these projects have an analysis part where you try to figure out what is going on in your data, the major part should be of a technical/productive nature, i.e. you create a product such as interactive graphics, an analysis pipeline or an article/blog/how-to. Therefore ideally most of the data analysis part should be done before GSOC start so that you can hit the ground running.
