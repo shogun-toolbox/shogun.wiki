@@ -1,5 +1,3 @@
-# Inside the black box II
-
 Picking from [2018](https://shubham808.github.io/blog/gsoc'18/Final-Report) and [2017](https://gist.github.com/geektoni/6fa8ab3beb2c8593df1ddb64a89771c0), featuring former GSoC students Shubham and Giovanni as mentors.
 
 This project picks up Shubham's great work to "open the black box" of Shogun implementations.
