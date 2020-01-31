@@ -77,6 +77,7 @@ to discuss your ideas and various details.**
 1. [Wikipedia Usage Estimates Prevalence of Influenza-Like Illness in the United States in Near Real-Time](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581)
 2. [Wikipedia's Pageview + Influenza Incidence in Europe Dataset](https://zenodo.org/record/2248501#.XidYnsZKimE)
 3. [Wikipedia Pageview API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
+4. [Example of possible visualization of influenza](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 
 ### Related works
 - [Are you getting sick? Predicting influenza-like symptoms using human mobility behaviors](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-017-0124-6)
