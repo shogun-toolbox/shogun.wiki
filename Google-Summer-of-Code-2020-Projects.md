@@ -18,7 +18,7 @@ The best tip for your application: rather than contacting us and asking what to 
 See [here](GSoC_2020_mentors) for the list of participating mentors.
 
 ## Main focus of this year's GSoC
-The goal of our community, apart from improving Shogun, is to recruit new *long-term* developers. If you can show us that you are likely to become a regular contributor for Shogun (by getting involved early, showing curiosity beyond your project, getting involved in releasing upcoming Shogun versions, answering other users' questions), that will supercharge your chances getting selected and delivering a kick-ass project.
+A goal of our community is to recruit new *long-term* developers. If you can show us that you are likely to become a regular contributor for Shogun (by getting involved early, showing curiosity beyond your project, getting involved in releasing upcoming Shogun versions, answering other users' questions), that will supercharge your chances getting selected and delivering a kick-ass project.
 
 For this year's GSoC, we
  * **Focus on students**:
