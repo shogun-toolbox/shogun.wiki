@@ -18,16 +18,13 @@ The best tip for your application: rather than contacting us and asking what to 
 See [here](GSoC_2020_mentors) for the list of participating mentors.
 
 ## Main focus of this year's GSoC
-This year's GSoC is about improving and showcasing Shogun, picking up the red lines from previous years (some exceptions allowed). One new theme will be the **integration** of Shogun with other open-source ML/AI/data tools.
+The goal of our community, apart from improving Shogun, is to recruit new *long-term* developers. If you can show us that you are likely to become a regular contributor for Shogun (by getting involved early, showing curiosity beyond your project, getting involved in releasing upcoming Shogun versions, answering other users' questions), that will supercharge your chances getting selected and delivering a kick-ass project.
 
-OUR goal, apart from improving Shogun, is to recruit new *long-term* developers. If you can show us that you are likely to become a regular contributor for Shogun (by getting involved early, showing curiosity beyond your project, getting involved in releasing upcoming Shogun versions, answering other users' questions), that will supercharge your chances getting selected and delivering a kick-ass project.
-
-For this year's GSoC, we 
- * **Focus on usability**:
-     We want to make Shogun easier to use for end-users, algorithm developers, and other open-source projects. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientist developers to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. A new theme will be working on integrating Shogun with existing standards that rose during the last few years. This means working gluing APIs together.
-Finally, we want to continue on improving the quality of the code-base, in particular algorithms that either crash on corner cases, are slow, or otherwise unreliable.
+For this year's GSoC, we
  * **Focus on students**:
-    We aim to have *fewer* students (aiming at 3-4 core projects + 1-2 application projects!) - intense mentoring, interaction between students, blogging and documenting for individual students.
+    We like to take good care of our students adapting mentoring, as much as it makes sense, to their needs and preferences. It is important for us that there is good interaction between students boosting teamwork. We also like our students blogging to show their work to the world and make them proud of their own achievements (starting from a few lines per week is more than enough!).
+ * **Focus on usability**:
+     We want to make Shogun easier to use for end-users, algorithm developers, and other open-source projects. This means working on user-API, documentation, error handling, default parameters, and examples. We want to make it easier for scientist developers to write new algorithms. This means working on modernizing the core framework and the internal API, but also includes adding new interfaces, and working on a plugin-based architecture. Finally, we want to continue on improving the quality of the code-base, in particular algorithms that either crash on corner cases, are slow, or unreliable.
  * **Focus on applications**:
     Despite having had only limited success, we are still trying to push the idea of accepting projects that use Shogun to solve some real life ML problems in a self-contained project. If you have a cool idea, let us know. Due to challenges in earlier years, we will however set the bars high for application projects. Are you up for the challenge?
 
