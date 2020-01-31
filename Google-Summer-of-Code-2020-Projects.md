@@ -31,11 +31,12 @@ For this year's GSoC, we
 ## Community efforts!
 In addition to the individual projects, **all** students will be required to:
 
- * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis, working towards the new Shogun API.
+ * write weekly [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
+ * new this year! Prepare a short presentation (5-10 minutes is enough, longer is good too of course). We will arrange a presentations session with students and mentors towards the end of the project
  * peer-review a fellow student's work in the middle and at the end of GSoC
- * work on cutting down our ever growing [issue list](https://github.com/shogun-toolbox/shogun/issues) on a weekly basis
- * Write weekly [blog posts](https://github.com/shogun-toolbox/shogun/wiki/GSoC-follow-up-blog-posts)
  * have a good time web-socializing with the other students
+ * [adding](https://github.com/shogun-toolbox/shogun/issues/3000) to our example/testing system on a weekly basis, working towards the new Shogun API.
+ * work on cutting down [issue list](https://github.com/shogun-toolbox/shogun/issues) on a weekly basis
 
 ## What we expect
 GSoC is a marathon, not a sprint, and we expect good performance over the whole project.
