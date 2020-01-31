@@ -1,6 +1,7 @@
 Disease outbreaks will be a major issue in the future for our civilized society. The recent
 [Western Africa Ebola virus epidemic (2013-2016)](https://en.wikipedia.org/wiki/Western_African_Ebola_virus_epidemic) and [Zika virus epidemic](https://en.wikipedia.org/wiki/2015%E2%80%9316_Zika_virus_epidemic) are proofs of it.
-However, the next pandemic could be caused by some more common viruses, like the flu.
+However, the next pandemic could be caused by some more common viruses, like the flu (as it 
+is happening for the current [Coronavirus epidemic](https://www.who.int/emergencies/diseases/novel-coronavirus-2019)).
 Therefore, being able to estimate how these diseases spread and their incidence over
 the population is really important to prevent and contain a possible epidemic.
 Predicting how some diseases spread among the population of certain countries
@@ -33,7 +34,8 @@ focus of the project.
 
 The second part of the project is aimed to expose this model to the internet by an API. The ideal outcome of
 this would be a docker container which deploys the model. A web interface must be available such to show the
-current ILI estimated levels by fetching data from the Wikipedias API [3].
+current ILI estimated levels by fetching data from the Wikipedias API [3]. This web interface could show a
+small plot about the current estimated levels, or a more complex visualization (see [4] for an example).
 
 Ultimately, the student will be required to write a small presentation/demo of the project, which will be
 presented to the other students/mentors at the end of GSoC.
@@ -77,7 +79,7 @@ to discuss your ideas and various details.**
 1. [Wikipedia Usage Estimates Prevalence of Influenza-Like Illness in the United States in Near Real-Time](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003581)
 2. [Wikipedia's Pageview + Influenza Incidence in Europe Dataset](https://zenodo.org/record/2248501#.XidYnsZKimE)
 3. [Wikipedia Pageview API](https://wikitech.wikimedia.org/wiki/Analytics/AQS/Pageviews)
-4. [Example of possible visualization of influenza](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+4. [Interactive Coronavirus Map](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
 
 ### Related works
 - [Are you getting sick? Predicting influenza-like symptoms using human mobility behaviors](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-017-0124-6)
