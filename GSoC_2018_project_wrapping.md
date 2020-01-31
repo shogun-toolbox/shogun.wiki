@@ -1,16 +1,17 @@
 # Wrappers as plugins
 
-Now that finally the Tags framework is getting into it's shape, it's time to implement the plugin framework using tags. Namely, the idea is to create a shared library (or DLL) based plugin framework, where developers can create and ship their models as a shared library and just dynamically load them to Shogun. 
+Now that finally the Tags framework is getting into it's shape, it's time to implement the plugin framework using tags.
+Namely, the idea is to create a shared library (or DLL) based plugin framework, where developers can create and ship their models as a shared library and just dynamically load them to Shogun. 
 
 ### Mentors
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
  * [Sergey](Sergey%20Lisitsyn) (github: [lisitsyn](https://github.com/lisitsyn), IRC: lisitsyn)
 
 ### Difficulty & Requirements
-Difficult. You need to have:
+Moderate. You need to have:
  * Desirable: Experience with existing ML packages
- * advanced C++ and programming skills (deep understanding of shared libraries, linking, etc)
- *  no fear of working with big legacy codebases
+ * cmake skills
+ * no fear of working with big legacy codebases
 
 ### Description
 Currently, Shogun is made of a monolithic structure of classes which is cumbersome to extend and maintain:
@@ -27,4 +28,5 @@ Usual suspects for the initial set of models to get integrated:
  * Catboost
  * Tensorflow
  * Keras
- 
+
+There's a [project](https://github.com/shogun-toolbox/shogun/projects/14) defined for this effort, where you can track the progress as well see what and how needs to be done
