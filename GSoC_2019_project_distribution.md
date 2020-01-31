@@ -18,9 +18,7 @@ You need know
  * basic buildbot knowledge
 
 ### Description
-As mentioned we currently only support binary packages for the C++ and Python API, that barely covers the most use-cases. 
-
-We would like to be able to integrate with all the language specific packing systems, that would allow various users of Shogun to quickly install the library and use it out of box. 
+We would like to be able to integrate with all the language-specific packaging systems, which would allow various users of Shogun to quickly install the library and use it out-of-the-box. 
 
 Namely, we would like to integrate with the following packaging systems---the list is in priority order:
  * Maven and JigSaw for Java/JVM
@@ -34,10 +32,9 @@ Namely, we would like to integrate with the following packaging systems---the li
 Ideally by the end of the GSoC project there would be integration with all of these packaging framework as well as integrating it into our release pipeline (done in buildbot) so the new releases would automatically roll out everywhere.
 
 ### WebAssembly
-[WebAssembly](http://webassembly.org/) is a great initiative that is a new portable, size- and load-time-efficient format suitable for compilation to the web. Using [emscripten](https://github.com/kripken/emscripten) one can take a C/C++ code and compile it into a JavaScript code that uses `asm.js`. Using this the idea is to create wasm of shogun and run it in the user's browser (or at least part of it).
+[WebAssembly](http://webassembly.org/) is a great initiative that is a new portable, size- and load-time-efficient format suitable for compilation to the web. Using [emscripten](https://github.com/kripken/emscripten) one can take a C/C++ project and compile it into a JavaScript code that uses `asm.js`. Using this the idea is to create wasm of shogun and run it in the user's browser (or at least part of it).
 
 There has been [experiments done](https://hacks.mozilla.org/2017/09/bootcamps-webassembly-and-computer-vision/) on OpenCV and WebAssembly, which has a similarly complex and big C/C++ codebase as Shogun. This could be a good starting point for this task.
 
 ### Useful resources
  * https://developer.mozilla.org/en-US/docs/WebAssembly/C_to_wasm
-
