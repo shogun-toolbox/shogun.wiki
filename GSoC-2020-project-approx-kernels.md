@@ -3,8 +3,8 @@
 Focusing on one of Shogun's main strengths, this project is to polish and unify existing methods, and add a few new players.
 
 ### Mentors
- * [Fernando](Fernando-J.-Iglesias-García) (github: [iglesias](https://github.com/iglesias), IRC: feriglegarc)
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
+ * [Fernando](Fernando-J.-Iglesias-García) (github: [iglesias](https://github.com/iglesias), IRC: feriglegarc)
 
 ### Difficulty & Requirements
 Easy to difficult - depends on the detailed project's goals, adapted to the students' interest and experience. You need knowledge of
