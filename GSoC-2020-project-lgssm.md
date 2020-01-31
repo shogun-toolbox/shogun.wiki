@@ -4,7 +4,7 @@ A set of the most useful and successful algorithms, state-space models with both
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
- * XXXXX
+ * [Fernando](Fernando-J.-Iglesias-García) (github: [iglesias](https://github.com/iglesias), IRC: feriglegarc)
 
 ### Difficulty & Requirements
 Medium.
