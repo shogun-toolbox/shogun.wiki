@@ -26,7 +26,7 @@ This GSoC project can be divided into two parts:
 The first part is aimed to replicate the results of the original paper by using Shogun architecture.
 The output of this first part will be a complete script/notebook which shows the obtained results with a data
 analysis/visualization section and a description of the models used with their strength and weaknesses.
-To have an idea of what it should look like, you can have a look at several good Kaggle Notebooks (for instance, [this one here](https://www.kaggle.com/serigne/stacked-regressions-top-4-on-leaderboard) about predicting house prices). Ideally, the students will have to play with different techniques to see which one best fits our purposes. Moreover, the first part must also produce a serialized version of the final Shogun model such to be loaded and used again. 
+To have an idea of what it should look like, you can have a look at several good Kaggle Notebooks (for instance, [this one here](https://www.kaggle.com/serigne/stacked-regressions-top-4-on-leaderboard) about predicting house prices). Ideally, the students will have to play with different techniques to see which one best fits our purposes. Moreover, the first part must also produce a serialized version of the final Shogun model such to be loaded and used again. The final model will also be uploaded to [OpenML](https://www.openml.org/) to ensure reproducibility and to make it available to the community. 
 
 In parallel with building the model, potentially the students will engage also with more proper software developer activities within the library. Shogun may miss some features needed for the project (or it could even
 have some bugs! :fearful:) and therefore those will need to be implemented. However, this will not be the primal
