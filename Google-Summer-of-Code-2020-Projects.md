@@ -46,7 +46,7 @@ Finally, we really would like you to stay around after GSoC.
 
 ## Projects
 
-**NOTE** Projects with "2018" or "2019" in the link are from previous years. We want to migrate creating a new page for them, copying the content over, and editing/updating the page.
+[//]: # (**NOTE** Projects with "2018" or "2019" in the link are from previous years. We want to migrate creating a new page for them, copying the content over, and editing/updating the page.)
 
 ### Algorithms
  * [Fundamental ML: LGSSMs](GSoC-2020-project-lgssm)
