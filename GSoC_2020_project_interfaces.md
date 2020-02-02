@@ -38,11 +38,6 @@ For each langauge:
  * Integrate meta examples, cookbook, test suite
  * Make sure integration tests (=all interfaces produce the same results) pass (i.e. your typemaps work correctly)
 
-These are good entrance tasks to become faimiliar with the project domain:
- * https://github.com/shogun-toolbox/shogun/labels/meta%20examples
- * https://github.com/shogun-toolbox/shogun/labels/SWIG
-They revolve around fixing open issues with SWIG and the meta examples
-
 ### Why this is cool
 Everyone wants Matlab and javascript interfaces, you will be a star! 
 You will learn a lot about SWIG (which is *amazing*), software testing, and the magic sauce behind Shogun's biggest strength: automagic interfacing to all programming languages. All in all, this is a real-world software engineering project. As an added bonus, you will get to know and could work with people from other open source projects like SWIG - share the GSoC love!
