@@ -65,9 +65,9 @@ Finally, we really would like you to stay around after GSoC.
 
 ### Framework
 * [Model selection v2.0](GSoC_2020_project_modelselection)
+* [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2020_project_wrapping)
 * [Time series!](GSoC_2020_project_time_series)
 * [Integration with frameworks for model deployments](GSoC_2018_project_deployments)
-* [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2018_project_wrapping)
 * [Interfaces: Matlab & NodeJS](GSoC_2018_project_interfaces)
 
 ### Last year's projects
