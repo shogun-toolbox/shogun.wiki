@@ -67,8 +67,8 @@ Finally, we really would like you to stay around after GSoC.
 * [Model selection v2.0](GSoC_2020_project_modelselection)
 * [Shogun as a wrapper (Keras, XGBoost, Global optimization)](GSoC_2020_project_wrapping)
 * [Interfaces: Matlab & NodeJS](GSoC_2020_project_interfaces)
+* [Integration with frameworks for model deployments](GSoC_2020_project_deployments)
 * [Time series!](GSoC_2020_project_time_series)
-* [Integration with frameworks for model deployments](GSoC_2018_project_deployments)
 
 ### Last year's projects
 If you find something that excites you in [last year's projects](Google-Summer-of-Code-2019-Projects), feel free to contact us and tell us what you would like to work on.
