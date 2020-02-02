@@ -1,9 +1,8 @@
-# Shogun as a pipeline for supervised learning competitions
+## _Shogun as a pipeline for supervised learning competitions_
 
 ### Mentors
  * [Heiko](Heiko%20Strathmann) (github: [karlnapf](https://github.com/karlnapf), IRC: HeikoS)
  * [Viktor](Viktor%20Gal) (github: [vigsterkr](https://github.com/vigsterkr), IRC: wiking)
- * [Soumyajit](Soumyajit%20De%20[Rahul]) (github: [lambday](https://github.com/lambday), IRC: lambday)
 
 ### Difficulty & Requirements
 **Medium.** The difficulty highly depends on how ambitious you are in this project.
