@@ -31,6 +31,7 @@ Here are some sub-projects. We are open for more:
 **NOTE**: A GSoC project will address multiple (or ideally all) of those topics.
 
 #### Base API design
+
 We would like to put effort into cleaning and re-designing the current **user** API.
 That is, the API that is accessed through SWIG and that is exposed via our [examples](http://shogun.ml/examples). That is not the internal C++ API.
 As a motivation, have a look at e.g. our [very basic learner class: `CMachine`](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/machine/Machine.h).
@@ -102,7 +103,7 @@ We would like to see **all** of Shogun's API covered in the meta examples (which
 This project will involve writing at least 2-3 cookbooks per week (other projects need 2 examples without a cookbook), to increase coverage.
 
 
-### Parameters, defaults, and documentation
+#### Parameters, defaults, and documentation
 Machine Learning algorithms crucially depend on well-chosen parameters.
 While you can tune them automatically with Shogun (takes long though), a user sometimes simply wants to run an algorithm out of the box.
 Therefore, Shogun's default parameters should be sensibly chosen by the people who know what they are doing: the developers.
@@ -117,7 +118,7 @@ In this part of the project, you will
  * Add nice eye candy interface languages, for example code completion for IPython ([example](https://github.com/shogun-toolbox/shogun/pull/4473))
 
 
-### Optional
+#### Optional
 * We would like to integrate / merge all existing sources of documentation into a single one: cookbooks, API, parameter docs should all use the same content in order to improve maintainability (TODO: explain this better)
 
 Anything else that sucks about using Shogun?
