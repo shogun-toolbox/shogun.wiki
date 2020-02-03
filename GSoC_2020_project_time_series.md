@@ -1,9 +1,9 @@
 # Time traveling with Shogun
 
-This project is to design an API for solving time series related Machine Learning problems, and to write a reference implementation covering a few selected algorithms.
+This project is to design an API for solving time series related machine learning problems, and to write a reference implementation covering a few selected algorithms.
 
 ### Mentors
- * Markus (github: [mloning](https://github.com/mloning))
+ * Markus (GitHub: [mloning](https://github.com/mloning))
 
 ### Difficulty & Requirements
 Medium. 
@@ -49,6 +49,6 @@ Besides time series classification, there are also other interesting time series
 You like designing nice APIs for ML problems? You enjoy implementing fundamental algorithms and showcase how those are used? You are not afraid of writing some C++? You don't mind writing documentation? Then this project is for you!
 
 ### Why this is cool
-There are very few principles time-series libraries out there, so you would be working on something that could be potentially very useful for a large number of people :)
+There are very few principled time-series libraries out there, so you would be working on something that could be potentially very useful for a large number of people :)
 
  
