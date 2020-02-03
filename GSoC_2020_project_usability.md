@@ -69,6 +69,7 @@ gmm.as_distribution().sample(100) # returns 100 samples from the mixture
 ```
 #### Improve internal API
 Shogun's internal API is very messy, as it was written through several generations of C++ standards. It is time to start cleaning this up with modern C++ (currently we are aiming to bring everything to C++17).
+ * Address compiler warnings
  * Improve internal API to access/mutate data
  * Replace raw pointers with containers and unique_ptr/shared_ptr
  * Replace verbose code with STL algorithms
