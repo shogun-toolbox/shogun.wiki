@@ -52,10 +52,6 @@ Topics to cover:
  * Implement some of the operator chaining ideas from the [notes](Hackathon-2017-base-api). This is a bigger topic and will require some code logic that implements the ideas. Could take a few weeks but results in a really cool improvement.
  * Remove all `copy` methods (that create a copy of an instance), but rather implement copy constructors and rely on `clone` for deep copies.
  * Put in methods to change the interface for algorithms that support multiple APIs (see below)
- * Improve internal API to access/mutate data
- * Replace raw pointers with containers
- * Replace verbose code with STL algorithms
- * Use ranged for loops and zip_iterators to improve code readability
  * There is way more here to do, but you get the idea :)
 
 An example for a clean GMM API using `as_*`
@@ -70,8 +66,18 @@ gmm.as_distribution().predict(features_test) # returns the log-probability for e
 gmm.as_distribution().as_mixture().get_component(idx) # returns a Gaussian component
 gmm.as_distribution().sample(100) # returns 100 samples from the mixture
 ```
-
-### Exception handling
+#### Improve internal API
+Shogun's internal API is very messy, as it was written through several generations of C++ standards. It is time to start cleaning this up with modern C++ (currently we are aiming to bring everything to C++17).
+ * Improve internal API to access/mutate data
+ * Replace raw pointers with containers and unique_ptr/shared_ptr
+ * Replace verbose code with STL algorithms
+ * Use move semantics
+ * remove unnecessary constructors/ add useful constructors: rule of zero, rule of three and rule of five 
+ * Use ranged for loops and zip iterators to improve code readability
+ * If there is time start working towards C++20 in a separate branch, e.g. replace SFINAE with concepts, use coroutines, explore how modules could be used.
+ * Start working towards C++20 stackless coroutines with C++17 compatible stackfull coroutines (for example using [tconcurrent](https://github.com/TankerHQ/tconcurrent))
+ 
+#### Exception handling
 Currently, Shogun's exception handling is not ideal. It is just the same `ShogunException` that is thrown and in some languages it causes the program to exit. Our error messages are sometimes good (if the developer was motivated), and sometimes quite bad -- they don't tell the user what she did wrong.
 This part of the project is to introduce a small set of exceptions and populate Shogun with them (e.g. `NotConverged` or `InvalidState`) so in the code the following would be possible:
 ```(python)
