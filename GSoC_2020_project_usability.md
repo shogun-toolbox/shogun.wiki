@@ -52,6 +52,10 @@ Topics to cover:
  * Implement some of the operator chaining ideas from the [notes](Hackathon-2017-base-api). This is a bigger topic and will require some code logic that implements the ideas. Could take a few weeks but results in a really cool improvement.
  * Remove all `copy` methods (that create a copy of an instance), but rather implement copy constructors and rely on `clone` for deep copies.
  * Put in methods to change the interface for algorithms that support multiple APIs (see below)
+ * Improve internal API to access/mutate data
+ * Replace raw pointers with containers
+ * Replace verbose code with STL algorithms
+ * Use ranged for loops and zip_iterators to improve code readability
  * There is way more here to do, but you get the idea :)
 
 An example for a clean GMM API using `as_*`
