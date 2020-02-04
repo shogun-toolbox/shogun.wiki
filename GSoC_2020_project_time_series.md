@@ -4,6 +4,7 @@ This project is to design an API for solving time series related machine learnin
 
 ### Mentors
  * Markus (GitHub: [mloning](https://github.com/mloning))
+ * [Fernando](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias))
 
 ### Difficulty & Requirements
 Medium. 
