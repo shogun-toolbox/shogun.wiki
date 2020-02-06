@@ -54,7 +54,7 @@ see [api draft](https://github.com/shogun-toolbox/shogun/wiki/Hackathon-2017-bas
 
 #### Clean up StringFeatures
 * Fully add string features to the new API. See some initial work [here](https://github.com/shogun-toolbox/shogun/pull/4423)
-* [Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248) and replace it with `SGVector`
+* ~~[Remove SGString](https://github.com/shogun-toolbox/shogun/issues/4248) and replace it with `SGVector`~~ [Done](https://github.com/shogun-toolbox/shogun/pull/4735)
 * Replace all raw arrays in string features ([example](https://github.com/shogun-toolbox/shogun/blob/develop/src/shogun/features/StringFeatures.h#L669)) with either `SGVector`, `SGStringList`, `std::vector` or anything else that makes memory management easier.
 * Implement `EmbededStringFeatures`. StringFeatures support [high order mapping](https://github.com/shogun-toolbox/shogun/blob/e3e8cd197b4dde5a6c75136bea54e7fdc141a947/src/shogun/features/StringFeatures.cpp#L2068-L2071)  (turning several characters into real value data, which we call `EmbededStringFeatures`). Currently `StringFeatures` can represent both kinds (original strings and mapped ones), which make it confusing. We need to separate them into two types. After this, we need to figure out what kinds of `StringFeatures` each `StringKernel` and `StringFeatures` actually accept, and then replace it with the correct feature types.
 
