@@ -17,7 +17,7 @@ influenza-like illness in the USA by looking at Wikipedia's page views of certai
 
 ## Description
 
-This GSoC project can be divided into two parts:
+This GSoC project can be divided into three parts:
 
 - **Develop a machine learning model by using Wikipedia's data with Shogun**;
 - **Expose the model to the internet with some REST API and provide a web interface to access the results**;
