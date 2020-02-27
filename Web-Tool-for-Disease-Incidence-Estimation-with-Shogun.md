@@ -43,6 +43,7 @@ presented to the other students/mentors at the end of GSoC.
 ## Mentors
 
 * Giovanni De Toni (github: [geektoni](https://github.com/geektoni))
+* Lea Goetz (github: [lgoetz](https://github.com/lgoetz))
 
 ## Requirements
 
