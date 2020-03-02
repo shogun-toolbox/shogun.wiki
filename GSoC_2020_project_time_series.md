@@ -6,6 +6,9 @@ Time series are everywhere in real-world applications and there has been an incr
 
 The main goal of the project is to come up with a design and to write a reference implementation covering a few selected algorithms.
 
+### Why this is cool
+There are very few principled time-series libraries out there, so you would be working on something that could be very useful for a large number of people :)
+
 ### Mentors
  * Markus (GitHub: [mloning](https://github.com/mloning), sktime core developer)
  * [Fernando](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias))
@@ -54,7 +57,5 @@ Besides time series classification, there are also other interesting time series
 ### Is this project for you?
 You like designing nice APIs for ML problems? You enjoy implementing fundamental algorithms and showcase how those are used? You are not afraid of writing some C++? You don't mind writing documentation? Then this project is for you!
 
-### Why this is cool
-There are very few principled time-series libraries out there, so you would be working on something that could be potentially very useful for a large number of people :)
 
  
