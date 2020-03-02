@@ -1,9 +1,13 @@
 # Time traveling with Shogun
 
-This project is to design an API for solving time series related machine learning problems, and to write a reference implementation covering a few selected algorithms.
+This project is about designing and implementing an new API for machine learning with time series. 
+
+Time series are everywhere in real-world applications and there has been an increase in interest in time series toolboxes recently (see e.g. [sktime](https://github.com/alan-turing-institute/sktime), [tslearn](https://github.com/rtavenar/tslearn), [tsml](https://github.com/uea-machine-learning/tsml/)). 
+
+The main goal of the project is to come up with a design and to write a reference implementation covering a few selected algorithms.
 
 ### Mentors
- * Markus (GitHub: [mloning](https://github.com/mloning))
+ * Markus (GitHub: [mloning](https://github.com/mloning), sktime core developer)
  * [Fernando](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias))
 
 ### Difficulty & Requirements
@@ -12,7 +16,7 @@ Medium.
 You need know
  * What time series are
  * Some basic algorithms that work on time series
- * Have some basic understanding of how major ML libs deal with time series (e.g. pandas, [sktime](https://github.com/alan-turing-institute/sktime))
+ * Have some basic understanding of how major ML libraries deal with time series (e.g. pandas, [sktime](https://github.com/alan-turing-institute/sktime))
  * Know a thing or two about object oriented API design
  * Understand how the (new) Shogun API works (see meta examples)
 
@@ -34,6 +38,7 @@ More concretely, this would involve the following tasks:
 * Implement time series/panel data specific transformers that work on new data container (e.g. Fourier transform, auto-correlation, etc.),
 * Implement time-series classification algorithms (for a good overview of algorithms, see e.g. this [paper](https://arxiv.org/abs/1602.01711); for Python implementations see e.g. [sktime](https://github.com/alan-turing-institute/sktime); for Java implementations, see e.g. [this code repository](http://www.timeseriesclassification.com/code.php)),
 
+### Where to get started?
 A good starting point that combines all of the above implementations may be [time series forest](https://www.sciencedirect.com/science/article/pii/S0020025513001473), a generalisation of random forest in which each tree of the ensemble extracts features from random intervals of the time series before fitting a decision tree on the extracted features, so that each tree is no longer a single estimator but rather a pipeline chaining prior transformations with a final estimator. 
 
 Finally, this also involves more applied tasks:   
