@@ -10,7 +10,7 @@ The main goal of the project is to come up with a design and to write a referenc
 There are very few principled time-series libraries out there, so you would be working on something that could be very useful for a large number of people :)
 
 ### Mentors
- * Markus (GitHub: [mloning](https://github.com/mloning), sktime core developer)
+ * Markus (github: [mloning](https://github.com/mloning), sktime core developer)
  * [Fernando](Fernando%20J.%20Iglesias%20Garc%C3%ADa) (github: [iglesias](https://github.com/iglesias))
 
 ### Difficulty & Requirements
