@@ -2,12 +2,12 @@
 
 This project is about designing and implementing an new API for machine learning with time series. 
 
-Time series are everywhere in real-world applications and there has been an increase in interest in time series toolboxes recently (see e.g. [sktime](https://github.com/alan-turing-institute/sktime), [tslearn](https://github.com/rtavenar/tslearn), [tsml](https://github.com/uea-machine-learning/tsml/)). 
-
 The main goal of the project is to come up with a design and to write a reference implementation covering a few selected algorithms.
 
 ### Why this is cool
-There are very few principled time-series libraries out there, so you would be working on something that could be very useful for a large number of people :)
+Time series are everywhere in real-world applications and there has been an increase in interest in time series toolboxes recently (see e.g. [sktime](https://github.com/alan-turing-institute/sktime), [tslearn](https://github.com/rtavenar/tslearn), [tsml](https://github.com/uea-machine-learning/tsml/)). 
+
+But there are still very few principled time-series libraries out there, so you would be working on something that could be very useful for a large number of people :)
 
 ### Mentors
  * Markus (github: [mloning](https://github.com/mloning), sktime core developer)
