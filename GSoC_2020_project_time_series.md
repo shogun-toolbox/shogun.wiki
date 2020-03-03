@@ -1,6 +1,6 @@
 # Time traveling with Shogun
 
-This project is about designing and implementing an new API for machine learning with time series. 
+This project is about designing and implementing a new API for machine learning with time series. 
 
 The main goal of the project is to come up with a design and to write a reference implementation covering a few selected algorithms.
 
