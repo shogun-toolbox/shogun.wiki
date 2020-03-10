@@ -6,8 +6,8 @@ This page contains the logs of things that have been and will be worked on to en
 
 ## Blog posts:
 * [Introduction to project](https://gf712.github.io/shogun/enable_meta_learning/intro.html)
-* [Extending C++ with SWIG](https://gf712.github.io/shogun/enable_meta_learning/intro_to_swig.html)
-* [Type agnostic Python getters](https://gf712.github.io/shogun/enable_meta_learning/extend_python_getters.html)
+* [Extending C++ with SWIG](https://gf712.github.io/programming/2019/02/01/intro_to_swig.html)
+* [Type agnostic Python getters](https://gf712.github.io/programming/2019/03/01/extend_python_getters.html)
 
 ## PRs:
 
