@@ -72,7 +72,7 @@ The first step would be to document yourselves about the topic itself and to do 
 about which are the solutions already available out there. If you do not know where to start looking, you can consult the list of papers/projects which is shown at the end of the page.  
 You should then produce a plan about which kind of techniques you plan to use (this can be discussed directly with the mentors) and about what you imagine the web application to be like. **Be creative!**. Don't be afraid to propose new ideas. In the end, this will be YOUR project and the mentor(s) will just help you to make it a reality :wink:
 
-**This project requires close collaboration between you and your future mentor(s), so in order to increase the changes to be selected, be sure to start interacting as soon as possible with them
+**This project requires close collaboration between you and your future mentor(s), so in order to increase the chances to be selected, be sure to start interacting as soon as possible with them
 to discuss your ideas and various details.**
 
 ## Useful Resources
