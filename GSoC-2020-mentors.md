@@ -10,6 +10,6 @@ This is an (incomplete) list of our GSoC 2020 mentors and other active supporter
  * [Lea Goetz](Lea%20Goetz) (github: [lgoetz](https://github.com/lgoetz))
  * [Ryan Curtin from mlpack](https://github.com/rcurtin), IRC: rcurtin
  * [Marcus Edel from mlpack](https://github.com/zoq), IRC: zoq
- * Gil(github: [gf712](https://github.com/gf712), IRC: gf712)
+ * [Gil](https://gf712.github.io/) (github: [gf712](https://github.com/gf712), IRC: gf712)
  
 In addition, you can always reach out to [Shogun-team](https://github.com/shogun-toolbox/shogun/wiki/AUTHORS) members and [past GSoC students](GSoC-follow-up-blog-posts).
