@@ -39,3 +39,4 @@ In previous Google Summer of Code projects, techniques from reactive programming
 2. [Create ObservedValue from AnyParameter and extend put()](https://github.com/shogun-toolbox/shogun/pull/4590)
 3. [Add factory for the ParameterObservers](https://github.com/shogun-toolbox/shogun/pull/4557)
 4. [Make classifiers observable.](https://github.com/shogun-toolbox/shogun/pull/4592)
+5. [Filter ObservedValue by ParameterProperties](https://github.com/shogun-toolbox/shogun/pull/4678)
