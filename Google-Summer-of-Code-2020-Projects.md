@@ -1,8 +1,13 @@
-# Students, we want you!
+# Google Summer of Code 2020 is ON!
 
-Shogun will be applying as a mentoring organization for Google Summer of Code 2020.
+Shogun is a mentoring organization for Google Summer of Code 2020. There are two projects this year:
 
-This is our ideas page. Join the Shogun team for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing 🐝
+* [User experience project](GSoC_2020_project_usability)
+* [Web-Tool for Disease Estimation with Shogun](Web-Tool-for-Disease-Incidence-Estimation-with-Shogun)
+
+## Ideas page
+
+This was our ideas page for GSoC 2020. Have a browse if you're interested in joining the Shogun team in 2021 for a summer full of code, learning, and fun. Be part of our diverse community and join efforts into keeping the project buzzing 🐝
 
 **We explicitly encourage female students to apply**.
 
