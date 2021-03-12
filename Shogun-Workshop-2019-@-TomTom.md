@@ -21,4 +21,4 @@
  * show the new website
  	* define new buildbot pipeline
  * fix all the notebooks
- * @fernando: keep your promise and write the preview notebook job
+ * preview notebook job (commits in infra repository 8-9 June 2019)
