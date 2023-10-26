@@ -12,7 +12,7 @@ Fernando got involved in Shogun back at the beginning of 2012 with the goal of b
 
 At the end of 2012 and during the first half of 2013, Fernando used Shogun for his [undergraduate thesis work](https://github.com/iglesias/netpred) on structured output learning applied to label sequence learning and learning graphs. The latter part was the precursor of GSoC 2013 project developed by @hushell and mentored by Patrick Pletscher.
 
-During the summer of 2013, Fernando implemented in Shogun the metric learning algorithm [Large Margin Nearest Neighbours](http://www.cse.wustl.edu/~kilian/code/lmnn/lmnn.html) (LMNN) and applied it to a [metagenomics data set](http://nbviewer.ipython.org/gist/iglesias/6576096). This project was supervised by Georg Zeller.
+During the summer of 2013, Fernando implemented in Shogun the metric learning algorithm [Large Margin Nearest Neighbours](https://www.cs.cornell.edu/~kilian/code/lmnn/lmnn.html) (LMNN) and applied it to a [metagenomics data set](https://gist.github.com/iglesias/6576096). This project was supervised by Georg Zeller.
 
 ### Ask him about
  * GSoC student experience in Shogun: primal SO-SVM and LMNN.
